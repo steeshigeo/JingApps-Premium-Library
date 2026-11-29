@@ -1,5 +1,19 @@
 [
   {
+    "id": "ai.cleaner.app_1795971703",
+    "app_name": "AI Cleaner: Clean Up Storage",
+    "version": "6.4",
+    "min_ios": "16.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/ai.cleaner.app_1795971703.jpg",
+    "updated_at": "2026-11-30"
+  },
+  {
     "id": "com.gunthermarktl.stepapp_1795971651",
     "app_name": "StepsApp Pedometer",
     "version": "8.16.0",
