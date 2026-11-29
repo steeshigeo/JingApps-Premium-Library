@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.restoreoldphotos_1795970591",
+    "app_name": "Clearify: AI Photo Restorer",
+    "version": "3.32",
+    "min_ios": "16.6",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.restoreoldphotos_1795970591.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.gingerlabs.Notability_1795970586",
     "app_name": "Notability: AI Notes \u0026 Study",
     "version": "16.14",
