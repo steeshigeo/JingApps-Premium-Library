@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.gentler.activity_1795968781",
+    "app_name": "Gentler Streak Workout Tracker",
+    "version": "6.0.2",
+    "min_ios": "16.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/app.gentler.activity_1795968781.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.sfun.snapedit_1795968705",
     "app_name": "SnapEdit: Photo Editor AI",
     "version": "6.31",
