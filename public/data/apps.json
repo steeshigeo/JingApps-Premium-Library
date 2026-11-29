@@ -1,5 +1,19 @@
 [
   {
+    "id": "resume.builder.ios.cv.engineer_1795970782",
+    "app_name": "Resume Builder - CV Engineer",
+    "version": "10.81",
+    "min_ios": "18.0",
+    "category": "Business",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/resume.builder.ios.cv.engineer_1795970782.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "app.AlMuttasil_1795970770",
     "app_name": "Al Muttasil",
     "version": "3.0.9",
