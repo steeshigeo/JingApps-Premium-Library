@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.proradar.app1_1795970897",
+    "app_name": "proRadar",
+    "version": "1.4.1",
+    "min_ios": "10.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.proradar.app1_1795970897.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.duuro.moneyCoach_1795970877",
     "app_name": "MoneyCoach AI Budget Planner",
     "version": "14.1",
