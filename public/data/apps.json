@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.soundscape.music_1795969573",
+    "app_name": "Soundscape: Focus Sleep Sounds",
+    "version": "11.2.2",
+    "min_ios": "17.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.soundscape.music_1795969573.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "HUTAR.PaintingAR_1795969551",
     "app_name": "Painter Eye: AR Drawing App",
     "version": "5.7.1",
