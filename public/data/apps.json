@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.omerfarukgul.WriterApp_1795969491",
+    "app_name": "TextAI - AI Texting Assistant",
+    "version": "1.6.3",
+    "min_ios": "17",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.omerfarukgul.WriterApp_1795969491.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.bitalyze.app_1795969464",
     "app_name": "Bitalyze",
     "version": "1.5.6",
