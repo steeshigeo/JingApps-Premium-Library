@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.unity.uniscore_1795971434",
+    "app_name": "Uniscore - Live Sports Scores",
+    "version": "2.0.3",
+    "min_ios": "10.0",
+    "category": "Sports",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.unity.uniscore_1795971434.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.mbh.athkari_1795971408",
     "app_name": "Athkari (أذكاري): Athkar \u0026 Dua",
     "version": "4.0.3",
