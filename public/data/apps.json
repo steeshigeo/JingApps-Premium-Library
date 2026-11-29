@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ziikr.ios.notewise_1795970127",
+    "app_name": "Notewise - AI Notes, PDF, Docs",
+    "version": "4.2.6",
+    "min_ios": "26.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.ziikr.ios.notewise_1795970127.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "us.besttime.enil_1795970006",
     "app_name": "Level Read: Daily English News",
     "version": "1.5.5",
