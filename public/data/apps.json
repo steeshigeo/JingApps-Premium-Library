@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ahmetserdarkaradeniz.Phocus_1795970685",
+    "app_name": "Phocus: DSLR Portrait Camera",
+    "version": "3.6.2",
+    "min_ios": "17.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.ahmetserdarkaradeniz.Phocus_1795970685.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.lucky-apps.RainViewer_1795970603",
     "app_name": "RainViewer: Live Weather Radar",
     "version": "9.0",
