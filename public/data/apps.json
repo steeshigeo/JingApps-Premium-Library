@@ -1,5 +1,19 @@
 [
   {
+    "id": "us.besttime.enil_1795970006",
+    "app_name": "Level Read: Daily English News",
+    "version": "1.5.5",
+    "min_ios": "15.1",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/us.besttime.enil_1795970006.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "matekovacs.Teleprompter_1795969995",
     "app_name": "Teleprompter.com",
     "version": "13.2.6",
