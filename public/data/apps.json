@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.madarsoft.fitness_1795968660",
+    "app_name": "رشاقة: السعرات خطوات تمارين",
+    "version": "23.0",
+    "min_ios": "15.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.madarsoft.fitness_1795968660.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.future.kapi_1795968574",
     "app_name": "Kapi Cam - Y2K \u0026 CCD Camera",
     "version": "4.48.0",
