@@ -1,5 +1,19 @@
 [
   {
+    "id": "matekovacs.Teleprompter_1795969995",
+    "app_name": "Teleprompter.com",
+    "version": "13.2.6",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/matekovacs.Teleprompter_1795969995.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.zuzu.peekapic_1795969977",
     "app_name": "pico cam: Dynamic Island pics",
     "version": "1.8.0",
