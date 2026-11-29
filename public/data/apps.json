@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.finch.finch_1795969669",
+    "app_name": "Finch: Self-Care Pet",
+    "version": "3.73.243",
+    "min_ios": "15.6",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.finch.finch_1795969669.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.soccerFitYou.App_1795969617",
     "app_name": "B42 - Soccer Training",
     "version": "7.17.0",
