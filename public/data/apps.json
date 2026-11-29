@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.samvermette.Transit_1795969967",
+    "app_name": "Transit - Subway \u0026 Bus Times",
+    "version": "6.4.0",
+    "min_ios": "16.0",
+    "category": "Navigation",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.samvermette.Transit_1795969967.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "sato.tokyo.ai-art_1795969912",
     "app_name": "Photo to Painting - AI Gahaku",
     "version": "3.23.47",
