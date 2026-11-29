@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mutaeb.OVF-Editor_1795971450",
+    "app_name": "OVF Editor",
+    "version": "7.0.5",
+    "min_ios": "10.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.mutaeb.OVF-Editor_1795971450.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.unity.uniscore_1795971434",
     "app_name": "Uniscore - Live Sports Scores",
     "version": "2.0.3",
