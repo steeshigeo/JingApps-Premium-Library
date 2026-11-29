@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ulisesolave.Fitia_1795968306",
+    "app_name": "Fitia: Calorie Counter \u0026 Diet",
+    "version": "25.4.1",
+    "min_ios": "16",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.ulisesolave.Fitia_1795968306.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "nutrition.coach_1795784139",
     "app_name": "Nutrition Coach: AI Food Diary",
     "version": "2.8.2",
