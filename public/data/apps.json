@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mbh.athkari_1795971408",
+    "app_name": "Athkari (أذكاري): Athkar \u0026 Dua",
+    "version": "4.0.3",
+    "min_ios": "15.0",
+    "category": "Reference",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.mbh.athkari_1795971408.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "io.labhouse.audioapp_1795971394",
     "app_name": "Summary - AI Note Taker",
     "version": "2.23.3",
