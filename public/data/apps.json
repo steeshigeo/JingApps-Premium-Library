@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.duuro.moneyCoach_1795970877",
+    "app_name": "MoneyCoach AI Budget Planner",
+    "version": "14.1",
+    "min_ios": "18.6",
+    "category": "Finance",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.duuro.moneyCoach_1795970877.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "de.motain.iliga_1795970827",
     "app_name": "OneFootball Live Soccer scores",
     "version": "16.212",
