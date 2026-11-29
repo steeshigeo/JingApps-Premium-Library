@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.hushbook.hushbook.6U2CKDN54G_1795969353",
+    "app_name": "HushBook: Audiobook Read Along",
+    "version": "1.3.7",
+    "min_ios": "16.4",
+    "category": "Book",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.hushbook.hushbook.6U2CKDN54G_1795969353.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.tranzmate.tranzmate1_1795969286",
     "app_name": "Moovit: Bus \u0026 Transit Tracker",
     "version": "5.206.0",
