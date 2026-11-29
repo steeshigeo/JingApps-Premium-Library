@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.evolve.helm_1795970479",
+    "app_name": "Rest: Fix Your Sleep For Good",
+    "version": "3.212.0",
+    "min_ios": "15.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.evolve.helm_1795970479.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.iqraapp.Iqra_1795970423",
     "app_name": "Tarteel: AI Quran Memorization",
     "version": "5.83.2",
