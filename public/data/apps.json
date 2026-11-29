@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.outsiders.the_1795970176",
+    "app_name": "The Outsiders Fitness Tracker",
+    "version": "1.8.5",
+    "min_ios": "26.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/app.outsiders.the_1795970176.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.ziikr.ios.notewise_1795970127",
     "app_name": "Notewise - AI Notes, PDF, Docs",
     "version": "4.2.6",
