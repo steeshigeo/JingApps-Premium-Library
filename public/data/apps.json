@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.roehl.habitkit_1795968958",
+    "app_name": "Habit Tracker - HabitKit",
+    "version": "1.19.4",
+    "min_ios": "15.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.roehl.habitkit_1795968958.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.idevtal.Wallpapers_1795968928",
     "app_name": "Unblink AI Face, Selfie Editor",
     "version": "5.99",
