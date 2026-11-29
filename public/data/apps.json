@@ -1,5 +1,19 @@
 [
   {
+    "id": "RVS-Riverside.fm_1795971307",
+    "app_name": "Riverside: Record, Edit, Share",
+    "version": "4.25.1",
+    "min_ios": "18.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/RVS-Riverside.fm_1795971307.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.lightricks.Enlight-Phoenix_1795971271",
     "app_name": "Motionleap: 3D Photo Animator",
     "version": "1.9.39",
