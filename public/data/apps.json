@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.maplepop.bmcx_1795968797",
+    "app_name": "MapleRead CX",
+    "version": "7.2",
+    "min_ios": "15.0",
+    "category": "Book",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.maplepop.bmcx_1795968797.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.bravolol.bravoLang.chineseDictionary_1795968788",
     "app_name": "Dictionary \u0026 Translator",
     "version": "36.7",
