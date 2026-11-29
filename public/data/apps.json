@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.lightricks.Enlight-Phoenix_1795971271",
+    "app_name": "Motionleap: 3D Photo Animator",
+    "version": "1.9.39",
+    "min_ios": "10.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.lightricks.Enlight-Phoenix_1795971271.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.futbin_1795971119",
     "app_name": "FUTBIN FC 27 Evolutions \u0026 More",
     "version": "9.0.7",
