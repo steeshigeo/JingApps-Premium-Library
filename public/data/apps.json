@@ -1,5 +1,19 @@
 [
   {
+    "id": "tech.miidii.MDVinyl_1795969425",
+    "app_name": "MD Vinyl Music App",
+    "version": "3.11",
+    "min_ios": "16.4",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/tech.miidii.MDVinyl_1795969425.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.waldostudiobv.century_1795969386",
     "app_name": "Century: AI Health Coach",
     "version": "1.53.0",
