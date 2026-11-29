@@ -1,5 +1,19 @@
 [
   {
+    "id": "sato.tokyo.pixel-me_1795969587",
+    "app_name": "AI Pixel Art Camera - PixelMe",
+    "version": "4.28.56",
+    "min_ios": "15.0",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/sato.tokyo.pixel-me_1795969587.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.soundscape.music_1795969573",
     "app_name": "Soundscape: Focus Sleep Sounds",
     "version": "11.2.2",
