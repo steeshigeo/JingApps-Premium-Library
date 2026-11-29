@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.maxty.gofitness_1795970944",
+    "app_name": "ProFit: Workout Planner",
+    "version": "8.8.3",
+    "min_ios": "17.6",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.maxty.gofitness_1795970944.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.khanov.BlockerX_1795970927",
     "app_name": "1Blocker: Ad Blocker",
     "version": "6.7.2",
