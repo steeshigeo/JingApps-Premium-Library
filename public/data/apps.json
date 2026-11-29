@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ClassDojo_1795969872",
+    "app_name": "ClassDojo",
+    "version": "18.59.0",
+    "min_ios": "18.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.ClassDojo_1795969872.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "hltek.DunDun_1795969818",
     "app_name": "DunDun - Squat Counter",
     "version": "1.6.34",
