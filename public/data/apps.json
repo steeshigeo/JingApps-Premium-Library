@@ -1,5 +1,19 @@
 [
   {
+    "id": "HUTAR.PaintingAR_1795969551",
+    "app_name": "Painter Eye: AR Drawing App",
+    "version": "5.7.1",
+    "min_ios": "18.1",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/HUTAR.PaintingAR_1795969551.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.Pattrn_1795969508",
     "app_name": "Pattrn - Discipline Tracker",
     "version": "3.2.1",
