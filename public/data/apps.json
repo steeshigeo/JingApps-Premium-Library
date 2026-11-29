@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.handy.optus_1795970323",
+    "app_name": "IPTV Player - Opus",
+    "version": "2.0.1",
+    "min_ios": "15.1",
+    "category": "Entertainment",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.handy.optus_1795970323.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "one4studio.wallpaper.one4wall_1795970294",
     "app_name": "One4Wall: 4K \u0026 Live Wallpapers",
     "version": "5.1.23",
