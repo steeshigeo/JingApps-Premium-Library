@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.future.kapi_1795968574",
+    "app_name": "Kapi Cam - Y2K \u0026 CCD Camera",
+    "version": "4.48.0",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.future.kapi_1795968574.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.book.summaries.reading_1795968522",
     "app_name": "GrowMe: Lazy Reading",
     "version": "1.4.9",
