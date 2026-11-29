@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.linecorp.b612_1795971507",
+    "app_name": "B612 AI Photo\u0026Video Editor",
+    "version": "15.5.6",
+    "min_ios": "16.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.linecorp.b612_1795971507.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "com.mutaeb.OVF-Editor_1795971450",
     "app_name": "OVF Editor",
     "version": "7.0.5",
