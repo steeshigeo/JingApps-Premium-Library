@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.bravolol.bravoLang.chineseDictionary_1795968788",
+    "app_name": "Dictionary \u0026 Translator",
+    "version": "36.7",
+    "min_ios": "15.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.bravolol.bravoLang.chineseDictionary_1795968788.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "app.gentler.activity_1795968781",
     "app_name": "Gentler Streak Workout Tracker",
     "version": "6.0.2",
