@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.tranzmate.tranzmate1_1795969286",
+    "app_name": "Moovit: Bus \u0026 Transit Tracker",
+    "version": "5.206.0",
+    "min_ios": "15.0",
+    "category": "Navigation",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.tranzmate.tranzmate1_1795969286.jpg",
+    "updated_at": "2026-11-29"
+  },
+  {
     "id": "co.detail.duo_1795969240",
     "app_name": "Detail: AI Video Editor",
     "version": "6.1.1",
