@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.edjing.edjingdjturntable_1796188961",
+    "app_name": "Edjing Mix: DJ Music Mixer App",
+    "version": "9.4.9",
+    "min_ios": "18.6",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.edjing.edjingdjturntable_1796188961.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.aoklab.fewerphotos_1796188736",
     "app_name": "Swipewipe: Photo Cleaner",
     "version": "3.5.6",
