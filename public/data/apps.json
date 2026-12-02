@@ -1,5 +1,19 @@
 [
   {
+    "id": "me.imgbase.videoday_1796190576",
+    "app_name": "VDIT: AI Captions \u0026 Subtitles",
+    "version": "5.0.1",
+    "min_ios": "18.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/me.imgbase.videoday_1796190576.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.duolingo.DuolingoMobile_1796190320",
     "app_name": "Duolingo: Learn Languages",
     "version": "7.150.0",
