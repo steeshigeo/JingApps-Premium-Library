@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.revivasoftworks.Snore-Lab_1796188097",
+    "app_name": "SnoreLab : Record Your Snoring",
+    "version": "6.6.1",
+    "min_ios": "17.0",
+    "category": "Medical",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.revivasoftworks.Snore-Lab_1796188097.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.ideation.Stress_1796187905",
     "app_name": "StressWatch: AI Stress Monitor",
     "version": "3.4.9",
