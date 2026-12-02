@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.albertomoral.PokedexTradingCards_1796200001",
+    "app_name": "MyDex TCG Card Scanner",
+    "version": "2.7.0",
+    "min_ios": "18.0",
+    "category": "Reference",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.albertomoral.PokedexTradingCards_1796200001.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.tracked.mobile_1796199925",
     "app_name": "Tracked: Workout \u0026 Nutrition",
     "version": "8.5.0",
