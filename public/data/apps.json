@@ -1,5 +1,19 @@
 [
   {
+    "id": "co.noteplan.NotePlan3_1796194863",
+    "app_name": "NotePlan - To-Do List \u0026 Notes",
+    "version": "3.22.1",
+    "min_ios": "16.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/co.noteplan.NotePlan3_1796194863.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.dopedevelopment.Panels_1796194720",
     "app_name": "SCRL: Photo Collage Maker",
     "version": "9.66",
