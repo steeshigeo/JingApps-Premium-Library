@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.elevateapp.kamino.kamino_1796189237",
+    "app_name": "Balance: Meditation \u0026 Sleep",
+    "version": "1.216.0",
+    "min_ios": "16.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.elevateapp.kamino.kamino_1796189237.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "co.codeleap.bearable_1796189044",
     "app_name": "Bearable - Symptom Tracker",
     "version": "1.0.618",
