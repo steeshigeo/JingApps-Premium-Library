@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.impalastudios.pianofree_1796188219",
+    "app_name": "Piano ٞ",
+    "version": "2.26.9",
+    "min_ios": "16.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.impalastudios.pianofree_1796188219.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.revivasoftworks.Snore-Lab_1796188097",
     "app_name": "SnoreLab : Record Your Snoring",
     "version": "6.6.1",
