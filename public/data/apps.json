@@ -1,5 +1,19 @@
 [
   {
+    "id": "archery.storify_1796187518",
+    "app_name": "Mojo: AI Video \u0026 Reels Editor",
+    "version": "1.285.0",
+    "min_ios": "16.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/archery.storify_1796187518.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.readdle.Scanner_1796187325",
     "app_name": "Scanner Pro - Scan to PDF",
     "version": "9.0.7",
