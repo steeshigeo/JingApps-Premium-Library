@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.yengshine.proccd_1796196975",
+    "app_name": "ProCCD",
+    "version": "7.2.2",
+    "min_ios": "15.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.yengshine.proccd_1796196975.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "health.sleep.sounds.tracker.alarm.calm_1796196696",
     "app_name": "ShutEye®: Sleep Tracker, Sound",
     "version": "3.6.3",
