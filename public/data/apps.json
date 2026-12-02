@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ispazio.Wallpapers-Central_1796191710",
+    "app_name": "Wallpapers Central: Live 4K",
+    "version": "2.8.4",
+    "min_ios": "18.0",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.ispazio.Wallpapers-Central_1796191710.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.aoklab.fewerphotos_1796191657",
     "app_name": "Swipewipe: Photo Cleaner",
     "version": "3.5.6",
