@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.videobrowser.ios_1796195104",
+    "app_name": "Video Lite",
+    "version": "629200",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.videobrowser.ios_1796195104.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.picsart.studio_1796195018",
     "app_name": "Picsart AI Photo Editor, Video",
     "version": "31.2.2",
