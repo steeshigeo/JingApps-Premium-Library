@@ -1,5 +1,19 @@
 [
   {
+    "id": "sa.com.istoria_1796200432",
+    "app_name": "Learn English Easily - iStoria",
+    "version": "5.7.0",
+    "min_ios": "15.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/sa.com.istoria_1796200432.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "onlabs.AppleFitnessWrap_1796200344",
     "app_name": "Fitness Wrapped",
     "version": "4.2.4",
