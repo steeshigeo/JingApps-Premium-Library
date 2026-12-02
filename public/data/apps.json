@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.tripsy.ios_1796198021",
+    "app_name": "Tripsy",
+    "version": "3.10.12",
+    "min_ios": "18",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/app.tripsy.ios_1796198021.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.joytunes.Sing_1796197903",
     "app_name": "Simply Sing: My Singing App",
     "version": "3.2.7",
