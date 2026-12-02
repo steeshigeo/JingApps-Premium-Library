@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.aoklab.fewerphotos_1796191657",
+    "app_name": "Swipewipe: Photo Cleaner",
+    "version": "3.5.6",
+    "min_ios": "18.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.aoklab.fewerphotos_1796191657.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.readdle.CalendarsLite_1796191531",
     "app_name": "Calendars: Schedule Planner",
     "version": "5.41.5",
