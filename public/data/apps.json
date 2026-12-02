@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.adambinsz.Steps_1796199647",
+    "app_name": "Steps: Step Counter, Pedometer",
+    "version": "8.0.2",
+    "min_ios": "16.1",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.adambinsz.Steps_1796199647.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "co.theplanty.plant.identification.care_1796199565",
     "app_name": "Planty: Plant Identifier, Care",
     "version": "1.24.5",
