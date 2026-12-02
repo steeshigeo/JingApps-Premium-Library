@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.joytunes.Draw_1796186578",
+    "app_name": "Simply Draw: Learn to Draw",
+    "version": "1.26.0",
+    "min_ios": "15.2",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.joytunes.Draw_1796186578.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.solveit.lut-studio_1796186516",
     "app_name": "LUT Studio: Color Grading App",
     "version": "4.1.5",
