@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mwm.procolor_1796186877",
+    "app_name": "Color Pop: AI Coloring Book",
+    "version": "2.70.01",
+    "min_ios": "17.5",
+    "category": "Entertainment",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.mwm.procolor_1796186877.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "nutrition.coach_1796186668",
     "app_name": "Nutrition Coach: AI Food Diary",
     "version": "2.9.0",
