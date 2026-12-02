@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.theblackholecompany.ImageCompressor1_1796202611",
+    "app_name": "Image \u0026 Video Compressor, PDF",
+    "version": "2.0.3",
+    "min_ios": "17",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.theblackholecompany.ImageCompressor1_1796202611.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "tech.miidii.MDVinyl_1796202486",
     "app_name": "MD Vinyl Music App",
     "version": "3.11.2",
