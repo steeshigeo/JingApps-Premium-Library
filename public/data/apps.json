@@ -1,5 +1,19 @@
 [
   {
+    "id": "co.codeleap.bearable_1796189044",
+    "app_name": "Bearable - Symptom Tracker",
+    "version": "1.0.618",
+    "min_ios": "15.1",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/co.codeleap.bearable_1796189044.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.edjing.edjingdjturntable_1796188961",
     "app_name": "Edjing Mix: DJ Music Mixer App",
     "version": "9.4.9",
