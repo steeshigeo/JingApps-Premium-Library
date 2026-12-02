@@ -1,5 +1,19 @@
 [
   {
+    "id": "jp.naver.linecamera_1796196034",
+    "app_name": "LINE Camera - Photo editor",
+    "version": "18.7.0",
+    "min_ios": "16.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/jp.naver.linecamera_1796196034.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.agent.super.extension.safari_1796195831",
     "app_name": "Super Agent for Safari",
     "version": "4.7.9",
