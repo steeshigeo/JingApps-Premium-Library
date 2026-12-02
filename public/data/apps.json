@@ -1,5 +1,19 @@
 [
   {
+    "id": "uni.cbum_1796186983",
+    "app_name": "STNDRD Workout \u0026 Fitness Plans",
+    "version": "4.1.67",
+    "min_ios": "15.6",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/uni.cbum_1796186983.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.mwm.procolor_1796186877",
     "app_name": "Color Pop: AI Coloring Book",
     "version": "2.70.01",
