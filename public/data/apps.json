@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.frontpocketsoftware.happyscale_1796190088",
+    "app_name": "Happy Scale",
+    "version": "2026.9.2",
+    "min_ios": "16.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.frontpocketsoftware.happyscale_1796190088.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.most.stories_1796190040",
     "app_name": "Most: Aesthetic Photo Editor",
     "version": "3.6.0",
