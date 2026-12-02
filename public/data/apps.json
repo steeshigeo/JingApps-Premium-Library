@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.solveit.lut-studio_1796186516",
+    "app_name": "LUT Studio: Color Grading App",
+    "version": "4.1.5",
+    "min_ios": "17.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.solveit.lut-studio_1796186516.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.getmimo.mimo_1796186358",
     "app_name": "Mimo: Learn Python Coding \u0026 AI",
     "version": "12.38.0",
