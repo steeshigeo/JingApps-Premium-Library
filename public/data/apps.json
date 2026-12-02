@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ulisesolave.Fitia_1796195248",
+    "app_name": "Fitia: Calorie Counter \u0026 Diet",
+    "version": "25.4.2",
+    "min_ios": "16",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.ulisesolave.Fitia_1796195248.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.videobrowser.ios_1796195104",
     "app_name": "Video Lite",
     "version": "629200",
