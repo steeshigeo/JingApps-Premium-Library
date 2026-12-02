@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.aoklab.fewerphotos_1796188736",
+    "app_name": "Swipewipe: Photo Cleaner",
+    "version": "3.5.6",
+    "min_ios": "18.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.aoklab.fewerphotos_1796188736.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "app.tripsy.ios_1796188610",
     "app_name": "Tripsy: Travel Planner",
     "version": "3.10.11",
