@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.wangyuehuan.vrtef_1796190751",
+    "app_name": "rPlayer: VR \u0026 3D Video Player",
+    "version": "8.1.3",
+    "min_ios": "15.0",
+    "category": "Entertainment",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.wangyuehuan.vrtef_1796190751.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "app.chudo_1796190684",
     "app_name": "3D Modeling: Blender Shapeyard",
     "version": "5.35",
