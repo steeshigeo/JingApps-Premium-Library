@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.robnorback.LiveTranscribe_1796200578",
+    "app_name": "Live Transcribe",
+    "version": "2.102",
+    "min_ios": "15.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.robnorback.LiveTranscribe_1796200578.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.rethinkingstudio.CoupleIsland_1796200502",
     "app_name": "Couple Island: Love Widgets",
     "version": "1.8.2",
