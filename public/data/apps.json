@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.impalastudios.drawingcoloringbook_1796198774",
+    "app_name": "Coloring Book∘ Color Party",
+    "version": "1.5.9",
+    "min_ios": "17.0",
+    "category": "Entertainment",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.impalastudios.drawingcoloringbook_1796198774.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "tech.miidii.MDClock_1796198584",
     "app_name": "MD Clock - Flip Clock",
     "version": "2.78",
