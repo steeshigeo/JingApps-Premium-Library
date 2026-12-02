@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.demind.lifestack-calendar_1796201643",
+    "app_name": "Lifestack",
+    "version": "2.17.10",
+    "min_ios": "15.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.demind.lifestack-calendar_1796201643.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.dmytrocheverda.Charades_1796201500",
     "app_name": "Charades - Family \u0026 Party Game",
     "version": "2.14.1",
