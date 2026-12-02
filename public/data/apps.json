@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.polarsteps.Polarsteps_1796202100",
+    "app_name": "Polarsteps",
+    "version": "10.23.0",
+    "min_ios": "18.0",
+    "category": "Travel",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.polarsteps.Polarsteps_1796202100.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.karteto.application_1796201903",
     "app_name": "Karteto: Vocabulary Flashcards",
     "version": "0.11.09",
