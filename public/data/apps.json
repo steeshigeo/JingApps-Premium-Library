@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.chudo_1796190684",
+    "app_name": "3D Modeling: Blender Shapeyard",
+    "version": "5.35",
+    "min_ios": "16.0",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/app.chudo_1796190684.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "me.imgbase.videoday_1796190576",
     "app_name": "VDIT: AI Captions \u0026 Subtitles",
     "version": "5.0.1",
