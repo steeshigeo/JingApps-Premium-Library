@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.rethinkingstudio.CoupleIsland_1796200502",
+    "app_name": "Couple Island: Love Widgets",
+    "version": "1.8.2",
+    "min_ios": "18.0",
+    "category": "Lifestyle",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.rethinkingstudio.CoupleIsland_1796200502.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "rest.gotcha.flipo_1796200438",
     "app_name": "Flipo - Minimalist Pomodoro",
     "version": "2.6.3",
