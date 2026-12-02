@@ -1,5 +1,19 @@
 [
   {
+    "id": "io.stampapp.Stamp_1796195295",
+    "app_name": "FreeYourMusic: Move Playlists",
+    "version": "11.4.0",
+    "min_ios": "16.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/io.stampapp.Stamp_1796195295.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.ulisesolave.Fitia_1796195248",
     "app_name": "Fitia: Calorie Counter \u0026 Diet",
     "version": "25.4.2",
