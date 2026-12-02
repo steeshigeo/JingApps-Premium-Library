@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.runcut_1796199855",
+    "app_name": "RunCut: Run \u0026 Ride Video Maker",
+    "version": "2.5.6",
+    "min_ios": "15.6",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/app.runcut_1796199855.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.gp.rumi_1796199814",
     "app_name": "Digital Camera - Rumi Cam",
     "version": "1.11.1",
