@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.nonsense.app_1796202707",
+    "app_name": "Nonsense: Language Learning",
+    "version": "5.4.12",
+    "min_ios": "16.4",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.nonsense.app_1796202707.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.theblackholecompany.ImageCompressor1_1796202611",
     "app_name": "Image \u0026 Video Compressor, PDF",
     "version": "2.0.3",
