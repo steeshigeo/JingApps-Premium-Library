@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.impalastudios.pianofree_1796194602",
+    "app_name": "Piano ٞ",
+    "version": "2.27.0",
+    "min_ios": "16.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.impalastudios.pianofree_1796194602.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.leomehlig.today_1796193051",
     "app_name": "Structured: Daily Planner Todo",
     "version": "5.0.0",
