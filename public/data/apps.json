@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.leomehlig.today_1796193051",
+    "app_name": "Structured: Daily Planner Todo",
+    "version": "5.0.0",
+    "min_ios": "18.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.leomehlig.today_1796193051.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.itwcalculator.calculatorforipadfree_1796192871",
     "app_name": "Calculator₊",
     "version": "9.28.3",
