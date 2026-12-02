@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.joytunes.Sing_1796197903",
+    "app_name": "Simply Sing: My Singing App",
+    "version": "3.2.7",
+    "min_ios": "16.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.joytunes.Sing_1796197903.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.yengshine.proccd_1796196975",
     "app_name": "ProCCD",
     "version": "7.2.2",
