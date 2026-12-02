@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.leshko.flap_1796191993",
+    "app_name": "Flacbox: Hi-Res Music Player",
+    "version": "7.8",
+    "min_ios": "15.5",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.leshko.flap_1796191993.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.offlinemusic_1796191899",
     "app_name": "Offline Music Player",
     "version": "4.0.3",
