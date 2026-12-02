@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.superfan.app_1796200822",
+    "app_name": "Superfan: social music",
+    "version": "1.28.37",
+    "min_ios": "16.4",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.superfan.app_1796200822.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.Pattrn_1796200768",
     "app_name": "Pattrn - Discipline Tracker",
     "version": "3.2.3",
