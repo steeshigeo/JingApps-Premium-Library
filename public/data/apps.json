@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.itwcalculator.calculatorforipadfree_1796192871",
+    "app_name": "Calculator₊",
+    "version": "9.28.3",
+    "min_ios": "15.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.itwcalculator.calculatorforipadfree_1796192871.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "co.detail.duo_1796192675",
     "app_name": "Detail: AI Video Editor",
     "version": "6.1.2",
