@@ -1,5 +1,19 @@
 [
   {
+    "id": "ru.routes.peakvisor_1796186193",
+    "app_name": "Hiking and Skiing - PeakVisor",
+    "version": "5.127",
+    "min_ios": "16.0",
+    "category": "Navigation",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/ru.routes.peakvisor_1796186193.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.intsig.CamScannerLite_1796186018",
     "app_name": "CamScanner - PDF Scanner App",
     "version": "7.30.6",
