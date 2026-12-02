@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.elevateapp.elevate_1796189776",
+    "app_name": "Elevate - Brain Training Games",
+    "version": "5.268.0",
+    "min_ios": "17.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.elevateapp.elevate_1796189776.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.elevateapp.kamino.kamino_1796189237",
     "app_name": "Balance: Meditation \u0026 Sleep",
     "version": "1.216.0",
