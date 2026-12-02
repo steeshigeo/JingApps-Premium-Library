@@ -1,5 +1,19 @@
 [
   {
+    "id": "sato.tokyo.ai-art_1796201246",
+    "app_name": "AI Photo Painting Generator",
+    "version": "3.23.49",
+    "min_ios": "15.0",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/sato.tokyo.ai-art_1796201246.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "f1.widgets.app_1796201126",
     "app_name": "Race Widgets: F1 Live Timing",
     "version": "2.3.1",
