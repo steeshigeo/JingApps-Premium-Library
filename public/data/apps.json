@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.intsig.CamScannerLite_1796186018",
+    "app_name": "CamScanner - PDF Scanner App",
+    "version": "7.30.6",
+    "min_ios": "15.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.intsig.CamScannerLite_1796186018.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.offlinemusic_1796185790",
     "app_name": "Offline Music Player",
     "version": "4.0.3",
