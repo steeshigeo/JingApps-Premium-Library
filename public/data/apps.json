@@ -1,5 +1,19 @@
 [
   {
+    "id": "droom.sleepIfUCanFree_1796200281",
+    "app_name": "Alarmy - Loud alarm clock",
+    "version": "26.44.0",
+    "min_ios": "17.0",
+    "category": "Lifestyle",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/droom.sleepIfUCanFree_1796200281.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "vladchechura.VocabularyEN_1796200141",
     "app_name": "MyVocab",
     "version": "2.0.3",
