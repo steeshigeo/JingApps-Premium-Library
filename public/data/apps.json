@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.gingerlabs.Notability_1796203563",
+    "app_name": "Notability: AI Notes \u0026 Study",
+    "version": "16.15",
+    "min_ios": "18.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.gingerlabs.Notability_1796203563.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.nero.erasee.remove.background_1796203206",
     "app_name": "Background Remover +",
     "version": "2.11.2",
