@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.penguinworks.Data-Pill_1796202986",
+    "app_name": "Data Pill: Data Monitor",
+    "version": "3.4.0",
+    "min_ios": "15.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "it.knowledgeworks.bustaexpenses_1796202869",
     "app_name": "Receipt Tracker Smart Receipts",
     "version": "3.2.1",
