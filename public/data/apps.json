@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.photopills.photopills_1796216141",
+    "app_name": "PhotoPills",
+    "version": "2.13.27",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Decrypted Paid Apps on App Store",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Decrypted IPA - Paid Apps on App Store",
+    "thumbnail": "/thumbnails/com.photopills.photopills_1796216141.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.resonantcavity.Voloco_1796204590",
     "app_name": "Voloco: Vocal Recording Studio",
     "version": "10.0.0",
