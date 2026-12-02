@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.joogps.push_1796203046",
+    "app_name": "pushr",
+    "version": "2.0",
+    "min_ios": "17.6",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.joogps.push_1796203046.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.penguinworks.Data-Pill_1796202986",
     "app_name": "Data Pill: Data Monitor",
     "version": "3.4.0",
