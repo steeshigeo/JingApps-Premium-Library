@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.agent.super.extension.safari_1796195831",
+    "app_name": "Super Agent for Safari",
+    "version": "4.7.9",
+    "min_ios": "17",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.agent.super.extension.safari_1796195831.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "com.myfitnesspal.mfp_1796195791",
     "app_name": "MyFitnessPal: Calorie Counter",
     "version": "26.47.0",
