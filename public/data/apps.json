@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.getmimo.mimo_1796186358",
+    "app_name": "Mimo: Learn Python Coding \u0026 AI",
+    "version": "12.38.0",
+    "min_ios": "18.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "SteeShigeo \u0026 Blatantz",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "/thumbnails/com.getmimo.mimo_1796186358.jpg",
+    "updated_at": "2026-12-02"
+  },
+  {
     "id": "ru.routes.peakvisor_1796186193",
     "app_name": "Hiking and Skiing - PeakVisor",
     "version": "5.127",
