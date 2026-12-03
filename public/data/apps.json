@@ -1,5 +1,19 @@
 [
   {
+    "id": "io.rodneyapps.LPN012-MultiCam_1796325163",
+    "app_name": "DuoShot - Dual Camera Recorder",
+    "version": "1.6.3",
+    "min_ios": "17",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/io.rodneyapps.LPN012-MultiCam_1796325163.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.niko.PocketWidgetsApp_1796325156",
     "app_name": "Koco Widgets: App Launcher",
     "version": "1.28.10",
