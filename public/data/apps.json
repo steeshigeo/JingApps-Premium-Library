@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.retrytech.TimeTag_1796325112",
+    "app_name": "Timestamp Camera: CamTag GPS",
+    "version": "1.0.8",
+    "min_ios": "18.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.retrytech.TimeTag_1796325112.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "app.quanto.quanto_1796325106",
     "app_name": "Quanto: Budget Expense Tracker",
     "version": "1.12.0",
