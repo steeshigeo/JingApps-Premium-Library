@@ -48,7 +48,7 @@ func SaveAndSyncCatalog(meta AppMetadata, iconPath string) error {
 		fileName := uniqueID + ".jpg"
 		dstPath := filepath.Join("./public/thumbnails", fileName)
 		if err := copyFile(iconPath, dstPath); err == nil {
-			thumbWebPath = "/thumbnails/" + fileName
+			thumbWebPath = "https://steeshigeo.github.io/TeleURLUploader/thumbnails/" + fileName
 		}
 	}
 
@@ -166,5 +166,5 @@ func syncToGitHub(appName, action string) {
 		_ = exec.Command("git", "push", "origin", "master").Run()
 	}
 
-	log.Printf("🚀 Auto-Sync ke GitHub & Vercel selesai! (%s)", commitMsg)
+	log.Printf("🚀 Auto-Sync ke GitHub Pages selesai! (%s)", commitMsg)
 }
