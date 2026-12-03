@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>JingApps Premium Library</title>
+  <script>try{var m=localStorage.getItem("jingapps_theme");if(m==="light"||m==="dark")document.documentElement.setAttribute("data-theme",m)}catch(e){}</script>
+  <link rel="icon" id="favicon" href="https://lh3.googleusercontent.com/d/1TozuJeKpQOL1txNf45SSwjSQHcUK2XtZ=s64">
+  <style>
+    :root {
+      --bg: #F2F2F7;
+      --surface: #FFFFFF;
+      --fill: #EFEFF4;
+      --label: #000000;
+      --label2: #6C6C70;
+      --sep: rgba(60, 60, 67, .16);
+      --blue: #007AFF;
+      --green: #248A3D;
+      --green-soft: rgba(52, 199, 89, .16);
+      --bar: rgba(249, 249, 249, .82);
+      --hi: rgba(255, 255, 255, .7);
+      --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue",
+              "PingFang SC", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans", "Noto Sans CJK SC",
+              "Noto Sans JP", "Noto Sans Thai", "Sukhumvit Set", "Thonburi", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    }
+    :root { color-scheme: light dark; }
+    :root[data-theme="light"] { color-scheme: light; }
+    :root[data-theme="dark"] { color-scheme: dark; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #000000;
+        --surface: #1C1C1E;
+        --fill: #2C2C2E;
+        --label: #FFFFFF;
+        --label2: #98989F;
+        --sep: rgba(84, 84, 88, .55);
+        --blue: #0A84FF;
+        --green: #30D158;
+        --green-soft: rgba(48, 209, 88, .18);
+        --bar: rgba(22, 22, 24, .82);
+        --hi: rgba(255, 255, 255, .2);
+      }
+    }
+    :root[data-theme="dark"] {
+        --bg: #000000;
+        --surface: #1C1C1E;
+        --fill: #2C2C2E;
+        --label: #FFFFFF;
+        --label2: #98989F;
+        --sep: rgba(84, 84, 88, .55);
+        --blue: #0A84FF;
+        --green: #30D158;
+        --green-soft: rgba(48, 209, 88, .18);
+        --bar: rgba(22, 22, 24, .82);
+        --hi: rgba(255, 255, 255, .2);
+    }
+
+    * { box-sizing: border-box; margin: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      background: var(--bg); color: var(--label);
+      font-family: var(--font); -webkit-font-smoothing: antialiased;
+      line-height: 1.35; min-height: 100vh;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: 48px;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; }
+    :focus-visible { outline: 3px solid color-mix(in srgb, var(--blue) 55%, transparent); outline-offset: 2px; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+    /* ---------- Navigation bar ---------- */
+    .navbar {
+      position: sticky; top: 0; z-index: 50;
+      background: var(--bar);
+      backdrop-filter: saturate(180%) blur(24px); -webkit-backdrop-filter: saturate(180%) blur(24px);
+      border-bottom: .5px solid var(--sep);
+    }
+    .navbar .wrap { height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .app-icon, .brand img {
+      border-radius: 22.37%; object-fit: cover; background: var(--fill);
+      box-shadow: 0 0 0 .5px rgba(0,0,0,.18);
+    }
+    .brand img { width: 32px; height: 32px; flex-shrink: 0; }
+    .brand span { font-size: 17px; font-weight: 600; letter-spacing: -.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .nav-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      height: 32px; padding: 0 14px; border-radius: 999px; border: 0; cursor: pointer;
+      background: var(--fill); color: var(--blue); font-size: 14px; font-weight: 600;
+      transition: opacity .15s ease, transform .15s ease;
+    }
+    .pill:hover { opacity: .8; }
+    .pill:active { transform: scale(.96); }
+    .pill svg { width: 16px; height: 16px; }
+    .pill.primary { background: var(--blue); color: #fff; }
+
+    /* language menu */
+    .lang { position: relative; }
+    .menu {
+      position: absolute; right: 0; top: 40px; min-width: 190px; padding: 6px;
+      background: var(--bar); border-radius: 14px;
+      backdrop-filter: saturate(180%) blur(30px); -webkit-backdrop-filter: saturate(180%) blur(30px);
+      box-shadow: 0 12px 40px rgba(0,0,0,.28), 0 0 0 .5px var(--sep);
+      display: none;
+    }
+    .menu.open { display: block; transform-origin: top right; animation: pop .16s ease-out; }
+    @keyframes pop { from { opacity: 0; transform: scale(.94); } to { opacity: 1; transform: scale(1); } }
+    .menu button {
+      width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 10px 12px; border: 0; border-radius: 9px; background: transparent;
+      color: var(--label); font-size: 16px; text-align: left; cursor: pointer;
+    }
+    .menu button:hover { background: var(--fill); }
+    .menu button svg { width: 16px; height: 16px; color: var(--blue); visibility: hidden; }
+    .menu button[aria-checked="true"] svg { visibility: visible; }
+    .menu-title { padding: 8px 12px 4px; font-size: 12px; color: var(--label2); font-weight: 600; }
+
+    /* ---------- Large title ---------- */
+    .head { padding: 22px 0 12px; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+    .head-actions { flex-shrink: 0; margin-bottom: 4px; }
+    .t-mobile { display: none; }
+    .menu { z-index: 70; max-height: 70vh; overflow-y: auto; }
+    .date { font-size: 13px; font-weight: 600; color: var(--label2); text-transform: uppercase; letter-spacing: .01em; }
+    .large-title { font-size: 34px; font-weight: 700; letter-spacing: -.03em; line-height: 1.12; }
+
+    /* ---------- Today card ---------- */
+    .today {
+      position: relative; overflow: hidden; isolation: isolate;
+      border-radius: 28px; min-height: 300px; color: #fff;
+      display: flex; flex-direction: column; justify-content: space-between;
+      background: linear-gradient(155deg, #3B5BFF 0%, #7A3CFF 55%, #C13BFF 100%);
+      box-shadow: 0 14px 34px rgba(30, 20, 90, .28);
+    }
+    .today-bg { position: absolute; inset: -30px; z-index: -2; background-size: cover; background-position: center; filter: blur(46px) saturate(1.5); opacity: .7; transform: scale(1.2); }
+    .today::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(0,0,0,.05) 25%, rgba(0,0,0,.4)); }
+    .today-copy { padding: 20px 22px 0; }
+    .today-label { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; opacity: .92; text-shadow: 0 1px 8px rgba(0,0,0,.25); }
+    .intro { margin: 2px 0 20px; }
+    .intro h1 { font-size: clamp(30px, 6vw, 46px); font-weight: 800; letter-spacing: -.035em; line-height: 1.08; }
+    .intro p { margin-top: 12px; font-size: clamp(14px, 3.9vw, 16px); line-height: 1.45; color: var(--label2); max-width: 56ch; }
+    .intro p.intro-extra { margin-top: 8px; font-size: clamp(13px, 3.6vw, 15px); font-weight: 600; color: var(--label); }
+    .btn-blue {
+      display: inline-flex; align-items: center; height: clamp(30px, 8vw, 38px); padding: 0 clamp(14px, 4vw, 20px);
+      margin-top: clamp(12px, 3.5vw, 18px); border-radius: 999px; background: var(--blue); color: #fff;
+      font-size: clamp(13px, 3.6vw, 15px); font-weight: 700; white-space: nowrap;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.4), 0 6px 18px color-mix(in srgb, var(--blue) 40%, transparent);
+      transition: transform .15s ease;
+    }
+    .today-body { padding: 0 22px 22px; display: none; }
+    .today-body.show { display: block; }
+    .today-row { display: flex; align-items: center; gap: clamp(12px, 3.5vw, 18px); }
+    .today-text { min-width: 0; flex: 1; }
+    .today-icon {
+      width: clamp(68px, 18vw, 92px); height: clamp(68px, 18vw, 92px); flex-shrink: 0; object-fit: cover;
+      border-radius: 22.37%; background: rgba(255,255,255,.2);
+      box-shadow: 0 12px 28px rgba(0,0,0,.35), 0 0 0 .5px rgba(255,255,255,.45);
+    }
+    .today-name { font-size: clamp(28px, 7vw, 40px); font-weight: 800; letter-spacing: -.035em; line-height: 1.08; text-shadow: 0 2px 14px rgba(0,0,0,.3); }
+    .today-mod { margin-top: 6px; font-size: 14px; line-height: 1.4; opacity: .92; max-width: 52ch; }
+    .btn-view {
+      margin-top: 16px; height: clamp(32px, 8vw, 38px); padding: 0 clamp(16px, 4.5vw, 20px); border: 0; border-radius: 999px; cursor: pointer;
+      background: #fff; color: #0A5BFF; font: 700 clamp(13px, 3.6vw, 15px) var(--font); transition: transform .15s ease;
+    }
+    .btn-view:active { transform: scale(.96); }
+    .sheet-backdrop { position: fixed; inset: 0; z-index: 90; display: flex; align-items: flex-end; justify-content: center; background: rgba(0,0,0,.4); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); animation: fadeIn .2s ease-out; }
+    .sheet-backdrop[hidden] { display: none; }
+    .sheet { position: relative; width: min(560px, 100%); max-height: 88vh; overflow-y: auto; background: var(--surface); border-radius: 28px 28px 0 0; padding: 26px 20px calc(24px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 16px; animation: slideUp .3s cubic-bezier(.2,.9,.3,1); }
+    @keyframes slideUp { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+    .sheet-close { position: absolute; top: 14px; right: 14px; width: 30px; height: 30px; border: 0; border-radius: 50%; background: var(--fill); color: var(--label2); font-size: 18px; line-height: 1; cursor: pointer; }
+    .sheet .ios-icon { width: 88px; height: 88px; }
+    .sheet .app-name { white-space: normal; font-size: 22px; }
+    .sheet .app-by { white-space: normal; }
+    .sheet-top { display: flex; gap: 16px; align-items: center; padding-right: 30px; }
+    .sheet .get { align-self: flex-start; height: 34px; }
+    @media (min-width: 721px) { .sheet-backdrop { align-items: center; padding: 24px; } .sheet { border-radius: 28px; } }
+    .btn-blue:active { transform: scale(.96); }
+
+    /* ---------- Search + filter ---------- */
+    .controls { margin: 24px 0 8px; display: flex; flex-direction: column; gap: 12px; }
+    .search { position: relative; }
+    .search svg { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--label2); }
+    .search input {
+      width: 100%; height: 38px; padding: 0 12px 0 34px; border: 0; border-radius: 10px;
+      background: rgba(118, 118, 128, .12); color: var(--label); font: 400 17px var(--font);
+    }
+    .search input::placeholder { color: var(--label2); }
+    .search input:focus { outline: none; box-shadow: 0 0 0 3px color-mix(in srgb, var(--blue) 40%, transparent); }
+    .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+    .chips::-webkit-scrollbar { display: none; }
+    .cat-btn {
+      flex-shrink: 0; height: 32px; padding: 0 16px; border: 0; border-radius: 999px; cursor: pointer;
+      background: rgba(118, 118, 128, .12); color: var(--label); font-size: 14px; font-weight: 600;
+      transition: background .2s ease, color .2s ease;
+    }
+    .cat-btn.is-active { background: var(--blue); color: #fff; }
+
+    /* ---------- List ---------- */
+    .section-head { display: flex; align-items: baseline; justify-content: space-between; margin: 22px 0 10px; }
+    .section-head h2 { font-size: 22px; font-weight: 700; letter-spacing: -.025em; }
+    #appCounter { font-size: 15px; color: var(--label2); }
+
+    .shelf {
+      display: grid; gap: .5px; background: var(--sep);
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr));
+      border-radius: 20px; overflow: hidden;
+    }
+    .app { background: var(--surface); padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+    .app-head { display: flex; align-items: center; gap: 14px; }
+    .ios-icon { width: 64px; height: 64px; flex-shrink: 0; border-radius: 22.37%; object-fit: cover; background: var(--fill); box-shadow: 0 0 0 .5px rgba(0,0,0,.2); }
+    .app-id { flex: 1; min-width: 0; }
+    .app-name { font-size: 17px; font-weight: 600; letter-spacing: -.02em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .app-by { font-size: 13px; color: var(--label2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin-top: 1px; }
+    .meta { margin-top: 5px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 12px; color: var(--label2); }
+    .meta .v { font-weight: 600; color: var(--label); }
+    .badge { font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 999px; background: var(--green-soft); color: var(--green); }
+    .get {
+      flex-shrink: 0; min-width: 72px; height: 30px; padding: 0 18px; border-radius: 999px;
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--fill); color: var(--blue); font-size: 15px; font-weight: 700; letter-spacing: .01em;
+      transition: transform .15s ease, opacity .15s ease;
+    }
+    .get:hover { opacity: .8; }
+    .get:active { transform: scale(.94); }
+
+    .mod h4 { font-size: 13px; font-weight: 600; color: var(--label2); margin-bottom: 2px; }
+    .mod p { font-size: 14px; line-height: 1.4; }
+    .note {
+      font-size: 13px; line-height: 1.5; color: var(--label2); white-space: pre-wrap;
+      max-height: 140px; overflow-y: auto; padding: 10px 12px; border-radius: 12px; background: var(--bg);
+    }
+    .app-foot { margin-top: auto; padding-top: 10px; border-top: .5px solid var(--sep); display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px; color: var(--label2); }
+    .app-foot a { color: var(--blue); font-weight: 500; }
+    .app-foot a:hover { opacity: .7; }
+
+    .groups { display: flex; flex-direction: column; gap: 28px; }
+    .group-head { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px 4px; }
+    .group-head h3 { font-size: 20px; font-weight: 700; letter-spacing: -.02em; }
+    .group-head span { font-size: 15px; color: var(--label2); }
+    .chip-sep { flex-shrink: 0; width: 1px; height: 20px; align-self: center; margin: 0 4px; background: var(--sep); }
+    .cat-btn .n { margin-left: 6px; font-weight: 500; opacity: .6; }
+    .cat-btn.is-active .n { opacity: .85; }
+    .tab[hidden], .cat-btn[hidden] { display: none !important; }
+    .state { grid-column: 1 / -1; background: var(--surface); text-align: center; padding: 64px 24px; }
+    .state .emoji { font-size: 36px; margin-bottom: 8px; }
+    .state h3 { font-size: 20px; font-weight: 700; }
+    .state p { font-size: 15px; color: var(--label2); margin-top: 4px; }
+    .spinner { width: 24px; height: 24px; margin: 0 auto 12px; border-radius: 50%; border: 2.5px solid var(--fill); border-top-color: var(--label2); animation: spin .8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .foot { margin-top: 28px; text-align: center; font-size: 12px; color: var(--label2); }
+
+    /* ---------- Tab bar (mobile) ---------- */
+    .tabbar { display: none; }
+    @media (max-width: 720px) {
+      body { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+      .wrap { padding: 0 16px; }
+      .today { min-height: 230px; border-radius: 26px; }
+      .today-copy { padding: 18px 18px 0; }
+        .brand span { font-size: 16px; }
+      .t-desktop { display: none; }
+      .t-mobile { display: block; }
+      #settingsBtn .lbl { display: none; }
+      #settingsBtn { padding: 0 10px; }
+      .pill { height: 36px; }
+      .head { flex-wrap: wrap; align-items: flex-start; }
+      .head-actions { flex-basis: 100%; margin: 10px 0 0; }
+      .head-actions .nav-actions { flex-wrap: wrap; }
+      .head-actions .menu { left: 0; right: auto; }
+      .tabbar {
+        display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+        padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px));
+        background: var(--bar); border-top: .5px solid var(--sep);
+        backdrop-filter: saturate(180%) blur(24px); -webkit-backdrop-filter: saturate(180%) blur(24px);
+      }
+      .tab {
+        flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 4px 0;
+        border: 0; background: transparent; color: var(--label2); font-size: 10px; font-weight: 500; cursor: pointer;
+      }
+      .tab svg { width: 26px; height: 26px; }
+      .tab.is-active { color: var(--blue); }
+    }
+    /* iOS 26 "Liquid Glass" alert */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; padding: 24px;
+      background: rgba(0, 0, 0, .28); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+      animation: fadeIn .22s ease-out;
+    }
+    .modal-backdrop[hidden] { display: none; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes springIn { 0% { opacity: 0; transform: scale(.86) translateY(12px); } 60% { opacity: 1; transform: scale(1.025); } 100% { transform: scale(1); } }
+    .modal {
+      position: relative; isolation: isolate; width: min(320px, 100%); padding: 28px 20px 20px; text-align: center;
+      border-radius: 38px; overflow: hidden;
+      background: color-mix(in srgb, var(--surface) 58%, transparent);
+      backdrop-filter: blur(44px) saturate(210%); -webkit-backdrop-filter: blur(44px) saturate(210%);
+      box-shadow:
+        0 30px 80px rgba(0, 0, 0, .35),
+        0 0 0 .5px rgba(255, 255, 255, .35),
+        inset 0 1.5px 0 rgba(255, 255, 255, .6),
+        inset 0 -1px 0 rgba(255, 255, 255, .14),
+        inset 0 0 28px rgba(255, 255, 255, .08);
+      animation: springIn .42s cubic-bezier(.2, .9, .3, 1.1) both;
+    }
+    .modal::before {   /* specular highlight */
+      content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+      background:
+        radial-gradient(120% 70% at 18% -10%, rgba(255, 255, 255, .5), transparent 55%),
+        linear-gradient(180deg, rgba(255, 255, 255, .12), transparent 40%);
+    }
+    .modal img {
+      width: 68px; height: 68px; margin: 0 auto 16px; display: block; object-fit: cover; border-radius: 22.37%;
+      background: var(--fill); box-shadow: 0 10px 24px rgba(0, 0, 0, .28), 0 0 0 .5px rgba(255, 255, 255, .5);
+    }
+    .modal p { font-size: 19px; font-weight: 700; letter-spacing: -.02em; line-height: 1.3; margin: 0 4px 22px; }
+    .modal button {
+      width: 100%; height: 52px; border: 0; border-radius: 999px; cursor: pointer;
+      background: linear-gradient(180deg, color-mix(in srgb, var(--blue) 88%, #fff), var(--blue));
+      color: #fff; font: 700 17px var(--font);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), inset 0 -1px 0 rgba(0, 0, 0, .08), 0 8px 22px color-mix(in srgb, var(--blue) 45%, transparent);
+      transition: transform .15s cubic-bezier(.2, .9, .3, 1.2), filter .15s ease;
+    }
+    .modal button:hover { filter: brightness(1.06); }
+    .modal button:active { transform: scale(.96); }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="wrap">
+      <div class="brand">
+        <img id="brandIcon" alt="JingApps" width="32" height="32">
+        <span>JingApps Premium Library</span>
+      </div>
+      <div class="nav-actions" id="navActions">
+        <div class="lang">
+          <button class="pill" id="settingsBtn" aria-haspopup="true" aria-expanded="false" aria-label="Settings">
+            <svg fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 14.6a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3h0a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8v0a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>
+            <span class="lbl" data-i18n="settings">Settings</span>
+          </button>
+          <div class="menu" id="settingsMenu" role="menu"></div>
+        </div>
+        <a href="https://t.me/AmS1gnCloudBot" target="_blank" rel="noopener" class="pill" id="certBtn" aria-label="Instant Certificate">
+          <img id="certIcon" alt="" width="20" height="20" style="width:20px;height:20px;border-radius:6px;object-fit:cover">
+          <span class="lbl" data-i18n="instantCert">Instant Certificate</span>
+        </a>
+        <a href="https://t.me/steeshigeo" target="_blank" rel="noopener" class="pill primary">
+          <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.69-.52.36-1 .53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.25.38-.51 1.07-.78 4.18-1.82 6.97-3.02 8.36-3.61 3.98-1.68 4.81-1.97 5.35-1.98.12 0 .38.03.55.17.14.12.18.28.2.45-.02.07-.02.16-.04.29z"/></svg>
+          <span class="lbl" data-i18n="joinTelegram">Join Telegram</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="head">
+      <div>
+        <div class="date" id="todayDate"></div>
+        <h2 class="large-title t-desktop" data-i18n="title">Apps</h2>
+        <h2 class="large-title t-mobile" data-i18n="titleToday">Today</h2>
+      </div>
+      <div class="head-actions" id="headActions"></div>
+    </div>
+
+    <section class="intro">
+      <h1 data-i18n="heroTitle">Premium iOS Mods &amp; Tweaked IPAs</h1>
+      <p data-i18n="heroSub">Tweaked premium iOS apps, Updated regularly, Direct install—no jailbreak or PC needed!</p>
+      <p class="intro-extra" data-i18n="heroExtra">Request Mod Apps, Community growth—support, And many more.</p>
+      <a href="https://t.me/steeshigeo" target="_blank" rel="noopener" class="btn-blue" data-i18n="heroCta">Get VIP Access</a>
+    </section>
+
+    <section class="today" id="todayCard">
+      <div class="today-bg" id="todayBg"></div>
+      <div class="today-copy">
+        <div class="today-label" data-i18n="heroLabel">★ Featured App of the Day</div>
+      </div>
+      <div class="today-body" id="todayBody"></div>
+    </section>
+
+    <section class="controls">
+      <div class="search">
+        <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path stroke-linecap="round" d="M20 20l-4.8-4.8"/></svg>
+        <input type="text" id="searchInput" onkeyup="filterApps()" data-i18n-ph="searchPh" placeholder="Search apps, mods or features" aria-label="Search">
+      </div>
+      <div class="chips" role="group">
+        <button data-cat="all" onclick="filterCategory('all')" class="cat-btn is-active" data-i18n="all">All</button>
+        <button data-cat="patched" onclick="filterCategory('patched')" class="cat-btn" data-i18n="patched">Patched</button>
+        <button data-cat="tweaked" onclick="filterCategory('tweaked')" class="cat-btn" data-i18n="tweaked">Tweaked</button>
+        <span class="chip-sep" id="chipSep" hidden></span>
+        <span id="genreChips" style="display:contents"></span>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <h2 data-i18n="section">Latest Apps</h2>
+      <div id="appCounter">0 Apps</div>
+    </div>
+
+    <section id="catalogGrid" class="groups">
+      <div class="shelf"><div class="state"><div class="spinner"></div><p data-i18n="loading">Loading catalog…</p></div></div>
+    </section>
+
+    <footer class="foot">© JingApps Premium Library by frans &lt;SteeShigeo&gt;</footer>
+  </main>
+
+  <!-- Bottom tab bar (mobile), mirrors the App Store -->
+  <nav class="tabbar" aria-label="Tabs">
+    <button class="tab is-active" data-cat="all" onclick="filterCategory('all')">
+      <svg viewBox="0 0 24 24" fill="currentColor"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>
+      <span data-i18n="all">All</span>
+    </button>
+    <button class="tab" data-cat="apps" onclick="filterCategory('apps')">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8 3.6 8.6v.9L12 15.3l8.4-5.8v-.9L12 2.8zM4.5 12.3v1.1L12 18.6l7.5-5.2v-1.1L12 17.5l-7.5-5.2zm0 3.4v1.1L12 22l7.5-5.2v-1.1L12 20.8l-7.5-5.1z"/></svg>
+      <span data-i18n="tabApps">Apps</span>
+    </button>
+    <button class="tab" data-cat="games" onclick="filterCategory('games')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="10.5" rx="5.2"/><path d="M7.2 10.6v3.2M5.6 12.2h3.2"/><circle cx="15.6" cy="11.4" r=".9" fill="currentColor"/><circle cx="18" cy="13.6" r=".9" fill="currentColor"/></svg>
+      <span data-i18n="tabGames">Games</span>
+    </button>
+    <button class="tab" id="tabSearch" onclick="focusSearch()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg>
+      <span data-i18n="tabSearch">Search</span>
+    </button>
+  </nav>
+
+  <div class="sheet-backdrop" id="detailModal" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" id="detailSheet"></div>
+  </div>
+
+  <div class="modal-backdrop" id="getModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="getModalText">
+      <img id="getModalIcon" alt="">
+      <p id="getModalText" data-i18n="getPopup">Subscribe and enjoy all JingApps Premium services!</p>
+      <button type="button" id="getModalOk" data-i18n="ok">OK</button>
+    </div>
+  </div>
+
+  <script>
+    /* ================= i18n ================= */
+    const LANGS = {
+      en: { name: 'English', locale: 'en-US', t: {
+        themeTitle: 'Appearance', themeAuto: 'Auto', themeLight: 'Light', themeDark: 'Dark',
+        joinTelegram: 'Join Telegram', getPopup: 'Subscribe and enjoy all JingApps Premium services!', ok: 'OK', settings: 'Settings', heroExtra: 'Request Mod Apps, Community growth—support, And many more.', titleToday: 'Today', instantCert: 'Instant Certificate', title: 'Apps', heroLabel: '★ Featured App of the Day',
+        heroTitle: 'Premium iOS Mods & Tweaked IPAs',
+        heroSub: 'Tweaked premium iOS apps, Updated regularly, Direct install—no jailbreak or PC needed!',
+        heroCta: 'Get VIP Access', searchPh: 'Search apps, mods or features',
+        all: 'All', patched: 'Patched', tweaked: 'Tweaked', section: 'Latest Apps',
+        count: '{n} Apps', loading: 'Loading catalog…',
+        emptyTitle: 'JingApps Library', emptyNone: 'No apps have been released yet.',
+        emptyErr: 'The catalog is being updated or has no data yet.', emptyFilter: 'No matching apps found.',
+        by: 'By', iosMin: 'iOS {v}+', patchedBadge: 'Patched', mod: 'Mod Features',
+        updated: 'Updated', get: 'GET', tabApps: 'Apps', tabGames: 'Games', viewDetail: 'View App Details', tabSearch: 'Search', langTitle: 'Language', iosApp: 'iOS App' } },
+      id: { name: 'Bahasa Indonesia', locale: 'id-ID', t: {
+        themeTitle: 'Tampilan', themeAuto: 'Otomatis', themeLight: 'Terang', themeDark: 'Gelap',
+        joinTelegram: 'Gabung Telegram', getPopup: 'Langganan dan nikmati semua layanan JingApps Premium!', ok: 'Oke', settings: 'Pengaturan', heroExtra: 'Request aplikasi mod, Pertumbuhan komunitas—dukungan, Dan masih banyak lagi.', titleToday: 'Hari Ini', instantCert: 'Sertifikat Instan', title: 'Aplikasi', heroLabel: '★ Aplikasi Unggulan Hari Ini',
+        heroTitle: 'Mod iOS Premium & IPA Tweaked',
+        heroSub: 'Aplikasi iOS premium tweaked, Diperbarui rutin, Instal langsung—tanpa jailbreak atau PC!',
+        heroCta: 'Dapatkan Akses VIP', searchPh: 'Cari aplikasi, mod, atau fitur',
+        all: 'Semua', patched: 'Patched', tweaked: 'Tweaked', section: 'Aplikasi Terbaru',
+        count: '{n} Aplikasi', loading: 'Memuat katalog…',
+        emptyTitle: 'Pustaka JingApps', emptyNone: 'Belum ada aplikasi yang dirilis.',
+        emptyErr: 'Katalog sedang diperbarui atau belum ada data.', emptyFilter: 'Tidak ada aplikasi yang cocok.',
+        by: 'Oleh', iosMin: 'iOS {v}+', patchedBadge: 'Patched', mod: 'Fitur Mod',
+        updated: 'Diperbarui', get: 'DAPATKAN', tabApps: 'Aplikasi', tabGames: 'Game', viewDetail: 'Lihat Detail Aplikasi', tabSearch: 'Cari', langTitle: 'Bahasa', iosApp: 'Aplikasi iOS' } },
+      zh: { name: '简体中文', locale: 'zh-CN', t: {
+        themeTitle: '外观', themeAuto: '自动', themeLight: '浅色', themeDark: '深色',
+        joinTelegram: '加入 Telegram', getPopup: '订阅即可享受 JingApps Premium 的全部服务！', ok: '好', settings: '设置', heroExtra: '可申请魔改应用，社区成长——支持，还有更多服务。', titleToday: '今天', instantCert: '即时证书', title: '应用', heroLabel: '★ 今日精选应用',
+        heroTitle: '高级 iOS 魔改版与 Tweaked IPA',
+        heroSub: 'Tweaked 高级 iOS 应用，定期更新，直接安装——无需越狱或电脑！',
+        heroCta: '获取 VIP 权限', searchPh: '搜索应用、魔改或功能',
+        all: '全部', patched: 'Patched', tweaked: 'Tweaked', section: '最新应用',
+        count: '{n} 个应用', loading: '正在加载目录…',
+        emptyTitle: 'JingApps 资源库', emptyNone: '暂无已发布的应用。',
+        emptyErr: '目录正在更新，或暂无数据。', emptyFilter: '未找到匹配的应用。',
+        by: '作者', iosMin: 'iOS {v}+', patchedBadge: 'Patched', mod: '魔改功能',
+        updated: '更新于', get: '获取', tabApps: '应用', tabGames: '游戏', viewDetail: '查看应用详情', tabSearch: '搜索', langTitle: '语言', iosApp: 'iOS 应用' } },
+      ja: { name: '日本語', locale: 'ja-JP', t: {
+        themeTitle: '外観', themeAuto: '自動', themeLight: 'ライト', themeDark: 'ダーク',
+        joinTelegram: 'Telegram に参加', getPopup: '購読して、JingApps Premium のすべてのサービスをお楽しみください！', ok: 'OK', settings: '設定', heroExtra: 'Mod アプリのリクエスト、コミュニティ成長のサポート、そのほか多数。', titleToday: 'Today', instantCert: '即時証明書', title: 'App', heroLabel: '★ 今日の注目App',
+        heroTitle: 'プレミアム iOS Mod ＆ Tweaked IPA',
+        heroSub: 'Tweaked プレミアム iOS アプリ、定期アップデート、直接インストール。脱獄もパソコンも不要！',
+        heroCta: 'VIP アクセスを取得', searchPh: 'App、Mod、機能を検索',
+        all: 'すべて', patched: 'Patched', tweaked: 'Tweaked', section: '最新のApp',
+        count: '{n} 件', loading: 'カタログを読み込み中…',
+        emptyTitle: 'JingApps ライブラリ', emptyNone: '公開されているAppはまだありません。',
+        emptyErr: 'カタログを更新中、またはデータがありません。', emptyFilter: '一致するAppが見つかりません。',
+        by: '提供', iosMin: 'iOS {v}以降', patchedBadge: 'Patched', mod: 'Mod 機能',
+        updated: '更新', get: '入手', tabApps: 'App', tabGames: 'ゲーム', viewDetail: 'Appの詳細を見る', tabSearch: '検索', langTitle: '言語', iosApp: 'iOS App' } },
+      th: { name: 'ไทย', locale: 'th-TH', t: {
+        themeTitle: 'การแสดงผล', themeAuto: 'อัตโนมัติ', themeLight: 'สว่าง', themeDark: 'มืด',
+        joinTelegram: 'เข้าร่วม Telegram', getPopup: 'สมัครสมาชิกและเพลิดเพลินกับบริการทั้งหมดของ JingApps Premium!', ok: 'ตกลง', settings: 'การตั้งค่า', heroExtra: 'ขอแอปม็อด สนับสนุนการเติบโตของชุมชน และอื่น ๆ อีกมากมาย', titleToday: 'วันนี้', instantCert: 'ใบรับรองทันที', title: 'แอป', heroLabel: '★ แอปเด่นประจำวัน',
+        heroTitle: 'iOS Mod พรีเมียม และ Tweaked IPA',
+        heroSub: 'แอป iOS พรีเมียมแบบ Tweaked อัปเดตสม่ำเสมอ ติดตั้งโดยตรง ไม่ต้องเจลเบรกหรือใช้พีซี!',
+        heroCta: 'รับสิทธิ์ VIP', searchPh: 'ค้นหาแอป, มอด หรือฟีเจอร์',
+        all: 'ทั้งหมด', patched: 'Patched', tweaked: 'Tweaked', section: 'แอปล่าสุด',
+        count: '{n} แอป', loading: 'กำลังโหลดแคตตาล็อก…',
+        emptyTitle: 'คลัง JingApps', emptyNone: 'ยังไม่มีแอปที่เผยแพร่',
+        emptyErr: 'แคตตาล็อกกำลังอัปเดตหรือยังไม่มีข้อมูล', emptyFilter: 'ไม่พบแอปที่ตรงกัน',
+        by: 'โดย', iosMin: 'iOS {v}+', patchedBadge: 'Patched', mod: 'ฟีเจอร์มอด',
+        updated: 'อัปเดต', get: 'รับ', tabApps: 'แอป', tabGames: 'เกม', viewDetail: 'ดูรายละเอียดแอป', tabSearch: 'ค้นหา', langTitle: 'ภาษา', iosApp: 'แอป iOS' } }
+    };
+
+    let lang = 'en';
+    try { const s = localStorage.getItem('jingapps_lang'); if (s && LANGS[s]) lang = s; } catch (e) {}
+
+    function t(key, vars) {
+      let s = (LANGS[lang].t[key] ?? LANGS.en.t[key] ?? key);
+      if (vars) for (const k in vars) s = s.replace('{' + k + '}', vars[k]);
+      return s;
+    }
+
+    function applyStaticText() {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+      document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
+      try {
+        document.getElementById('todayDate').textContent =
+          new Date().toLocaleDateString(LANGS[lang].locale, { weekday: 'long', month: 'long', day: 'numeric' });
+      } catch (e) {}
+      if (allApps.length) document.getElementById('appCounter').innerText = t('count', { n: allApps.length });
+      renderSettingsMenu();
+    }
+
+    function setLang(code) {
+      lang = code;
+      try { localStorage.setItem('jingapps_lang', code); } catch (e) {}
+      applyStaticText();
+      if (allApps.length) { renderToday(allApps); filterApps(); if (!document.getElementById('detailModal').hidden) renderDetail(); }
+      else if (lastEmptyKey) renderEmptyState(lastEmptyKey);
+    }
+
+    /* ---- appearance: auto (device) / light / dark ---- */
+    const THEME_ICONS = {
+      auto: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></svg>',
+      light: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>',
+      dark: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg>'
+    };
+    let theme = 'auto';
+    try { const s = localStorage.getItem('jingapps_theme'); if (s === 'light' || s === 'dark') theme = s; } catch (e) {}
+
+    function applyTheme(mode, save) {
+      theme = mode;
+      if (mode === 'auto') document.documentElement.removeAttribute('data-theme');
+      else document.documentElement.setAttribute('data-theme', mode);
+      if (save) { try { mode === 'auto' ? localStorage.removeItem('jingapps_theme') : localStorage.setItem('jingapps_theme', mode); } catch (e) {} }
+      renderSettingsMenu();
+    }
+    function renderSettingsMenu() {
+      const check = '<svg fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></svg>';
+      const label = { auto: t('themeAuto'), light: t('themeLight'), dark: t('themeDark') };
+      document.getElementById('settingsBtn').setAttribute('aria-label', t('settings'));
+      document.getElementById('settingsMenu').innerHTML =
+        `<div class="menu-title">${t('langTitle')}</div>` +
+        Object.keys(LANGS).map(code => `
+          <button role="menuitemradio" aria-checked="${code === lang}" onclick="setLang('${code}')">
+            <span>${LANGS[code].name}</span>${check}
+          </button>`).join('') +
+        `<div class="menu-title" style="margin-top:6px">${t('themeTitle')}</div>` +
+        ['auto', 'light', 'dark'].map(m => `
+          <button role="menuitemradio" aria-checked="${m === theme}" onclick="applyTheme('${m}', true)">
+            <span>${label[m]}</span>${check}
+          </button>`).join('');
+    }
+
+    /* ---- popup menus ---- */
+    const MENUS = [['settingsBtn', 'settingsMenu']];
+    function closeMenus() {
+      MENUS.forEach(([b, m]) => {
+        document.getElementById(m).classList.remove('open');
+        document.getElementById(b).setAttribute('aria-expanded', 'false');
+      });
+    }
+    MENUS.forEach(([b, m]) => {
+      document.getElementById(b).addEventListener('click', e => {
+        e.stopPropagation();
+        const menu = document.getElementById(m);
+        const willOpen = !menu.classList.contains('open');
+        closeMenus();
+        if (willOpen) { menu.classList.add('open'); e.currentTarget.setAttribute('aria-expanded', 'true'); }
+      });
+    });
+    document.addEventListener('click', e => {
+      /* composedPath is captured at dispatch, so it still works after a menu item re-rendered the menu */
+      const inside = e.composedPath().some(n => n.classList && n.classList.contains('menu'));
+      if (!inside) closeMenus();
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenus(); });
+
+    /* ============ Brand icon (Google Drive file) ============ */
+    const ICON_ID = '1TozuJeKpQOL1txNf45SSwjSQHcUK2XtZ';
+    const FALLBACK_ICON = 'data:image/svg+xml,' + encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B5BFF"/><stop offset="1" stop-color="#C13BFF"/></linearGradient></defs><rect width="64" height="64" fill="url(#g)"/><text x="32" y="44" font-family="Helvetica,Arial" font-weight="800" font-size="34" text-anchor="middle" fill="#fff">J</text></svg>');
+    const ICON_SOURCES = [
+      `https://lh3.googleusercontent.com/d/${ICON_ID}=s128`,
+      `https://drive.google.com/thumbnail?id=${ICON_ID}&sz=w128`,
+      `https://drive.google.com/uc?export=view&id=${ICON_ID}`,
+      FALLBACK_ICON
+    ];
+    (function loadBrandIcon() {
+      const img = document.getElementById('brandIcon');
+      let i = 0;
+      img.onerror = () => { i++; if (i < ICON_SOURCES.length) img.src = ICON_SOURCES[i]; };
+      img.onload = () => { document.getElementById('favicon').href = img.src; };
+      img.src = ICON_SOURCES[0];
+    })();
+
+    (function loadCertIcon() {
+      const ID = '1Jte46w7rA5rQP_X1vTEQ6gUn9X6vfnyx';
+      const fallback = 'data:image/svg+xml,' + encodeURIComponent(
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#34C759"/><path d="M32 14l15 6v11c0 9-6 15-15 19-9-4-15-10-15-19V20z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><path d="M25 32l5 5 9-10" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+      const sources = [
+        `https://lh3.googleusercontent.com/d/${ID}=s64`,
+        `https://drive.google.com/thumbnail?id=${ID}&sz=w64`,
+        `https://drive.google.com/uc?export=view&id=${ID}`,
+        fallback
+      ];
+      const img = document.getElementById('certIcon');
+      let i = 0;
+      img.onerror = () => { i++; if (i < sources.length) img.src = sources[i]; };
+      img.src = sources[0];
+    })();
+
+    /* GET buttons: show a popup first, then continue to the link */
+    let pendingUrl = null;
+    function openGetDialog(url) {
+      pendingUrl = url;
+      document.getElementById('getModalIcon').src = document.getElementById('brandIcon').src;
+      document.getElementById('getModal').hidden = false;
+      document.getElementById('getModalOk').focus();
+    }
+    function closeGetDialog() {
+      document.getElementById('getModal').hidden = true;
+      pendingUrl = null;
+    }
+    document.addEventListener('click', e => {
+      const a = e.target.closest && e.target.closest('a.get');
+      if (!a) return;
+      e.preventDefault();
+      openGetDialog(a.href);
+    });
+    document.getElementById('getModalOk').addEventListener('click', () => {
+      const url = pendingUrl;
+      closeGetDialog();
+      if (url) window.open(url, '_blank', 'noopener');
+    });
+    document.getElementById('getModal').addEventListener('click', e => { if (e.target.id === 'getModal') closeGetDialog(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeGetDialog(); });
+
+    /* ================= Catalog ================= */
+    const GET_URL = 'https://t.me/+rJfkjsdFYVo3MWNl';
+    let allApps = [];
+    let currentCategory = 'all';   // all | patched | tweaked | utilities | games | productivity | health | photo
+    let lastEmptyKey = null;
+
+    /* Categories are built automatically from the "category" field in apps.json.
+       A new category in the data becomes a new filter chip, no code change needed. */
+    const BUILTIN_FILTERS = ['all', 'patched', 'tweaked', 'apps', 'games'];
+    function categoryKey(app) {
+      const c = String(app.category || '').trim().toLowerCase();
+      return c || null;
+    }
+    function esc(str) {
+      return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    async function loadCatalog() {
+      try {
+        const res = await fetch('./data/apps.json?t=' + new Date().getTime());
+        if (!res.ok) throw new Error("Catalog data not found");
+        allApps = await res.json();
+
+        if (!Array.isArray(allApps) || allApps.length === 0) {
+          allApps = [];
+          renderEmptyState('emptyNone');
+          return;
+        }
+
+        allApps.forEach(a => { a._genre = categoryKey(a); });
+        lastEmptyKey = null;
+        document.getElementById('appCounter').innerText = t('count', { n: allApps.length });
+        updateCatUI();
+        renderToday(allApps);
+        renderCatalog(allApps);
+      } catch (err) {
+        allApps = [];
+        renderEmptyState('emptyErr');
+      }
+    }
+
+    /* build one chip per category found in the data (most apps first), with counts */
+    function updateCatUI() {
+      const found = new Map();   // key -> { label, count }
+      allApps.forEach(a => {
+        if (!a._genre) return;
+        if (!found.has(a._genre)) found.set(a._genre, { label: String(a.category).trim(), count: 0 });
+        found.get(a._genre).count++;
+      });
+      const list = [...found.entries()].sort((x, y) => y[1].count - x[1].count || x[1].label.localeCompare(y[1].label));
+      document.getElementById('genreChips').innerHTML = list.map(([key, v]) =>
+        `<button data-cat="${esc(key)}" class="cat-btn"><span>${esc(v.label)}</span><span class="n">${v.count}</span></button>`
+      ).join('');
+      document.getElementById('chipSep').hidden = list.length === 0;
+      if (!BUILTIN_FILTERS.includes(currentCategory) && !found.has(currentCategory)) currentCategory = 'all';
+      document.querySelectorAll('.cat-btn[data-cat], .tab[data-cat]').forEach(el => {
+        el.classList.toggle('is-active', el.dataset.cat === currentCategory);
+      });
+    }
+    document.getElementById('genreChips').addEventListener('click', e => {
+      const btn = e.target.closest('.cat-btn[data-cat]');
+      if (btn) filterCategory(btn.dataset.cat);
+    });
+
+    let featuredApp = null;
+    function renderToday(apps) {
+      const body = document.getElementById('todayBody');
+      const bg = document.getElementById('todayBg');
+      const a = apps[0];
+      featuredApp = a || null;
+      if (!a) { body.classList.remove('show'); return; }
+      if (a.thumbnail) bg.style.backgroundImage = `url("${a.thumbnail}")`;
+      body.innerHTML = `
+        <div class="today-row">
+          <img src="${a.thumbnail || FALLBACK_ICON}" alt="" class="today-icon">
+          <div class="today-text">
+            <h2 class="today-name">${a.app_name}</h2>
+            <p class="today-mod">${a.modified || (a.modified_by ? t('by') + ' ' + a.modified_by : t('iosApp'))}</p>
+          </div>
+        </div>
+        <button type="button" class="btn-view" onclick="openDetail()">${t('viewDetail')}</button>`;
+      body.classList.add('show');
+    }
+
+    /* app detail sheet for the featured app */
+    function renderDetail() {
+      const a = featuredApp;
+      if (!a) return;
+      document.getElementById('detailSheet').innerHTML = `
+        <button type="button" class="sheet-close" aria-label="Close" onclick="closeDetail()">×</button>
+        <div class="sheet-top">
+          <img src="${a.thumbnail || FALLBACK_ICON}" alt="" class="ios-icon">
+          <div class="app-id">
+            <h3 class="app-name">${a.app_name}</h3>
+            <p class="app-by">${a.modified_by ? t('by') + ' ' + a.modified_by : t('iosApp')}</p>
+            <div class="meta">
+              <span class="v">v${a.version}</span>
+              ${a.category ? `<span>${a.category}</span>` : ''}
+              <span>${t('iosMin', { v: a.min_ios })}</span>
+              ${a.is_patched ? `<span class="badge">${t('patchedBadge')}</span>` : ''}
+            </div>
+          </div>
+        </div>
+        <a href="${GET_URL}" target="_blank" rel="noopener" class="get">${t('get')}</a>
+        ${a.modified ? `<div class="mod"><h4>${t('mod')}</h4><p>${a.modified}</p></div>` : ''}
+        ${a.note ? `<div class="note">${a.note}</div>` : ''}
+        <div class="app-foot"><span>${t('updated')} ${a.updated_at}</span></div>`;
+    }
+    function openDetail() {
+      if (!featuredApp) return;
+      renderDetail();
+      document.getElementById('detailModal').hidden = false;
+    }
+    function closeDetail() { document.getElementById('detailModal').hidden = true; }
+    document.getElementById('detailModal').addEventListener('click', e => { if (e.target.id === 'detailModal') closeDetail(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDetail(); });
+
+    function renderEmptyState(key) {
+      lastEmptyKey = key;
+      const grid = document.getElementById('catalogGrid');
+      grid.innerHTML = `
+        <div class="shelf">
+          <div class="state">
+            <div class="emoji">📲</div>
+            <h3>${t('emptyTitle')}</h3>
+            <p>${t(key)}</p>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderApp(app) {
+      return `
+        <article class="app">
+          <div class="app-head">
+            <img src="${app.thumbnail || FALLBACK_ICON}" alt="" class="ios-icon">
+            <div class="app-id">
+              <h3 class="app-name">${app.app_name}</h3>
+              <p class="app-by">${app.modified_by ? t('by') + ' ' + app.modified_by : t('iosApp')}</p>
+              <div class="meta">
+                <span class="v">v${app.version}</span>
+                ${app.category ? `<span>${app.category}</span>` : ''}
+                <span>${t('iosMin', { v: app.min_ios })}</span>
+                ${app.is_patched ? `<span class="badge">${t('patchedBadge')}</span>` : ''}
+              </div>
+            </div>
+            <a href="${GET_URL}" target="_blank" rel="noopener" class="get">${t('get')}</a>
+          </div>
+
+          ${app.modified ? `
+            <div class="mod">
+              <h4>${t('mod')}</h4>
+              <p>${app.modified}</p>
+            </div>
+          ` : ''}
+
+          ${app.note ? `<div class="note">${app.note}</div>` : ''}
+
+          <div class="app-foot">
+            <span>${t('updated')} ${app.updated_at}</span>
+          </div>
+        </article>`;
+    }
+
+    function renderCatalog(apps) {
+      const grid = document.getElementById('catalogGrid');
+      grid.innerHTML = `<div class="shelf">${apps.map(renderApp).join('')}</div>`;
+    }
+
+    function filterCategory(cat) {
+      currentCategory = cat;
+      document.querySelectorAll('.cat-btn[data-cat], .tab[data-cat]').forEach(el => {
+        el.classList.toggle('is-active', el.dataset.cat === cat);
+      });
+      filterApps();
+    }
+
+    function focusSearch() {
+      const input = document.getElementById('searchInput');
+      input.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      input.focus();
+    }
+
+    function filterApps() {
+      if (!allApps.length) return;
+      const query = document.getElementById('searchInput').value.toLowerCase();
+      let filtered = allApps.filter(app => {
+        const matchesQuery = app.app_name.toLowerCase().includes(query) ||
+                             (app.modified && app.modified.toLowerCase().includes(query)) ||
+                             (app.note && app.note.toLowerCase().includes(query));
+        if (currentCategory === 'patched') return matchesQuery && app.is_patched;
+        if (currentCategory === 'tweaked') return matchesQuery && app.tweaker;
+        if (currentCategory === 'games') return matchesQuery && /game/i.test(app.category || '');
+        if (currentCategory === 'apps') return matchesQuery && !/game/i.test(app.category || '');
+        if (currentCategory !== 'all') return matchesQuery && app._genre === currentCategory;
+        return matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        renderEmptyState('emptyFilter');
+      } else {
+        lastEmptyKey = null;
+        renderCatalog(filtered);
+      }
+    }
+
+    /* On phones the action buttons (language, appearance, certificate, Telegram) sit in the title row */
+    const phoneMQ = window.matchMedia('(max-width: 720px)');
+    function placeActions() {
+      const box = document.getElementById('navActions');
+      const target = phoneMQ.matches ? document.getElementById('headActions') : document.querySelector('.navbar .wrap');
+      if (box.parentElement !== target) { closeMenus(); target.appendChild(box); }
+    }
+    if (phoneMQ.addEventListener) phoneMQ.addEventListener('change', placeActions);
+    else phoneMQ.addListener(placeActions);
+    placeActions();
+
+    applyTheme(theme, false);
+    applyStaticText();
+    loadCatalog();
+  </script>
+</body>
+</html>
