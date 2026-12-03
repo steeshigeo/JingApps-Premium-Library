@@ -667,7 +667,7 @@
 
     async function loadCatalog() {
       try {
-        const res = await fetch('/data/apps.json?t=' + new Date().getTime());
+        const res = await fetch('./data/apps.json?t=' + new Date().getTime());
         if (!res.ok) throw new Error("Catalog data not found");
         allApps = await res.json();
 
