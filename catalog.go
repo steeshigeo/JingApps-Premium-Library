@@ -48,7 +48,7 @@ func SaveAndSyncCatalog(meta AppMetadata, iconPath string) error {
 		fileName := uniqueID + ".jpg"
 		dstPath := filepath.Join("./public/thumbnails", fileName)
 		if err := copyFile(iconPath, dstPath); err == nil {
-			thumbWebPath = "https://steeshigeo.github.io/TeleURLUploader/thumbnails/" + fileName
+			thumbWebPath = "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/" + fileName
 		}
 	}
 
