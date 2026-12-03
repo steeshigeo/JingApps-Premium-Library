@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.lucentix.WhiteNoise_1796325767",
+    "app_name": "Softly: Sleep \u0026 Relax Sounds",
+    "version": "1.7.0",
+    "min_ios": "17.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.lucentix.WhiteNoise_1796325767.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.underneath.v2_1796325724",
     "app_name": "Underneath - Food Scanner",
     "version": "2.0.11",
