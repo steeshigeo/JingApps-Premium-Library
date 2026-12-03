@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.dmytrocheverda.Charades_1796325537",
+    "app_name": "Charades - Family \u0026 Party Game",
+    "version": "2.14.2",
+    "min_ios": "18.6",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.dmytrocheverda.Charades_1796325537.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.focalread.megacubos_1796325499",
     "app_name": "FocalRead: Speed Reading",
     "version": "1.2.9",
