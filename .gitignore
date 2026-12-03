@@ -16,3 +16,6 @@ downloads/
 telegram-bot-api/
 public/api/
 public/imgs/
+*.binlog
+8960675198:*/
+TeleURLUploader
