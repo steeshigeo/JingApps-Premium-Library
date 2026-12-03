@@ -1,5 +1,19 @@
 [
   {
+    "id": "rest.gotcha.flipo_1796325373",
+    "app_name": "Flipo - Pomodoro Focus Timer",
+    "version": "2.6.5",
+    "min_ios": "17.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/rest.gotcha.flipo_1796325373.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.AndresCanella.Wakeouts_1796325368",
     "app_name": "Wakeout! Workout \u0026 Dance Games",
     "version": "110.0.28",
