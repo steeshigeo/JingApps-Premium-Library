@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.photopills.photopills_1796325977",
+    "app_name": "PhotoPills",
+    "version": "2.13.27",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Fixed Crash \u0026 Add AutoRC",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Decrypted IPA - Paid Apps on App Store",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.photopills.photopills_1796325977.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "app.labbet.labbet_1796325789",
     "app_name": "Labbet: Photo \u0026 Video Editing",
     "version": "2.70",
