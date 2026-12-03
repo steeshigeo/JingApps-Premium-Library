@@ -19,3 +19,4 @@ public/imgs/
 *.binlog
 8960675198:*/
 TeleURLUploader
+.vercel/
