@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.AndresCanella.Wakeouts_1796325368",
+    "app_name": "Wakeout! Workout \u0026 Dance Games",
+    "version": "110.0.28",
+    "min_ios": "17.2",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.AndresCanella.Wakeouts_1796325368.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "io.linga_1796325314",
     "app_name": "Linga: Read \u0026 Learn Languages",
     "version": "4.0.3",
