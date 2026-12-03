@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.quanto.quanto_1796325106",
+    "app_name": "Quanto: Budget Expense Tracker",
+    "version": "1.12.0",
+    "min_ios": "15.5",
+    "category": "Finance",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.quanto.quanto_1796325106.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.emrecanacer.AILanguage_1796324609",
     "app_name": "AI Language Tutor - Fluently",
     "version": "1.3.1",
