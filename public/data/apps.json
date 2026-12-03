@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.puckey.radiogarden_1796322302",
+    "app_name": "Radio Garden Live",
+    "version": "5.0.0",
+    "min_ios": "16.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/TeleURLUploader/thumbnails/com.puckey.radiogarden_1796322302.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.photopills.photopills_1796216141",
     "app_name": "PhotoPills",
     "version": "2.13.27",
