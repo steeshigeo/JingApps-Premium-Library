@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.finch.finch_1796325594",
+    "app_name": "Finch: Self-Care Pet",
+    "version": "3.73.244",
+    "min_ios": "15.6",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.finch.finch_1796325594.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.convertify.codmobileloadout2_1796325544",
     "app_name": "CODMunity: Warzone \u0026 MW4 Meta",
     "version": "12.1005.0",
