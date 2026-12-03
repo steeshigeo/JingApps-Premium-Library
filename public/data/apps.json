@@ -1,5 +1,19 @@
 [
   {
+    "id": "io.linga_1796325314",
+    "app_name": "Linga: Read \u0026 Learn Languages",
+    "version": "4.0.3",
+    "min_ios": "15.5",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/io.linga_1796325314.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.ziikr.ios.notewise_1796325291",
     "app_name": "Notewise - AI Notes, PDF, Docs",
     "version": "4.2.7",
