@@ -1,4 +1,4 @@
-module github.com/asdfzxcvbn/TeleURLUploader
+module github.com/steeshigeo/JingApps-Premium-Library
 
 go 1.24
 

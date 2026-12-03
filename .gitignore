@@ -4,8 +4,6 @@
 *.session
 
 /build/
-/TeleURLUploader
-/TeleURLUploader-*
 /.env
 downloads/
 <<<<<<< HEAD
@@ -18,6 +16,5 @@ public/api/
 public/imgs/
 *.binlog
 8960675198:*/
-TeleURLUploader
 .vercel/
 JingApps-Premium-Library
