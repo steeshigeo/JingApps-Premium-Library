@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.focalread.megacubos_1796325499",
+    "app_name": "FocalRead: Speed Reading",
+    "version": "1.2.9",
+    "min_ios": "16.1",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.focalread.megacubos_1796325499.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.ClassDojo_1796325475",
     "app_name": "ClassDojo",
     "version": "18.60.0",
