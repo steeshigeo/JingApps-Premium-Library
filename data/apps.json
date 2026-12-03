@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.labbet.labbet_1796325789",
+    "app_name": "Labbet: Photo \u0026 Video Editing",
+    "version": "2.70",
+    "min_ios": "17.6",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.labbet.labbet_1796325789.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.lucentix.WhiteNoise_1796325767",
     "app_name": "Softly: Sleep \u0026 Relax Sounds",
     "version": "1.7.0",
