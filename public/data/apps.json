@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.underneath.v2_1796325724",
+    "app_name": "Underneath - Food Scanner",
+    "version": "2.0.11",
+    "min_ios": "16.4",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.underneath.v2_1796325724.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "onlabs.AppleFitnessWrap_1796325715",
     "app_name": "Fitness Wrapped: Workout Recap",
     "version": "4.2.5",
