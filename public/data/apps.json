@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ckbusiness.Wishlists_1796325434",
+    "app_name": "Wishlists - online wishlist",
+    "version": "3.8.25",
+    "min_ios": "16.0",
+    "category": "Lifestyle",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ckbusiness.Wishlists_1796325434.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.Pattrn_1796325414",
     "app_name": "Pattrn - Discipline Tracker",
     "version": "3.2.5",
