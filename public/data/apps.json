@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.chudo_1796386399",
+    "app_name": "3D Modeling: Blender Shapeyard",
+    "version": "5.35.2",
+    "min_ios": "16.0",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.chudo_1796386399.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "app.labbet.labbet_1796386371",
     "app_name": "Labbet: Photo \u0026 Video Editing",
     "version": "2.70",
