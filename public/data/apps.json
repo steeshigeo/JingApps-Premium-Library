@@ -1,5 +1,19 @@
 [
   {
+    "id": "matekovacs.Teleprompter_1796387567",
+    "app_name": "Teleprompter.com",
+    "version": "13.3.0",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/matekovacs.Teleprompter_1796387567.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.sprrrint.amble_1796387551",
     "app_name": "Amble: Step Counter \u0026 Race",
     "version": "1.0.22",
