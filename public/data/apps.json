@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.gingerlabs.Notability_1796385998",
+    "app_name": "Notability: AI Notes \u0026 Study",
+    "version": "16.15.1",
+    "min_ios": "18.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.gingerlabs.Notability_1796385998.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.skylum.luminaripad_1796385903",
     "app_name": "Luminar: Photo Editor\u0026Enhancer",
     "version": "4.7",
