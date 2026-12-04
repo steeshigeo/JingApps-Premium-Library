@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.leshko.tagseditor_1796379937",
+    "app_name": "Evertag: Music Tag Editor",
+    "version": "4.4",
+    "min_ios": "15.5",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.leshko.tagseditor_1796379937.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.fujixweekly.fujixweeklyrecipes_1796379796",
     "app_name": "Fuji X Weekly — Film Recipes",
     "version": "1.18.0",
