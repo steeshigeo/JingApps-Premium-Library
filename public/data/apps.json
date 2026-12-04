@@ -1,5 +1,19 @@
 [
   {
+    "id": "co.airapps.scannerapp_1796385592",
+    "app_name": "Scanner Air - Scan Documents",
+    "version": "2026.11.7",
+    "min_ios": "16.6",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/co.airapps.scannerapp_1796385592.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "co.airapps.waterreminder_1796385553",
     "app_name": "Water Air: Water Tracker",
     "version": "2026.11.6",
