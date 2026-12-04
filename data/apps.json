@@ -1,5 +1,19 @@
 [
   {
+    "id": "HUTAR.PaintingAR_1796387777",
+    "app_name": "Painter Eye: AR Drawing App",
+    "version": "5.8.1",
+    "min_ios": "18.1",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/HUTAR.PaintingAR_1796387777.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.ironotes.Ironotes_1796387742",
     "app_name": "Workout Log - Ironotes",
     "version": "1.256",
