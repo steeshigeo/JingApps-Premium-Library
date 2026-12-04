@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.risesci.nyx_1796385174",
+    "app_name": "RISE: Sleep Tracker",
+    "version": "0.1.657",
+    "min_ios": "15.1",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.risesci.nyx_1796385174.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.lightricks.Enlight-Editor_1796385138",
     "app_name": "Photoleap: AI Photo Generator",
     "version": "2.125",
