@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.joytunes.asla_1796386226",
+    "app_name": "Simply Piano: Learn Piano Fast",
+    "version": "9.11.11",
+    "min_ios": "15.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.joytunes.asla_1796386226.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.joytunes.Draw_1796386184",
     "app_name": "Simply Draw: Learn to Draw",
     "version": "1.27.0",
