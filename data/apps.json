@@ -1,5 +1,19 @@
 [
   {
+    "id": "health.sleep.sounds.tracker.alarm.calm_1796385409",
+    "app_name": "ShutEye®: Sleep Tracker, Sound",
+    "version": "3.6.4",
+    "min_ios": "17.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/health.sleep.sounds.tracker.alarm.calm_1796385409.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.itwcalculator.worldradarfree_1796385209",
     "app_name": "Weather Radar - NOAA Channel",
     "version": "6.4.4",
