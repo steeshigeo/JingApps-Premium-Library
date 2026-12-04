@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.picsart.studio_1796377020",
+    "app_name": "Picsart AI Photo Editor, Video",
+    "version": "31.2.3",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.picsart.studio_1796377020.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.photopills.photopills_1796325977",
     "app_name": "PhotoPills",
     "version": "2.13.27",
