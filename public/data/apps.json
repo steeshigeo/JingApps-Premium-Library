@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.flowind.shae_1796387676",
+    "app_name": "Music, Player, Vinyl - Shae",
+    "version": "4.0",
+    "min_ios": "18.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.flowind.shae_1796387676.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.untitledinbrackets.untitled-ios_1796387646",
     "app_name": "[untitled]",
     "version": "1.31.0",
