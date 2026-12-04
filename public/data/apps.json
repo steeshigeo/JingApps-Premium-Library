@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.faisal.cleanscan_1796386919",
+    "app_name": "PDF to Word Scanner·CleanScan",
+    "version": "1.0.11",
+    "min_ios": "17",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.faisal.cleanscan_1796386919.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "app.vinylreleases.studio_1796386912",
     "app_name": "VinylStudio: Design and Play",
     "version": "1.13.9",
