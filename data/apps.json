@@ -1,5 +1,19 @@
 [
   {
+    "id": "co.airapps.finderbot_1796385455",
+    "app_name": "Find Air - My Device Tracker",
+    "version": "2026.11.11",
+    "min_ios": "16.6",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/co.airapps.finderbot_1796385455.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.bpmhealth.boostfitness_1796385436",
     "app_name": "Boostcamp: Workout Tracker",
     "version": "270",
