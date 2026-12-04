@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.linecorp.Foodie_1796385681",
+    "app_name": "Foodie - Filter \u0026 Film Camera",
+    "version": "8.5.11",
+    "min_ios": "16.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.linecorp.Foodie_1796385681.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "jp.naver.linecamera_1796385645",
     "app_name": "LINE Camera - Photo editor",
     "version": "18.7.1",
