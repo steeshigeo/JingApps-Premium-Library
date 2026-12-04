@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ironotes.Ironotes_1796387742",
+    "app_name": "Workout Log - Ironotes",
+    "version": "1.256",
+    "min_ios": "16.6",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ironotes.Ironotes_1796387742.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.ziikr.ios.notewise_1796387724",
     "app_name": "Notewise - AI Notes, PDF, Docs",
     "version": "4.2.8",
