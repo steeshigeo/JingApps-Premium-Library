@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.untitledinbrackets.untitled-ios_1796387646",
+    "app_name": "[untitled]",
+    "version": "1.31.0",
+    "min_ios": "17.6",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.untitledinbrackets.untitled-ios_1796387646.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.FilterPop.StickerPop_1796387611",
     "app_name": "Superlocal: Explore Places Map",
     "version": "4.22.179",
