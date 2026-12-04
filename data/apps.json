@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.aiarlabs.prequel_1796387093",
+    "app_name": "Prequel: Photo \u0026 Video Editor",
+    "version": "2.106.0",
+    "min_ios": "16.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.aiarlabs.prequel_1796387093.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.mwm.piano-app_1796387001",
     "app_name": "Piano: Keyboard Lessons \u0026 Game",
     "version": "3.66.00",
