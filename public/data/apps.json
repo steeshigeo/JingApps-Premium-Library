@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mwm.piano-app_1796387001",
+    "app_name": "Piano: Keyboard Lessons \u0026 Game",
+    "version": "3.66.00",
+    "min_ios": "15.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mwm.piano-app_1796387001.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.leomehlig.today_1796386960",
     "app_name": "Structured: Daily Planner Todo",
     "version": "5.0.1",
