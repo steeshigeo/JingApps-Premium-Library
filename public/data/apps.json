@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.iteration-mobile.radarbot-free-ww_1796378543",
+    "app_name": "Radarbot: GPS Speed Cameras",
+    "version": "9.50",
+    "min_ios": "15.0",
+    "category": "Navigation",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.iteration-mobile.radarbot-free-ww_1796378543.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "com.nixwang.decision_1796378235",
     "app_name": "Tiny Decisions: Spin Wheel",
     "version": "26.15.1",
