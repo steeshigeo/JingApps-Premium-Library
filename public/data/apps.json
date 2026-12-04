@@ -1,5 +1,19 @@
 [
   {
+    "id": "org.skydomain.foodcamera_1796385483",
+    "app_name": "Presets \u0026 Filters - Koloro",
+    "version": "4.5.0",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/org.skydomain.foodcamera_1796385483.jpg",
+    "updated_at": "2026-12-04"
+  },
+  {
     "id": "co.airapps.finderbot_1796385455",
     "app_name": "Find Air - My Device Tracker",
     "version": "2026.11.11",
