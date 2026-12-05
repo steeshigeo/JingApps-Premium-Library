@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ninjakiwi.bloonstd6_1796504307",
+    "app_name": "Bloons TD 6",
+    "version": "58.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Paid On Appstore 6.99$\n- Place towers anywhere\n- Fast Fire rate\n- No Regen Bloons\n- Infinite Heroes\n- Multiple God Towers\n- God Mode\n- Infinite Cash\n- Infinite Monkey Money\n- Infinite Powers\n- Unlock all Heros\n- Unlock all Knoledge\n- Unlock all towers\n- Unlock all upgrades\n- Can unlock map (click locked map)\n- Bypass Tutorial (Place one tower and quit the game)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ninjakiwi.bloonstd6_1796504307.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.blockpuzzle.us.ios_1796504251",
     "app_name": "Block Blast！",
     "version": "7.6.8",
