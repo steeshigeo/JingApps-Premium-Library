@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.qiiwi.tinyhunter_1796506628",
+    "app_name": "Tiny Hunter",
+    "version": "1.2.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Hunt Assist → improves targeting and tracking accuracy\n- Hunt Chance → increases likelihood of successful hunts\n- Stamina Regen → restores stamina faster during pursuits\n- Xp Enable → activates experience point gains\n- Xp Amount → adjusts the rate of XP accumulation",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.qiiwi.tinyhunter_1796506628.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.wishclay.lastanimals_1796506524",
     "app_name": "Last Animals",
     "version": "1.1.5",
