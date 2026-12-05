@@ -1,5 +1,19 @@
 [
   {
+    "id": "jp.co.bandainamcoent.BNEI0297_1796506296",
+    "app_name": "ONE PIECE Bounty Rush",
+    "version": "95100",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- No Skills Cooldown\n- Move Speed Multiplier",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/jp.co.bandainamcoent.BNEI0297_1796506296.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "nt.nb.ios_1796506230",
     "app_name": "Brawl Stars",
     "version": "70.877",
