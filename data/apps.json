@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.modlestudio.notalone_1796507744",
+    "app_name": "Not Alone",
+    "version": "1.0.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Unlimited Currencies → spend freely on island expansion and decoration",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.modlestudio.notalone_1796507744.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.snapbreak.fishinginc_1796507654",
     "app_name": "Fishing Inc",
     "version": "1.0.6",
