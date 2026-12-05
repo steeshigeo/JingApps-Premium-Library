@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.burbn.instagram_1796447519",
+    "app_name": "Instagram",
+    "version": "410.1.0",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Sparkle",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Sparkle 1.7.0 — Instagram tweak for iOS.\n- For Feather and a Paid Certificate\n- Release Notes: https://github.com/efibalogh/sparkle-ig/releases/tag/v1.7.0\n\n- Included:\n— Sparkle 1.7.0\n— OpenInInstagram Safari Extension\n\n- Credits:\n— Sparkle 1.7.0 by @sparkle_dev (https://github.com/efibalogh/sparkle-ig)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.burbn.instagram_1796447519.jpg",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "com.burbn.instagram_1796447364",
     "app_name": "Instagram",
     "version": "457.0.0",
