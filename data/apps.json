@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.douglas.upflix_1796501817",
+    "app_name": "Upflix - Streaming Tracker",
+    "version": "3.16.4",
+    "min_ios": "15.0",
+    "category": "Entertainment",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.douglas.upflix_1796501817.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.dopedevelopment.Panels_1796501783",
     "app_name": "SCRL: Photo Collage Maker",
     "version": "9.67",
