@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.vdimension.animalrevoltbattlesimulator_1796503226",
+    "app_name": "Animal Revolt Battle Simulator",
+    "version": "4.1.10",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Add Currency (open settings then click the button) → instantly boost your resources for upgrades",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.vdimension.animalrevoltbattlesimulator_1796503226.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.weather.overdrop_1796502032",
     "app_name": "Overdrop - Weather \u0026 Widgets",
     "version": "2.4.0",
