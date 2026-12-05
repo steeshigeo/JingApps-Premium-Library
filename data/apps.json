@@ -1,5 +1,19 @@
 [
   {
+    "id": "cz.kolbi.wqfiles_1796444969",
+    "app_name": "WQ Files",
+    "version": "0.9.40",
+    "min_ios": "26.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Custom Apps",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "File browser, app data manager and cache cleaner for iOS 27 (worse_query, no jailbreak)\n\n• Changelogs:\n- Compare Backups: Preview changed, deleted, and new files before restoring an app or App Group.\n- App Group Transfers \u0026 Sharing: Import App Group backups (.zip or folder) to move between devices, and choose any specific backup to share instead of only the latest.\n- 3 New Shortcuts Actions (13 Total): Added Back Up App Group, List App Backups, and Restore App Backup.\n- Local Crash Reports: Automatically records crash stacks and recent log lines locally on next launch.\n\n• Fixed \u0026 Changed:\n- Resilient Restores: Retries copying active files 3 times before offering \"Try Again\" or \"Restore Anyway\" instead of failing immediately when an app is writing data.\n- Faster Size Scanning: Reads folder entries in a single call, cutting scan times by up to two-thirds.\n- Stability \u0026 UI Fixes: Prevented App Group backups from overwriting main app data, fixed pull-to-refresh crashes in Backed Up view, and resolved iPad tab bar text overlap.\n\n• Credits: https://github.com/kolbicz/WQFiles",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/cz.kolbi.wqfiles_1796444969.jpg",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "com.christianselig.Apollo_1796444834",
     "app_name": "Apollo for Reddit",
     "version": "4.2.0",
