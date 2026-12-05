@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ea.pvzfree.bv_1796509586",
+    "app_name": "Plants vs. Zombies™",
+    "version": "3.19.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Infinite Sun\n- Infinite Fertilizer, BugSpray, and Chocolate\n- Infinite Coins\n- Infinite Plants Life\n- No Cooldown\n- Note: Complete tutorial before using any hacked features or you will stuck forever",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ea.pvzfree.bv_1796509586.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.popcap.ios.PvZ2_1796509548",
     "app_name": "Plants vs. Zombies™ 2",
     "version": "1010",
