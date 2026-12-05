@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mobilefootie.fotmobpro_1796501383",
+    "app_name": "FotMob - Soccer Live Scores",
+    "version": "1248.0",
+    "min_ios": "17.6",
+    "category": "Sports",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mobilefootie.fotmobpro_1796501383.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "video.up.editor.maker_1796501349",
     "app_name": "Video Up! Video Editor \u0026 Maker",
     "version": "3.7.0",
