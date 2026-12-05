@@ -1,5 +1,19 @@
 [
   {
+    "id": "es.socialpoint.dragoncity_1796508114",
+    "app_name": "Dragon City",
+    "version": "26.15.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- God Mode\n- OHK",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/es.socialpoint.dragoncity_1796508114.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "zombie.survival.craft.z_1796508053",
     "app_name": "Last Day on Earth",
     "version": "1.54.2",
