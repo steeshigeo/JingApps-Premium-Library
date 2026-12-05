@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.gymbros.app_1796494683",
+    "app_name": "Liftoff - Ranked Gym Workouts",
+    "version": "2.18.5",
+    "min_ios": "15.1",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.gymbros.app_1796494683.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "huynguyen.apps.ytwatch_1796494425",
     "app_name": "Youtify - Music \u0026 Playlists",
     "version": "2.6.1",
