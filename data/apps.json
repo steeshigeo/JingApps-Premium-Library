@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.gamedevltd.wwh_1796507145",
+    "app_name": "World War Heroes",
+    "version": "1.58.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Freeze Ammo → maintain unlimited ammunition without depletion\n- No Recoil → fire with perfect accuracy and stability\n- Jump Height Multiplier → reach higher positions and navigate terrain faster\n- Gravity Multiplier → adjust fall speed and movement physics\n- Move Speed Multiplier → traverse maps and reposition with enhanced velocity\n- Field of View Modifier → customize your visual perspective for tactical advantage\n- No Ads → play uninterrupted without advertisements",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.gamedevltd.wwh_1796507145.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.wbg.foodventure_1796506822",
     "app_name": "Foodventure Inc",
     "version": "1.0.28",
