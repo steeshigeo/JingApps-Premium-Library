@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.carxtech.sr_1796510608",
+    "app_name": "CarX Street",
+    "version": "1.25.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- 2 Million Gold → spend to gain millions\n- 2 Million Cash → spend to gain millions\n- Max Level → instant progression\n- Can Buy All Cars → unlock the full garage\n- Unlimited Fuel → race without refueling\n- Unlimited Nitro → boost whenever you need\n- Note: Once you opened the game you will see Download Bar on Top of your screen wait until the game data gets fully downloaded.!\n- Warning: Do not use this on your main account as there is a ban risk.",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.carxtech.sr_1796510608.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.sevenseas.formularide_1796510378",
     "app_name": "Formula Ride",
     "version": "1.1.1",
