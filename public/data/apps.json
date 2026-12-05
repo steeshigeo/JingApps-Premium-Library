@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.burbn.barcelona_1796501882",
+    "app_name": "Threads",
+    "version": "457.0.0",
+    "min_ios": "16.3",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "ThreadsPulse",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "ThreadsPulse — Threads tweak for iOS with ad-blocking \u0026 media downloader.\n- For Feather and a Paid Certificate\n- Release Notes: https://github.com/mumuisdog/ThreadsPulse/releases\n\n- Setup:\n1.) Tap the Profile icon on the tab bar\n2.) Tap the Settings icon\n3.) Tap Pulse on the top right corner\n\n- Included:\n— ThreadsPulse (Blocks Ads, Media Downloader, etc)\n— OpenInThreads Safari Extension\n\n- Credits:\n— ThreadsPulse by mumuisdog (https://github.com/mumuisdog/ThreadsPulse)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.burbn.barcelona_1796501882.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.douglas.upflix_1796501817",
     "app_name": "Upflix - Streaming Tracker",
     "version": "3.16.4",
