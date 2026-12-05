@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.google.photos_1796448024",
+    "app_name": "Google Photos: Backup \u0026 Edit",
+    "version": "8.3.0",
+    "min_ios": "18.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Modified Google Photos 8.3.0 + Gunshot (iOS 18+)",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Google Photos 8.3.0 with Gunshot 0.3.1 — Spoofs Google Pixel 1 for Unlimited Original Quality Photo Uploads (iOS 18+).\n- Use at your own risk; Google may patch this later, but currently works\n- Release Notes: https://github.com/tqmane/gunshot/releases/tag/v0.3.1\n\n- Setup:\n1.) Tap on your Google account profile picture on the top-right corner\n2.) Tap on GoToHP settings\n3.) Once Authenticated, tap Uploads\n4.) Tap Choose photos and videos or Choose album, then tap Add\n\n- Included:\n— Gunshot 0.3.1\n\n- Credits:\n— Gunshot 0.3.1 by tqmane (https://github.com/tqmane/gunshot)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.google.photos_1796448024.jpg",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "com.google.photos_1796447972",
     "app_name": "Google Photos: Backup \u0026 Edit",
     "version": "7.44.0",
