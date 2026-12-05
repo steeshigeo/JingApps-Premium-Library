@@ -8,6 +8,7 @@ import (
 	"html"
 	"image/png"
 	"io"
+	"log"
 	"net/http"
 	"os"
 	"os/exec"
@@ -58,13 +59,14 @@ func SetResetDefaultEnabled(enabled bool) {
 }
 
 func downloadFile(url string, filepath string) error {
-	out, err := os.Create(filepath)
+	client := &http.Client{Timeout: 30 * time.Second}
+	req, err := http.NewRequest("GET", url, nil)
 	if err != nil {
 		return err
 	}
-	defer out.Close()
+	req.Header.Set("User-Agent", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)")
 
-	resp, err := http.Get(url)
+	resp, err := client.Do(req)
 	if err != nil {
 		return err
 	}
@@ -73,6 +75,12 @@ func downloadFile(url string, filepath string) error {
 	if resp.StatusCode != http.StatusOK {
 		return fmt.Errorf("server merespons dengan status: %s", resp.Status)
 	}
+
+	out, err := os.Create(filepath)
+	if err != nil {
+		return err
+	}
+	defer out.Close()
 
 	_, err = io.Copy(out, resp.Body)
 	return err
@@ -166,7 +174,7 @@ func FetchAppStoreData(bundleID string) (appStoreURL string, artworkURL string, 
 		return "", "", "", ""
 	}
 
-	client := http.Client{Timeout: 5 * time.Second}
+	client := http.Client{Timeout: 8 * time.Second}
 	countries := []string{"us", "id"}
 
 	for _, country := range countries {
@@ -348,8 +356,80 @@ func getPNGDimensions(pngPath string) (int, int) {
 	return cfg.Width, cfg.Height
 }
 
+func collectPlistIconPrefixes(plistMap map[string]interface{}) []string {
+	var prefixes []string
+	addPrefix := func(v interface{}) {
+		if s, ok := v.(string); ok && strings.TrimSpace(s) != "" {
+			prefixes = append(prefixes, strings.TrimSuffix(strings.ToLower(s), ".png"))
+		}
+	}
+	extractFromDict := func(dictKey string) {
+		iconsDict, ok := plistMap[dictKey].(map[string]interface{})
+		if !ok {
+			return
+		}
+		primaryIcon, ok := iconsDict["CFBundlePrimaryIcon"].(map[string]interface{})
+		if !ok {
+			return
+		}
+		if files, ok := primaryIcon["CFBundleIconFiles"].([]interface{}); ok {
+			for _, item := range files {
+				addPrefix(item)
+			}
+		} else if filesStr, ok := primaryIcon["CFBundleIconFiles"].([]string); ok {
+			for _, item := range filesStr {
+				addPrefix(item)
+			}
+		}
+	}
+
+	extractFromDict("CFBundleIcons")
+	extractFromDict("CFBundleIcons~ipad")
+
+	if legacyFiles, ok := plistMap["CFBundleIconFiles"].([]interface{}); ok {
+		for _, item := range legacyFiles {
+			addPrefix(item)
+		}
+	}
+	if legacyIcon, ok := plistMap["CFBundleIconFile"].(string); ok {
+		addPrefix(legacyIcon)
+	}
+
+	return prefixes
+}
+
+func isBundleAppIconFile(lowerName string, plistPrefixes []string) bool {
+	if !strings.HasSuffix(lowerName, ".png") {
+		return false
+	}
+
+	// Cocokkan seluruh variasi AppIcon*.png
+	if strings.HasPrefix(lowerName, "appicon") {
+		return true
+	}
+
+	// Cocokkan ikon yang disuntikkan modder seperti icon.png, icon@2x.png, icon@3x.png, icon~ipad.png
+	base := strings.TrimSuffix(lowerName, ".png")
+	if base == "icon" ||
+		strings.HasPrefix(base, "icon@") ||
+		strings.HasPrefix(base, "icon~") ||
+		strings.HasPrefix(base, "icon-") ||
+		strings.HasPrefix(base, "icon_") {
+		return true
+	}
+
+	// Cocokkan semua prefix yang dideklarasikan di Info.plist
+	for _, prefix := range plistPrefixes {
+		if prefix != "" && strings.HasPrefix(base, prefix) {
+			return true
+		}
+	}
+
+	return false
+}
+
 // ResetIPAToDefault membongkar file IPA, mengembalikan CFBundleDisplayName & CFBundleName di Info.plist,
-// serta menimpa seluruh AppIcon di dalam .app dengan ikon resmi App Store yang bersih.
+// serta menimpa seluruh ikon bawaan maupun ikon modder di dalam .app dengan ikon resmi App Store yang bersih.
 func ResetIPAToDefault(ipaPath string, meta AppMetadata) error {
 	tempDir, err := os.MkdirTemp("./downloads", "reset_ipa_*")
 	if err != nil {
@@ -401,63 +481,81 @@ func ResetIPAToDefault(ipaPath string, meta AppMetadata) error {
 		plistMap["CFBundleName"] = defaultName
 	}
 
-	// 2. Unduh ikon resmi resolusi tinggi dari App Store dan timpa ikon di dalam package .app
+	// 2. Unduh ikon resmi resolusi tinggi dari App Store dan timpa seluruh ikon di dalam .app
 	if meta.ArtworkURL != "" {
-		hiResURL := strings.Replace(meta.ArtworkURL, "100x100bb", "1024x1024bb", 1)
-		hiResURL = strings.Replace(hiResURL, ".jpg", ".png", 1)
-
-		cleanIconRaw := filepath.Join(tempDir, "clean_store_icon_raw")
-		cleanIconPNG := filepath.Join(tempDir, "clean_store_icon.png")
-
-		if err := downloadFile(hiResURL, cleanIconRaw); err != nil {
-			_ = downloadFile(meta.ArtworkURL, cleanIconRaw)
+		candidateURLs := []string{
+			strings.Replace(meta.ArtworkURL, "100x100bb", "1024x1024bb", 1),
+			strings.Replace(meta.ArtworkURL, "100x100bb", "512x512bb", 1),
+			meta.ArtworkURL,
 		}
 
-		if _, err := os.Stat(cleanIconRaw); err == nil {
-			_ = exec.Command("sips", "-s", "format", "png", cleanIconRaw, "--out", cleanIconPNG).Run()
+		cleanIconRaw := filepath.Join(tempDir, "clean_store_icon_raw.jpg")
+		cleanIconPNG := filepath.Join(tempDir, "clean_store_icon.png")
+
+		downloaded := false
+		for _, u := range candidateURLs {
+			if err := downloadFile(u, cleanIconRaw); err == nil {
+				if info, stErr := os.Stat(cleanIconRaw); stErr == nil && info.Size() > 500 {
+					downloaded = true
+					break
+				}
+			}
+		}
+
+		if downloaded {
+			if err := exec.Command("sips", "-s", "format", "png", cleanIconRaw, "--out", cleanIconPNG).Run(); err != nil {
+				log.Printf("⚠️ [RESET] Gagal konversi sips ke PNG: %v", err)
+			}
+		} else {
+			log.Printf("⚠️ [RESET] Gagal mengunduh ikon App Store dari URL: %s", meta.ArtworkURL)
 		}
 
 		if _, err := os.Stat(cleanIconPNG); err == nil {
+			plistPrefixes := collectPlistIconPrefixes(plistMap)
 			appFiles, _ := os.ReadDir(appBundleDir)
-			replacedAny := false
+			replacedCount := 0
 
 			for _, f := range appFiles {
 				if f.IsDir() {
 					continue
 				}
 				lowerName := strings.ToLower(f.Name())
-				if strings.HasSuffix(lowerName, ".png") && strings.Contains(lowerName, "appicon") {
+				if isBundleAppIconFile(lowerName, plistPrefixes) {
 					targetIcon := filepath.Join(appBundleDir, f.Name())
 					w, h := getPNGDimensions(targetIcon)
 					if w > 0 && h > 0 {
 						if err := exec.Command("sips", "-z", strconv.Itoa(h), strconv.Itoa(w), cleanIconPNG, "--out", targetIcon).Run(); err == nil {
-							replacedAny = true
+							replacedCount++
 						}
 					} else {
-						if copyFile(cleanIconPNG, targetIcon) == nil {
-							replacedAny = true
+						if err := exec.Command("sips", "-z", "180", "180", cleanIconPNG, "--out", targetIcon).Run(); err == nil {
+							replacedCount++
 						}
 					}
 				}
 			}
 
-			// Fallback jika ikon lama hanya tersimpan di dalam Assets.car tanpa file PNG terpisah
-			if !replacedAny {
-				_ = exec.Command("sips", "-z", "120", "120", cleanIconPNG, "--out", filepath.Join(appBundleDir, "AppIcon60x60@2x.png")).Run()
-				_ = exec.Command("sips", "-z", "180", "180", cleanIconPNG, "--out", filepath.Join(appBundleDir, "AppIcon60x60@3x.png")).Run()
-				_ = exec.Command("sips", "-z", "152", "152", cleanIconPNG, "--out", filepath.Join(appBundleDir, "AppIcon76x76@2x~ipad.png")).Run()
+			// Pastikan file standar AppIcon60x60 & AppIcon76x76 tersedia dan arahkan Info.plist ke ikon bersih
+			_ = exec.Command("sips", "-z", "120", "120", cleanIconPNG, "--out", filepath.Join(appBundleDir, "AppIcon60x60@2x.png")).Run()
+			_ = exec.Command("sips", "-z", "180", "180", cleanIconPNG, "--out", filepath.Join(appBundleDir, "AppIcon60x60@3x.png")).Run()
+			_ = exec.Command("sips", "-z", "152", "152", cleanIconPNG, "--out", filepath.Join(appBundleDir, "AppIcon76x76@2x~ipad.png")).Run()
 
-				plistMap["CFBundleIcons"] = map[string]interface{}{
-					"CFBundlePrimaryIcon": map[string]interface{}{
-						"CFBundleIconFiles": []string{"AppIcon60x60"},
-					},
-				}
-				plistMap["CFBundleIcons~ipad"] = map[string]interface{}{
-					"CFBundlePrimaryIcon": map[string]interface{}{
-						"CFBundleIconFiles": []string{"AppIcon60x60", "AppIcon76x76"},
-					},
-				}
+			delete(plistMap, "CFBundleIconName")
+			delete(plistMap, "CFBundleIconFile")
+			delete(plistMap, "CFBundleIconFiles")
+
+			plistMap["CFBundleIcons"] = map[string]interface{}{
+				"CFBundlePrimaryIcon": map[string]interface{}{
+					"CFBundleIconFiles": []string{"AppIcon60x60"},
+				},
 			}
+			plistMap["CFBundleIcons~ipad"] = map[string]interface{}{
+				"CFBundlePrimaryIcon": map[string]interface{}{
+					"CFBundleIconFiles": []string{"AppIcon60x60", "AppIcon76x76"},
+				},
+			}
+
+			log.Printf("🎨 [RESET] %d file ikon di dalam %s berhasil diganti dengan ikon bersih App Store", replacedCount, filepath.Base(appBundleDir))
 		}
 	}
 
