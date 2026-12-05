@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.EylulGames.PocketScoutFC_1796509505",
+    "app_name": "Pocket Scout FC",
+    "version": "0.3.2",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- 1 bil cash → massive in-game currency for player upgrades and team development\n- 1 bil premium cash → premium currency for exclusive purchases and accelerated progression\n- 1 bil scout tokens → tokens to unlock and recruit top-tier players for your squad\n- Note: Make sure you earn some of each currency first, then restart the app.",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.EylulGames.PocketScoutFC_1796509505.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "io.randomco.travel_1796509449",
     "app_name": "Travel Town",
     "version": "2.12.1841",
