@@ -1,5 +1,19 @@
 [
   {
+    "id": "co.bergen.Darkroom_1796443846",
+    "app_name": "Darkroom: Photo \u0026 Video Editor",
+    "version": "7.7.1",
+    "min_ios": "18.4",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/co.bergen.Darkroom_1796443846.jpg",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "com.bitalyze.app_1796443821",
     "app_name": "Bitalyze",
     "version": "1.5.7",
