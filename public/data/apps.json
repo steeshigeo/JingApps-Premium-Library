@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.christianselig.Apollo_1796444834",
+    "app_name": "Apollo for Reddit",
+    "version": "4.2.0",
+    "min_ios": "15.0",
+    "category": "News",
+    "is_patched": false,
+    "modified": "Apollo Reborn No PlugIns with Glass UI",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "For SideStore/AltStore/Sideloadly\n• A community-maintained iOS tweak that keeps Apollo for Reddit working after its June 2023 shutdown.\nUse Apollo with your own Reddit and Imgur API keys, unlock several Apollo Ultra features, and add modern enhancements like inline media, translation, avatars, saved categories and an iOS 26 Liquid Glass refresh.\n• OpenInApollo Safari Extension included",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.christianselig.Apollo_1796444834.jpg",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "com.christianselig.Apollo_1796444780",
     "app_name": "Apollo for Reddit",
     "version": "4.2.0",
