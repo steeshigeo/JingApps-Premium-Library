@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.dvloper.granny_1796505634",
+    "app_name": "Granny",
+    "version": "1.8.6",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- ESP Granny\n- ESP Items → locate all interactive objects instantly\n- Freeze Granny → temporarily immobilize threats\n- Blind Granny (Don’t Attack) → prevent detection and attacks",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.dvloper.granny_1796505634.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.football.soccer.league_1796505494",
     "app_name": "Football League™ 2027",
     "version": "0.2.25",
