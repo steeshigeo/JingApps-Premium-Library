@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.lucky-apps.RainViewer_1796501227",
+    "app_name": "RainViewer: Live Weather Radar",
+    "version": "9.1",
+    "min_ios": "10.0",
+    "category": "Weather",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.lucky-apps.RainViewer_1796501227.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.bbauman.Scripty_1796501209",
     "app_name": "Coconote - AI Note Taker",
     "version": "2.54",
