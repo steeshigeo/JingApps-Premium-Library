@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.weather.overdrop_1796502032",
+    "app_name": "Overdrop - Weather \u0026 Widgets",
+    "version": "2.4.0",
+    "min_ios": "16.6",
+    "category": "Weather",
+    "is_patched": true,
+    "modified": "ThreadsPulse No PlugIns",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "ThreadsPulse — Threads tweak for iOS with ad-blocking \u0026 media downloader.\n- For SideStore/AltStore/Sideloadly\n- Release Notes: https://github.com/mumuisdog/ThreadsPulse/releases\n\n- Setup:\n1.) Tap the Profile icon on the tab bar\n2.) Tap the Settings icon\n3.) Tap Pulse on the top right corner\n\n- Included:\n— ThreadsPulse (Blocks Ads, Media Downloader, etc)\n— OpenInThreads Safari Extension\n\n- Credits:\n— ThreadsPulse by mumuisdog (https://github.com/mumuisdog/ThreadsPulse)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.weather.overdrop_1796502032.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.burbn.barcelona_1796501938",
     "app_name": "Threads",
     "version": "457.0.0",
