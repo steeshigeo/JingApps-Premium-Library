@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ludia.tmnt_1796510249",
+    "app_name": "Ninja Turtles",
+    "version": "1.31.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- No Skills Cooldown\n- 1 Dna required to recruit characters\n- No Dna required to evolve\n- No Gear required to upgrade skills\n- Achivements Unlocked → You Can claim Unlimited times it’s Like Unlimited everything once you claim just keep claiming you will get that items or Cash Unlimited times",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ludia.tmnt_1796510249.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.playrix.township-ios_1796510138",
     "app_name": "Township",
     "version": "40.1.0",
