@@ -1,5 +1,19 @@
 [
   {
+    "id": "net.gameduo.jt_1796506367",
+    "app_name": "Soul Stealer",
+    "version": "1.0.5",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Damage Multiplier → amplify your blade’s cutting power\n- One-Hit Kill → fell any enemy in a single strike\n- God Mode → take no damage from foes",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/net.gameduo.jt_1796506367.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "jp.co.bandainamcoent.BNEI0297_1796506296",
     "app_name": "ONE PIECE Bounty Rush",
     "version": "95100",
