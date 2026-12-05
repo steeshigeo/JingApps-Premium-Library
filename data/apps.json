@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.adambinsz.Steps_1796443614",
+    "app_name": "Steps: Step Counter, Pedometer",
+    "version": "8.0.3",
+    "min_ios": "16.1",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy bruh!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.adambinsz.Steps_1796443614.jpg",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "com.soccerFitYou.App_1796443579",
     "app_name": "B42 - Soccer Training",
     "version": "7.17.2",
