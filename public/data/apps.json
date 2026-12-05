@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.unity.uniscore_1796501523",
+    "app_name": "Uniscore - Live Sports Scores",
+    "version": "2.0.4",
+    "min_ios": "15.0",
+    "category": "Sports",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.unity.uniscore_1796501523.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.selabs.speak-v2_1796501487",
     "app_name": "Speak: Language Learning",
     "version": "4.77.0",
