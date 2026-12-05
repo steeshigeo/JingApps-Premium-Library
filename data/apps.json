@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.eonevolve.heatrush_1796508259",
+    "app_name": "Heat Rush",
+    "version": "1.9.3",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Damage Multiplier\n- Defence Multiplier\n- God Mode\n- Unlimited Currencies",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.eonevolve.heatrush_1796508259.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.pixelfederation.diggy_1796508216",
     "app_name": "Diggy's Adventure Quest",
     "version": "2.21.2",
