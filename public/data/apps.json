@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.polywise.weekly_1796500982",
+    "app_name": "Imprint: Visual Micro Learning",
+    "version": "6.0.11",
+    "min_ios": "16.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.polywise.weekly_1796500982.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.myfitnesspal.mfp_1796500921",
     "app_name": "MyFitnessPal: Calorie Counter",
     "version": "26.47.0",
