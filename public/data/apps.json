@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.zhiliaoapp.musically_1796448567",
+    "app_name": "TikTok",
+    "version": "48.0.0",
+    "min_ios": "15.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "TikTok + gtok",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "TikTok with gtok 2.7 tweak for iOS.\n\n- Setup:\n1.) Open TikTok\n2.) Tap the Profile icon on the tab bar\n3.) Tap the Three Horizontal Lines menu bar on the top right-hand corner\n4.) Tap Settings and Privacy\n5.) Tap gtok settings at the top\n\n- Included:\n— gtok 2.7\n— OpenInTikTok Safari Extension\n\n- Credits:\n— gtok 2.7 by @g_tweaks",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.zhiliaoapp.musically_1796448567.jpg",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "com.google.ios.youtube_1796448332",
     "app_name": "YouTube",
     "version": "21.47.6",
