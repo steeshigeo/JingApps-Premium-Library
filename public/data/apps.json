@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.bytebrewit.gravedividend_1796507560",
+    "app_name": "Grave Dividend",
+    "version": "1.28.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Damage Multiplier → amplify your firepower against waves of enemies\n- Defence Multiplier → reduce incoming damage and survive longer\n- God Mode → become invulnerable to all enemy attacks\n- Move Speed Multiplier → dodge and reposition faster across the arena\n- Freeze Enemies → halt all enemy movement and attacks temporarily\n- Freeze Currencies → lock your Dividend in place without banking\n- Unlimited Currencies → gain infinite resources for upgrades and progression\n- Unlimited Currencies v2 - Will increase instead of decrease → currencies grow with each action instead of depleting\n- Kill All Enemies → instantly eliminate every foe on screen\n- No Ads → enjoy uninterrupted gameplay without advertisements",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.bytebrewit.gravedividend_1796507560.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.orecolle.revival_1796507344",
     "app_name": "Re",
     "version": "1.2.4",
