@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.popcap.ios.PvZ2_1796509548",
+    "app_name": "Plants vs. Zombies™ 2",
+    "version": "1010",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Unlimited Coins\n- Unlimited Gems\n- Unlimited Mints\n- Unlimited Sun - Will increase instead of decrease.",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.popcap.ios.PvZ2_1796509548.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.EylulGames.PocketScoutFC_1796509505",
     "app_name": "Pocket Scout FC",
     "version": "0.3.2",
