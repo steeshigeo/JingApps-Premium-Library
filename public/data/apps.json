@@ -1,5 +1,19 @@
 [
   {
+    "id": "llc.greenfieldlabs.bedtimevsnightmares_1796503453",
+    "app_name": "Bedtime vs. Nightmares",
+    "version": "1.8.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Add All Currency → instantly boost your Glow reserves\n- Never Die → survive every nightmare assault\n- Max Damage → obliterate monsters with one hit",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/llc.greenfieldlabs.bedtimevsnightmares_1796503453.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.noah.breakzero_1796503394",
     "app_name": "BREAK ZERO",
     "version": "0.0.11",
