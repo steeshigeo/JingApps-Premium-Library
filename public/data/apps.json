@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.gymbros.app_1796501440",
+    "app_name": "Liftoff - Ranked Gym Workouts",
+    "version": "2.18.6",
+    "min_ios": "15.1",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.gymbros.app_1796501440.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.mobilefootie.fotmobpro_1796501383",
     "app_name": "FotMob - Soccer Live Scores",
     "version": "1248.0",
