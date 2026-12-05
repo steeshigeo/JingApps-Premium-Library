@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.future.kapi_1796493157",
+    "app_name": "Kapi Cam - Y2K \u0026 CCD Camera",
+    "version": "4.49.0",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.future.kapi_1796493157.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "co.bazaart.app_1796493093",
     "app_name": "Bazaart AI Photo Editor Design",
     "version": "27.1.1",
