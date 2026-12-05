@@ -1,5 +1,19 @@
 [
   {
+    "id": "video.up.editor.maker_1796501349",
+    "app_name": "Video Up! Video Editor \u0026 Maker",
+    "version": "3.7.0",
+    "min_ios": "17.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/video.up.editor.maker_1796501349.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.iteration-mobile.radarbot-free-ww_1796501285",
     "app_name": "Radarbot: GPS Speed Cameras",
     "version": "9.50",
