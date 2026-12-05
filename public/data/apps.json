@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.playrix.gardenscapes-sweethome_1796509404",
+    "app_name": "Homescapes",
+    "version": "9.3.101",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Infinite Moves → never run out during levels\n- Infinite Boosters → power-ups always available\n- Infinite Lives → play without waiting for energy recovery\n- Unlock Season Pass (Go click the purchase button. It’ll look like nothing happened. Leave season pass area. And go back. It’ll show unlocked. And be saved that way) → access premium seasonal content",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.playrix.gardenscapes-sweethome_1796509404.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.neopawstudio.warunglife_1796509347",
     "app_name": "Warung Life Simulator",
     "version": "1.1",
