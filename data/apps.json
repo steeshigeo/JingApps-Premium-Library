@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.facebook.Facebook_1796449169",
+    "app_name": "Facebook",
+    "version": "589.0.0",
+    "min_ios": "15.1",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Facebook + iQFace",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Facebook with iQFace 1.2 \u0026 Nexus 2.1.1 tweaks for iOS.\n\n- Setup:\n1.) Tap \"facebook\" on the top-left corner or tap the iQ logo\n\n- Included:\n— iQFace 1.2\n— Nexus 2.1.1\n— OpenInFacebook Safari Extension\n\n- Credits:\n— iQFace 1.2 by @r71il\n— Nexus 2.1.1 by @lucaspedrosa",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.facebook.Facebook_1796449169.jpg",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "com.atebits.Tweetie2_1796449071",
     "app_name": "X",
     "version": "12.49",
