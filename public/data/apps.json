@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.neopawstudio.warunglife_1796509347",
+    "app_name": "Warung Life Simulator",
+    "version": "1.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Set Money to Max → instantly maximize your cash\n- Clear Debts \u0026 Overdue Rent → remove financial obligations\n- Unlock No Ads → enjoy uninterrupted gameplay",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.neopawstudio.warunglife_1796509347.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.eonevolve.heatrush_1796508259",
     "app_name": "Heat Rush",
     "version": "1.9.3",
