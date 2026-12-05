@@ -457,7 +457,7 @@ func ResetIPAToDefault(ipaPath string, meta AppMetadata) error {
 	}
 
 	// Buka izin tulis seluruh file hasil unzip karena file di dalam .ipa sering berstatus read-only (0444)
-	_ = exec.Command("chmod", "-R", "u+w", tempDir).Run()
+	_ = exec.Command("chmod", "-R", "u+rwX", tempDir).Run()
 
 	payloadDir := filepath.Join(tempDir, "Payload")
 	entries, err := os.ReadDir(payloadDir)
@@ -603,9 +603,9 @@ func ResetIPAToDefault(ipaPath string, meta AppMetadata) error {
 
 	// 3. Kemas ulang menjadi file .ipa baru
 	repackedIPA := filepath.Join(tempDir, "repacked.ipa")
-	zipCmd := exec.Command("zip", "-qry", repackedIPA, ".")
-	zipCmd.Dir = tempDir
-	if err := zipCmd.Run(); err != nil {
+	payloadPath := filepath.Join(tempDir, "Payload")
+	dittoCmd := exec.Command("ditto", "-c", "-k", "--keepParent", payloadPath, repackedIPA)
+	if err := dittoCmd.Run(); err != nil {
 		return fmt.Errorf("gagal repack IPA: %w", err)
 	}
 
