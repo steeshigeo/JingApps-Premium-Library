@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.pixelfederation.diggy_1796508216",
+    "app_name": "Diggy's Adventure Quest",
+    "version": "2.21.2",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Speed Hack 5x → dig and move five times faster\n- Infinite Stamina → never pause for energy recovery\n- Find Best Tile → identify the most rewarding dig spots\n- Reveal Fog → uncover hidden areas instantly\n- Preview Tile Loot → see rewards before you dig\n- Tester Vision → enhanced visibility for maze navigation\n- Wider Zoom Out → view more of the map at once\n- 100 Tile Digging Queue → queue up to 100 digs in advance\n- Instant Digging → complete digs with no delay\n- No Forced Interstitials → play without ad interruptions",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.pixelfederation.diggy_1796508216.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.lastshelter.lingame_1796508166",
     "app_name": "Idle Last Shelter",
     "version": "1.2.5",
