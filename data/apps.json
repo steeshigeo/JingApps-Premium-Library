@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.facebook.Messenger_1796445402",
+    "app_name": "Messenger",
+    "version": "589.0.0",
+    "min_ios": "15.1",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Messenger Plus",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "The ultimate privacy and enhancement tweak for the Messenger iOS app.\n\n• Steps to access Messenger Plus settings just pess and hold messenger on the top\n\n• Credits: https://github.com/shajon-dev/Messenger-Plus",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.facebook.Messenger_1796445402.jpg",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "cz.kolbi.wqfiles_1796445043",
     "app_name": "WQ Files",
     "version": "0.9.40",
