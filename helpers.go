@@ -123,6 +123,22 @@ type AppMetadata struct {
 	FinalFileName string
 }
 
+// CleanDefaultAppName menghapus subjudul App Store setelah ":" (misal "Airbrush: Face & Photo Editor" -> "Airbrush")
+// serta embel-embel modder seperti " - KamoHacks".
+func CleanDefaultAppName(name string) string {
+	clean := strings.TrimSpace(name)
+	if idx := strings.Index(clean, ":"); idx > 0 {
+		clean = strings.TrimSpace(clean[:idx])
+	}
+	if idx := strings.Index(clean, " - "); idx > 0 {
+		clean = strings.TrimSpace(clean[:idx])
+	}
+	if idx := strings.Index(clean, " ["); idx > 0 {
+		clean = strings.TrimSpace(clean[:idx])
+	}
+	return clean
+}
+
 func sanitizeFilename(s string) string {
 	var builder strings.Builder
 	for _, r := range s {
@@ -387,7 +403,7 @@ func collectPlistIconPrefixes(plistMap map[string]interface{}) []string {
 	extractFromDict("CFBundleIcons~ipad")
 
 	if legacyFiles, ok := plistMap["CFBundleIconFiles"].([]interface{}); ok {
-		for _, item := range legacyFiles {
+		for _, item := range filesToSlice(legacyFiles) {
 			addPrefix(item)
 		}
 	}
@@ -398,17 +414,16 @@ func collectPlistIconPrefixes(plistMap map[string]interface{}) []string {
 	return prefixes
 }
 
-func isBundleAppIconFile(lowerName string, plistPrefixes []string) bool {
-	if !strings.HasSuffix(lowerName, ".png") {
+func filesToSlice(items []interface{}) []interface{} {
+	return items
+}
+
+// isModderInjectedIconFile mendeteksi file ikon tambahan milik modder (seperti icon.png, icon@2x.png, icon@3x.png, atau prefix non-AppIcon di plist) untuk dihapus.
+func isModderInjectedIconFile(lowerName string, plistPrefixes []string) bool {
+	if !strings.HasSuffix(lowerName, ".png") || strings.HasPrefix(lowerName, "appicon") {
 		return false
 	}
 
-	// Cocokkan seluruh variasi AppIcon*.png
-	if strings.HasPrefix(lowerName, "appicon") {
-		return true
-	}
-
-	// Cocokkan ikon yang disuntikkan modder seperti icon.png, icon@2x.png, icon@3x.png, icon~ipad.png
 	base := strings.TrimSuffix(lowerName, ".png")
 	if base == "icon" ||
 		strings.HasPrefix(base, "icon@") ||
@@ -418,9 +433,8 @@ func isBundleAppIconFile(lowerName string, plistPrefixes []string) bool {
 		return true
 	}
 
-	// Cocokkan semua prefix yang dideklarasikan di Info.plist
 	for _, prefix := range plistPrefixes {
-		if prefix != "" && strings.HasPrefix(base, prefix) {
+		if prefix != "" && !strings.HasPrefix(prefix, "appicon") && strings.HasPrefix(base, prefix) {
 			return true
 		}
 	}
@@ -428,8 +442,9 @@ func isBundleAppIconFile(lowerName string, plistPrefixes []string) bool {
 	return false
 }
 
-// ResetIPAToDefault membongkar file IPA, mengembalikan CFBundleDisplayName & CFBundleName di Info.plist,
-// serta menimpa seluruh ikon bawaan maupun ikon modder di dalam .app dengan ikon resmi App Store yang bersih.
+// ResetIPAToDefault membongkar file IPA, membuka kunci permission read-only,
+// mengembalikan CFBundleDisplayName & CFBundleName di Info.plist,
+// menghapus ikon suntikan modder (icon*.png), dan menimpa AppIcon bawaan dengan ikon bersih App Store.
 func ResetIPAToDefault(ipaPath string, meta AppMetadata) error {
 	tempDir, err := os.MkdirTemp("./downloads", "reset_ipa_*")
 	if err != nil {
@@ -440,6 +455,9 @@ func ResetIPAToDefault(ipaPath string, meta AppMetadata) error {
 	if err := exec.Command("unzip", "-q", ipaPath, "-d", tempDir).Run(); err != nil {
 		return fmt.Errorf("gagal unzip IPA: %w", err)
 	}
+
+	// Buka izin tulis seluruh file hasil unzip karena file di dalam .ipa sering berstatus read-only (0444)
+	_ = exec.Command("chmod", "-R", "u+w", tempDir).Run()
 
 	payloadDir := filepath.Join(tempDir, "Payload")
 	entries, err := os.ReadDir(payloadDir)
@@ -470,7 +488,7 @@ func ResetIPAToDefault(ipaPath string, meta AppMetadata) error {
 	}
 
 	// 1. Reset nama aplikasi di Info.plist ke nama default
-	defaultName := strings.TrimSpace(meta.AppName)
+	defaultName := CleanDefaultAppName(meta.AppName)
 	if defaultName == "" {
 		if execName, ok := plistMap["CFBundleExecutable"].(string); ok && execName != "" {
 			defaultName = execName
@@ -481,7 +499,7 @@ func ResetIPAToDefault(ipaPath string, meta AppMetadata) error {
 		plistMap["CFBundleName"] = defaultName
 	}
 
-	// 2. Unduh ikon resmi resolusi tinggi dari App Store dan timpa seluruh ikon di dalam .app
+	// 2. Unduh ikon resmi resolusi tinggi dari App Store, hapus ikon modder, & timpa AppIcon bawaan
 	if meta.ArtworkURL != "" {
 		candidateURLs := []string{
 			strings.Replace(meta.ArtworkURL, "100x100bb", "1024x1024bb", 1),
@@ -502,61 +520,75 @@ func ResetIPAToDefault(ipaPath string, meta AppMetadata) error {
 			}
 		}
 
-		if downloaded {
-			if err := exec.Command("sips", "-s", "format", "png", cleanIconRaw, "--out", cleanIconPNG).Run(); err != nil {
-				log.Printf("⚠️ [RESET] Gagal konversi sips ke PNG: %v", err)
-			}
-		} else {
-			log.Printf("⚠️ [RESET] Gagal mengunduh ikon App Store dari URL: %s", meta.ArtworkURL)
+		if !downloaded {
+			return fmt.Errorf("gagal mengunduh ikon bersih App Store")
 		}
 
-		if _, err := os.Stat(cleanIconPNG); err == nil {
-			plistPrefixes := collectPlistIconPrefixes(plistMap)
-			appFiles, _ := os.ReadDir(appBundleDir)
-			replacedCount := 0
-
-			for _, f := range appFiles {
-				if f.IsDir() {
-					continue
-				}
-				lowerName := strings.ToLower(f.Name())
-				if isBundleAppIconFile(lowerName, plistPrefixes) {
-					targetIcon := filepath.Join(appBundleDir, f.Name())
-					w, h := getPNGDimensions(targetIcon)
-					if w > 0 && h > 0 {
-						if err := exec.Command("sips", "-z", strconv.Itoa(h), strconv.Itoa(w), cleanIconPNG, "--out", targetIcon).Run(); err == nil {
-							replacedCount++
-						}
-					} else {
-						if err := exec.Command("sips", "-z", "180", "180", cleanIconPNG, "--out", targetIcon).Run(); err == nil {
-							replacedCount++
-						}
-					}
-				}
-			}
-
-			// Pastikan file standar AppIcon60x60 & AppIcon76x76 tersedia dan arahkan Info.plist ke ikon bersih
-			_ = exec.Command("sips", "-z", "120", "120", cleanIconPNG, "--out", filepath.Join(appBundleDir, "AppIcon60x60@2x.png")).Run()
-			_ = exec.Command("sips", "-z", "180", "180", cleanIconPNG, "--out", filepath.Join(appBundleDir, "AppIcon60x60@3x.png")).Run()
-			_ = exec.Command("sips", "-z", "152", "152", cleanIconPNG, "--out", filepath.Join(appBundleDir, "AppIcon76x76@2x~ipad.png")).Run()
-
-			delete(plistMap, "CFBundleIconName")
-			delete(plistMap, "CFBundleIconFile")
-			delete(plistMap, "CFBundleIconFiles")
-
-			plistMap["CFBundleIcons"] = map[string]interface{}{
-				"CFBundlePrimaryIcon": map[string]interface{}{
-					"CFBundleIconFiles": []string{"AppIcon60x60"},
-				},
-			}
-			plistMap["CFBundleIcons~ipad"] = map[string]interface{}{
-				"CFBundlePrimaryIcon": map[string]interface{}{
-					"CFBundleIconFiles": []string{"AppIcon60x60", "AppIcon76x76"},
-				},
-			}
-
-			log.Printf("🎨 [RESET] %d file ikon di dalam %s berhasil diganti dengan ikon bersih App Store", replacedCount, filepath.Base(appBundleDir))
+		if err := exec.Command("sips", "-s", "format", "png", cleanIconRaw, "--out", cleanIconPNG).Run(); err != nil {
+			return fmt.Errorf("gagal konversi ikon ke PNG: %w", err)
 		}
+
+		plistPrefixes := collectPlistIconPrefixes(plistMap)
+		appFiles, _ := os.ReadDir(appBundleDir)
+		deletedCount := 0
+		replacedCount := 0
+
+		for _, f := range appFiles {
+			if f.IsDir() {
+				continue
+			}
+			lowerName := strings.ToLower(f.Name())
+			targetIcon := filepath.Join(appBundleDir, f.Name())
+
+			// Hapus ikon tambahan yang disuntikkan modder (icon.png, icon@2x.png, icon@3x.png, dll)
+			if isModderInjectedIconFile(lowerName, plistPrefixes) {
+				if err := os.Remove(targetIcon); err == nil {
+					deletedCount++
+				}
+				continue
+			}
+
+			// Timpa seluruh file AppIcon*.png bawaan dengan ikon bersih App Store sesuai dimensi aslinya
+			if strings.HasSuffix(lowerName, ".png") && strings.HasPrefix(lowerName, "appicon") {
+				w, h := getPNGDimensions(targetIcon)
+				if w <= 0 || h <= 0 {
+					w, h = 180, 180
+				}
+				_ = os.Remove(targetIcon)
+				if err := exec.Command("sips", "-z", strconv.Itoa(h), strconv.Itoa(w), cleanIconPNG, "--out", targetIcon).Run(); err == nil {
+					replacedCount++
+				}
+			}
+		}
+
+		// Pastikan file standar AppIcon60x60 & AppIcon76x76 tersedia untuk referensi Info.plist
+		stdIcons := map[string]int{
+			"AppIcon60x60@2x.png":      120,
+			"AppIcon60x60@3x.png":      180,
+			"AppIcon76x76@2x~ipad.png": 152,
+		}
+		for iconName, size := range stdIcons {
+			dst := filepath.Join(appBundleDir, iconName)
+			_ = os.Remove(dst)
+			_ = exec.Command("sips", "-z", strconv.Itoa(size), strconv.Itoa(size), cleanIconPNG, "--out", dst).Run()
+		}
+
+		delete(plistMap, "CFBundleIconName")
+		delete(plistMap, "CFBundleIconFile")
+		delete(plistMap, "CFBundleIconFiles")
+
+		plistMap["CFBundleIcons"] = map[string]interface{}{
+			"CFBundlePrimaryIcon": map[string]interface{}{
+				"CFBundleIconFiles": []string{"AppIcon60x60"},
+			},
+		}
+		plistMap["CFBundleIcons~ipad"] = map[string]interface{}{
+			"CFBundlePrimaryIcon": map[string]interface{}{
+				"CFBundleIconFiles": []string{"AppIcon60x60", "AppIcon76x76"},
+			},
+		}
+
+		log.Printf("🎨 [RESET] %d ikon modder dihapus & %d AppIcon diganti bersih di %s", deletedCount, replacedCount, filepath.Base(appBundleDir))
 	}
 
 	// Simpan ulang Info.plist dalam format Binary Plist standar iOS
@@ -564,6 +596,7 @@ func ResetIPAToDefault(ipaPath string, meta AppMetadata) error {
 	if err != nil {
 		return fmt.Errorf("gagal encode Info.plist: %w", err)
 	}
+	_ = os.Remove(infoPlistPath)
 	if err := os.WriteFile(infoPlistPath, updatedPlistBytes, 0644); err != nil {
 		return fmt.Errorf("gagal menulis Info.plist: %w", err)
 	}
