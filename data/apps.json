@@ -1,5 +1,19 @@
 [
   {
+    "id": "cz.kolbi.wqfiles_1796445043",
+    "app_name": "WQ Files",
+    "version": "0.9.40",
+    "min_ios": "26.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Custom Apps",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "File browser, app data manager and cache cleaner for iOS 27 (worse_query, no jailbreak)\n\n• Changelogs:\n- Preview file changes before restoring\n- Import/transfer App Group backups \u0026 share any backup version\n- 3 new Shortcuts actions (Back Up, List, Restore App Groups)\n- Local crash reports in Log on next launch\n\n• Fixes \u0026 Performance:\n- Retries restores 3x when apps are actively writing data\n- Up to 3x faster folder size scanning\n- Blocked invalid App Group imports \u0026 fixed iPad UI/refresh crashes\n\n• Credits: https://github.com/kolbicz/WQFiles",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/cz.kolbi.wqfiles_1796445043.jpg",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "cz.kolbi.wqfiles_1796444969",
     "app_name": "WQ Files",
     "version": "0.9.40",
