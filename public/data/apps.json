@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mbh.athkari_1796501620",
+    "app_name": "Athkari (أذكاري): Athkar \u0026 Dua",
+    "version": "4.0.5",
+    "min_ios": "15.0",
+    "category": "Reference",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mbh.athkari_1796501620.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "org.name.serializdmobile_1796501597",
     "app_name": "Serializd",
     "version": "1.1009",
