@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.InsanityGroup.ProjetoGrau2_1796505117",
+    "app_name": "Projeto Grau 2",
+    "version": "1.0.14",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Unlimited Money → spend freely on upgrades and customization",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.InsanityGroup.ProjetoGrau2_1796505117.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "jp.co.bandainamcoent.BNEI0333_1796504910",
     "app_name": "DB LEGENDS",
     "version": "6.33.0",
