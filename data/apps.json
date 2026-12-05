@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.astrio.Sofa_1796491412",
+    "app_name": "Sofa: Downtime Organizer",
+    "version": "5.5",
+    "min_ios": "18.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.astrio.Sofa_1796491412.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.yengshine.proccd_1796491323",
     "app_name": "ProCCD - Digital Film Camera",
     "version": "7.3",
