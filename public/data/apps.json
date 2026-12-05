@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.dmg.carmechanicshopsimulator_1796503324",
+    "app_name": "Car Mechanic Shop Simulator 3D",
+    "version": "1.5.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- 500,000 $ → adds a large cash boost to your balance\n- 1000 Premium Currency → adds premium currency to your account\n- 5000 Experience → adds experience to your progress",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.dmg.carmechanicshopsimulator_1796503324.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.vdimension.animalrevoltbattlesimulator_1796503226",
     "app_name": "Animal Revolt Battle Simulator",
     "version": "4.1.10",
