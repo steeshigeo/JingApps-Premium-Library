@@ -27,6 +27,8 @@ func main() {
 		log.Println("✅ File .env berhasil dimuat.")
 	}
 
+	LoadBotConfig()
+
 	botToken := os.Getenv("BOT_TOKEN")
 	if botToken == "" {
 		botToken = os.Getenv("TOKEN")
@@ -52,9 +54,10 @@ func main() {
 	topicStr := strings.TrimSpace(os.Getenv("TOPIC_ID"))
 
 	log.Printf("Bot aktif: @%s", bot.Self.UserName)
-	log.Printf("📌 Config Target Group ID: %s", targetGroupStr)
-	log.Printf("📌 Config Topic ID     : %s", topicStr)
-	log.Printf("🔒 Allowed Username    : @%s", allowedUsername)
+	log.Printf("📌 Config Target Group ID : %s", targetGroupStr)
+	log.Printf("📌 Config Topic ID      : %s", topicStr)
+	log.Printf("🔒 Allowed Username     : @%s", allowedUsername)
+	log.Printf("🔄 Auto Reset Name/Icon : %v", IsResetDefaultEnabled())
 
 	u := tgbotapi.NewUpdate(0)
 	u.Timeout = 60
@@ -85,7 +88,11 @@ func main() {
 			doc := update.Message.Document
 
 			if strings.HasSuffix(strings.ToLower(doc.FileName), ".ipa") {
-				statusMsg, _ := bot.Send(tgbotapi.NewMessage(chatID, "⏳ Menerima file IPA, mengekstrak Metadata & Icon..."))
+				statusText := "⏳ Menerima file IPA, mengekstrak Metadata & Icon..."
+				if IsResetDefaultEnabled() {
+					statusText = "⏳ Menerima file IPA, mereset Name & Icon ke default App Store..."
+				}
+				statusMsg, _ := bot.Send(tgbotapi.NewMessage(chatID, statusText))
 
 				os.MkdirAll("./downloads", os.ModePerm)
 				localPath := filepath.Join("./downloads", doc.FileName)
@@ -147,9 +154,17 @@ func main() {
 			}
 
 			if text == "/start" {
+				resetStatus := "🔴 <b>OFF</b>"
+				if IsResetDefaultEnabled() {
+					resetStatus = "🟢 <b>ON</b>"
+				}
+
 				welcomeText := fmt.Sprintf(
 					"👋 Halo <b>%s</b>!\n\n"+
 						"Bot aktif dalam mode <b>Owner Only</b> & siap mengirim ke Topic Grup.\n\n"+
+						"🔄 <b>Reset Default Name & Icon IPA:</b> %s\n"+
+						"• <code>/reset on</code> ➔ Aktifkan reset nama (Info.plist) & icon bawaan\n"+
+						"• <code>/reset off</code> ➔ Matikan reset (biarkan isi IPA apa adanya)\n\n"+
 						"💡 <b>Tips Deskripsi/Caption:</b>\n"+
 						"• Kirim deskripsi sekali, lalu kirim/forward file <code>.ipa</code> (bisa bulk/banyak sekaligus).\n"+
 						"• <code>Name: NamaTambahan</code> ➔ Menambah teks nama di akhir file IPA\n"+
@@ -161,10 +176,43 @@ func main() {
 						"🗑️ <b>Hapus App Catalog:</b>\n"+
 						"• <code>/delete Elevate</code> atau <code>/delete com.symptom.tracker</code>",
 					update.Message.From.FirstName,
+					resetStatus,
 				)
 				msg := tgbotapi.NewMessage(chatID, welcomeText)
 				msg.ParseMode = "HTML"
 				bot.Send(msg)
+				continue
+			}
+
+			if strings.HasPrefix(strings.ToLower(strings.TrimSpace(text)), "/reset") {
+				parts := strings.Fields(strings.ToLower(strings.TrimSpace(text)))
+				if len(parts) == 1 {
+					status := "🔴 <b>OFF</b>"
+					if IsResetDefaultEnabled() {
+						status = "🟢 <b>ON</b>"
+					}
+					msg := tgbotapi.NewMessage(chatID, fmt.Sprintf("🔄 Status <b>Reset Default Name & Icon</b> saat ini: %s\n\nGunakan <code>/reset on</code> untuk mengaktifkan atau <code>/reset off</code> untuk menonaktifkan.", status))
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+					continue
+				}
+
+				switch parts[1] {
+				case "on", "enable", "1", "true":
+					SetResetDefaultEnabled(true)
+					msg := tgbotapi.NewMessage(chatID, "🟢 <b>Reset Default Name & Icon DIAKTIFKAN!</b>\nNama di <code>Info.plist</code> & ikon di dalam package <code>.ipa</code> akan otomatis dikembalikan ke bawaan App Store.")
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+				case "off", "disable", "0", "false":
+					SetResetDefaultEnabled(false)
+					msg := tgbotapi.NewMessage(chatID, "🔴 <b>Reset Default Name & Icon DINONAKTIFKAN!</b>\nFile <code>.ipa</code> akan dikirim menggunakan nama & ikon asli bawaan file.")
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+				default:
+					msg := tgbotapi.NewMessage(chatID, "⚠️ Gunakan <code>/reset on</code> atau <code>/reset off</code>.")
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+				}
 				continue
 			}
 
@@ -231,6 +279,15 @@ func copyFile(src, dst string) error {
 
 func processAndSendIPA(bot *tgbotapi.BotAPI, userChatID int64, localPath string, userCaption string, statusMsgID int) {
 	meta, _ := ExtractIPAMetadata(localPath, userCaption)
+
+	if IsResetDefaultEnabled() {
+		if resetErr := ResetIPAToDefault(localPath, meta); resetErr != nil {
+			log.Printf("⚠️ Gagal mereset IPA ke default (%s): %v", meta.AppName, resetErr)
+		} else {
+			log.Printf("✨ Berhasil mereset Info.plist & Icon IPA ke default: %s", meta.AppName)
+		}
+	}
+
 	captionText := BuildIPACaption(meta)
 	iconPath := GetAppIconThumbnail(meta, localPath, "./downloads")
 
