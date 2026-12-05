@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.joycity.potc_1796510748",
+    "app_name": "Pirates of the Caribbean",
+    "version": "1.0.372",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Battle Speed → accelerate combat encounters\n- Fortress: One Hit Kill → defeat fortress enemies instantly\n- Fortress: Free Cannons → use cannons without cost\n- Fortress: Unlimited Bomber → deploy bombers without limit\n- Fortress: Force Stage Win → guarantee victory on any fortress stage\n- Blast: Unlimited Turns → play Blast mode indefinitely\n- Blast: Instant Stage Clear → complete Blast stages instantly\n- Blast: Never Fail → never lose a Blast challenge\n- Blast: Unlimited Items → use items without depletion",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.joycity.potc_1796510748.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.carxtech.sr_1796510608",
     "app_name": "CarX Street",
     "version": "1.25.0",
