@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.playrix.cafescapes_1796503556",
+    "app_name": "Cafescapes",
+    "version": "1.0.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Freeze Moves → lock your move count in place\n- Unlimited Coins → your actual coins value will decrease but can still be used\n- Unlimited Lives → your actual lives value will decrease but can still be used\n- Unlimited Stars → your actual stars value will decrease but can still be used\n- Unlimited Stars v2 → earn some\n- Freeze Lives → keep your lives from depleting\n- Freeze Stars → lock your star count\n- Unlimited Boosters → earn or spend some",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.playrix.cafescapes_1796503556.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "llc.greenfieldlabs.bedtimevsnightmares_1796503453",
     "app_name": "Bedtime vs. Nightmares",
     "version": "1.8.0",
