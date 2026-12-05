@@ -1,5 +1,19 @@
 [
   {
+    "id": "se.resenatverket.FlightRadar24-Free_1796500850",
+    "app_name": "Flightradar24 | Flight Tracker",
+    "version": "11.16.0",
+    "min_ios": "16.0",
+    "category": "Travel",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/se.resenatverket.FlightRadar24-Free_1796500850.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.videobrowser.ios_1796500796",
     "app_name": "Video Lite",
     "version": "629200",
