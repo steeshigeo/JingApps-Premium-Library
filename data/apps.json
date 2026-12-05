@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.noah.breakzero_1796503394",
+    "app_name": "BREAK ZERO",
+    "version": "0.0.11",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Ads Removed → enjoy uninterrupted gameplay\n- Damage Multiplier → amplify your spell output\n- God Mode → become invincible\n- One Hit Kill → eliminate enemies instantly\n- Infinite Gold → unlimited currency\n- Spending Pays You (Gold) → gain gold when you spend\n- Free In-Run Shop → access shop items at no cost\n- Spending Pays You (Run) → earn rewards when you spend during runs",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.noah.breakzero_1796503394.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.dmg.carmechanicshopsimulator_1796503324",
     "app_name": "Car Mechanic Shop Simulator 3D",
     "version": "1.5.0",
