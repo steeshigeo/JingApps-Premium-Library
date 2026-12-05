@@ -1,5 +1,19 @@
 [
   {
+    "id": "dev.ismaeltech.kickunblock_1796447794",
+    "app_name": "KickUnblock",
+    "version": "1.0",
+    "min_ios": "17.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "KickUnblock (iOS)",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "KickUnblock b1 — A native, ad-free, open-source Kick client for iPhone and iPad.\n- Live streams, VODs, clips, and chat in a fast SwiftUI app\n- Uses Amazon IVS player for livestreams and Apple's player for VODs and clips\n- Keeps follows and saved clips locally on your device\n- No account needed to watch\n\n- Credits:\n— KickUnblock by @swiftfreakdeer (https://github.com/ismaeltechwastaken/KickUnblock)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/dev.ismaeltech.kickunblock_1796447794.jpg",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "com.burbn.instagram_1796447790",
     "app_name": "Instagram",
     "version": "410.1.0",
