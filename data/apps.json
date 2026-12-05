@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.hevyapp.hevy_1796491780",
+    "app_name": "Hevy - Workout Tracker Gym Log",
+    "version": "3.4.0",
+    "min_ios": "16.4",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn't work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.hevyapp.hevy_1796491780.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "co.codeleap.bearable_1796491720",
     "app_name": "Bearable - Symptom Tracker",
     "version": "1.0.619",
