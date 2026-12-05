@@ -1,5 +1,19 @@
 [
   {
+    "id": "xyz.nextalone.nagram_1796446982",
+    "app_name": "Nagram",
+    "version": "13.2.1",
+    "min_ios": "15.0",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Nagram + Lead",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Nagram 13.2.1 with Lead tweak.\n\n• Setup:\n1.) Go to Telegram Settings\n2.) Press and hold Ask a Question\n\n- Included:\n— Lead 2.0.3\n\n• Credits:\n— Lead by @aquaonly",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/xyz.nextalone.nagram_1796446982.jpg",
+    "updated_at": "2026-12-05"
+  },
+  {
     "id": "xyz.nextalone.nagram_1796446934",
     "app_name": "Nagram",
     "version": "13.2.1",
