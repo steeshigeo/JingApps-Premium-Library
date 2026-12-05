@@ -58,6 +58,7 @@ func main() {
 	log.Printf("📌 Config Topic ID      : %s", topicStr)
 	log.Printf("🔒 Allowed Username     : @%s", allowedUsername)
 	log.Printf("🔄 Auto Reset Name/Icon : %v", IsResetDefaultEnabled())
+	log.Printf("📤 Status Send          : %s", GetSendTargetLabel())
 
 	u := tgbotapi.NewUpdate(0)
 	u.Timeout = 60
@@ -159,9 +160,17 @@ func main() {
 					resetStatus = "🟢 <b>ON</b>"
 				}
 
+				sendStatusBadge := fmt.Sprintf("🟢 <b>%s</b>", GetSendTargetLabel())
+				if GetSendTarget() == "direct" {
+					sendStatusBadge = fmt.Sprintf("🔵 <b>%s</b>", GetSendTargetLabel())
+				}
+
 				welcomeText := fmt.Sprintf(
 					"👋 Halo <b>%s</b>!\n\n"+
-						"Bot aktif dalam mode <b>Owner Only</b> & siap mengirim ke Topic Grup.\n\n"+
+						"Bot aktif dalam mode <b>Owner Only</b>.\n\n"+
+						"📤 <b>Status Send:</b> %s\n"+
+						"• <code>/send group</code> ➔ Kirim hasil IPA ke Topic Grup & Web Catalog\n"+
+						"• <code>/send direct</code> ➔ Kirim hasil IPA langsung ke chat pribadi (Direct)\n\n"+
 						"🔄 <b>Reset Default Name & Icon IPA:</b> %s\n"+
 						"• <code>/reset on</code> ➔ Aktifkan reset nama (Info.plist) & icon bawaan\n"+
 						"• <code>/reset off</code> ➔ Matikan reset (biarkan isi IPA apa adanya)\n\n"+
@@ -176,11 +185,40 @@ func main() {
 						"🗑️ <b>Hapus App Catalog:</b>\n"+
 						"• <code>/delete Elevate</code> atau <code>/delete com.symptom.tracker</code>",
 					update.Message.From.FirstName,
+					sendStatusBadge,
 					resetStatus,
 				)
 				msg := tgbotapi.NewMessage(chatID, welcomeText)
 				msg.ParseMode = "HTML"
 				bot.Send(msg)
+				continue
+			}
+
+			if strings.HasPrefix(strings.ToLower(strings.TrimSpace(text)), "/send") {
+				parts := strings.Fields(strings.ToLower(strings.TrimSpace(text)))
+				if len(parts) == 1 {
+					msg := tgbotapi.NewMessage(chatID, fmt.Sprintf("📤 <b>Status Send: %s</b>\n\nGunakan:\n• <code>/send group</code> ➔ Send to Grup Topic\n• <code>/send direct</code> ➔ Send to Direct", GetSendTargetLabel()))
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+					continue
+				}
+
+				switch parts[1] {
+				case "group", "grup", "topic":
+					SetSendTarget("group")
+					msg := tgbotapi.NewMessage(chatID, "🟢 <b>Status Send: Send to Grup Topic</b>\nFile hasil proses akan dikirim ke Topic Grup & disinkronkan ke Web Catalog.")
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+				case "direct", "dm", "private", "pribadi":
+					SetSendTarget("direct")
+					msg := tgbotapi.NewMessage(chatID, "🔵 <b>Status Send: Send to Direct</b>\nFile hasil proses akan dikirim langsung ke chat pribadi kamu (tidak diposting ke Grup Topic & Web Catalog).")
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+				default:
+					msg := tgbotapi.NewMessage(chatID, "⚠️ Gunakan <code>/send group</code> atau <code>/send direct</code>.")
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+				}
 				continue
 			}
 
@@ -281,8 +319,14 @@ func processAndSendIPA(bot *tgbotapi.BotAPI, userChatID int64, localPath string,
 	meta, _ := ExtractIPAMetadata(localPath, userCaption)
 
 	if IsResetDefaultEnabled() {
+		meta.AppName = CleanDefaultAppName(meta.AppName)
+		meta.FinalFileName = generateDefaultFileName(meta.AppName, meta.Version, meta.Modifier, meta.CustomName)
+
 		if resetErr := ResetIPAToDefault(localPath, meta); resetErr != nil {
 			log.Printf("⚠️ Gagal mereset IPA ke default (%s): %v", meta.AppName, resetErr)
+			warnMsg := tgbotapi.NewMessage(userChatID, fmt.Sprintf("⚠️ <b>Info Reset:</b> Gagal mereset isi IPA (%v), melanjutkan pengiriman.", resetErr))
+			warnMsg.ParseMode = "HTML"
+			bot.Send(warnMsg)
 		} else {
 			log.Printf("✨ Berhasil mereset Info.plist & Icon IPA ke default: %s", meta.AppName)
 		}
@@ -299,37 +343,47 @@ func processAndSendIPA(bot *tgbotapi.BotAPI, userChatID int64, localPath string,
 		}
 	}
 
+	sendTarget := GetSendTarget()
 	targetChatID := userChatID
-	targetGroupStr := strings.TrimSpace(os.Getenv("TARGET_GROUP_ID"))
-	if targetGroupStr != "" {
-		if gID, err := strconv.ParseInt(targetGroupStr, 10, 64); err == nil && gID != 0 {
-			targetChatID = gID
-			log.Printf("[SEND] Menargetkan Group ID: %d", targetChatID)
-		}
-	}
-
 	topicID := 0
-	topicStr := strings.TrimSpace(os.Getenv("TOPIC_ID"))
-	if topicStr != "" {
-		if tID, err := strconv.Atoi(topicStr); err == nil && tID != 0 {
-			topicID = tID
-			log.Printf("[SEND] Menargetkan Topic ID: %d", topicID)
+
+	if sendTarget == "direct" {
+		log.Printf("[SEND] Mode Direct: Menargetkan User Chat ID: %d", targetChatID)
+	} else {
+		targetGroupStr := strings.TrimSpace(os.Getenv("TARGET_GROUP_ID"))
+		if targetGroupStr != "" {
+			if gID, err := strconv.ParseInt(targetGroupStr, 10, 64); err == nil && gID != 0 {
+				targetChatID = gID
+				log.Printf("[SEND] Menargetkan Group ID: %d", targetChatID)
+			}
+		}
+
+		topicStr := strings.TrimSpace(os.Getenv("TOPIC_ID"))
+		if topicStr != "" {
+			if tID, err := strconv.Atoi(topicStr); err == nil && tID != 0 {
+				topicID = tID
+				log.Printf("[SEND] Menargetkan Topic ID: %d", topicID)
+			}
 		}
 	}
 
 	sendErr := sendDocumentDirectly(bot.Token, targetChatID, topicID, finalFilePath, captionText, iconPath)
 	if sendErr == nil {
-		go SaveAndSyncCatalog(meta, iconPath)
+		if sendTarget == "group" {
+			go SaveAndSyncCatalog(meta, iconPath)
+		}
 
 		if statusMsgID != 0 {
 			bot.Send(tgbotapi.NewDeleteMessage(userChatID, statusMsgID))
 		}
-		if targetChatID != userChatID {
-			bot.Send(tgbotapi.NewMessage(userChatID, fmt.Sprintf("✅ <b>%s</b> berhasil dirilis ke Topic Grup & Web Catalog!", meta.AppName)))
+		if sendTarget == "group" && targetChatID != userChatID {
+			doneMsg := tgbotapi.NewMessage(userChatID, fmt.Sprintf("✅ <b>%s</b> berhasil dirilis ke Topic Grup & Web Catalog!", meta.AppName))
+			doneMsg.ParseMode = "HTML"
+			bot.Send(doneMsg)
 		}
 	} else {
 		log.Printf("❌ ERROR pengiriman: %v", sendErr)
-		errMsg := fmt.Sprintf("❌ <b>Gagal mengirim ke grup!</b>\n\n<code>Error Telegram API: %v</code>", sendErr)
+		errMsg := fmt.Sprintf("❌ <b>Gagal mengirim file!</b>\n\n<code>Error Telegram API: %v</code>", sendErr)
 		errSendMsg := tgbotapi.NewMessage(userChatID, errMsg)
 		errSendMsg.ParseMode = "HTML"
 		bot.Send(errSendMsg)

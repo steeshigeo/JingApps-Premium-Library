@@ -22,7 +22,8 @@ import (
 )
 
 type BotConfig struct {
-	ResetDefault bool `json:"reset_default"`
+	ResetDefault bool   `json:"reset_default"`
+	SendTarget   string `json:"send_target"`
 }
 
 var (
@@ -38,10 +39,13 @@ func LoadBotConfig() {
 
 	data, err := os.ReadFile(botConfigFile)
 	if err != nil {
-		botConfig = BotConfig{ResetDefault: false}
+		botConfig = BotConfig{ResetDefault: false, SendTarget: "group"}
 		return
 	}
 	_ = json.Unmarshal(data, &botConfig)
+	if botConfig.SendTarget != "direct" {
+		botConfig.SendTarget = "group"
+	}
 }
 
 func IsResetDefaultEnabled() bool {
@@ -53,6 +57,37 @@ func IsResetDefaultEnabled() bool {
 func SetResetDefaultEnabled(enabled bool) {
 	botConfigMutex.Lock()
 	botConfig.ResetDefault = enabled
+	if botConfig.SendTarget == "" {
+		botConfig.SendTarget = "group"
+	}
+	data, _ := json.MarshalIndent(botConfig, "", "  ")
+	_ = os.WriteFile(botConfigFile, data, 0644)
+	botConfigMutex.Unlock()
+}
+
+func GetSendTarget() string {
+	botConfigMutex.RLock()
+	defer botConfigMutex.RUnlock()
+	if botConfig.SendTarget == "direct" {
+		return "direct"
+	}
+	return "group"
+}
+
+func GetSendTargetLabel() string {
+	if GetSendTarget() == "direct" {
+		return "Send to Direct"
+	}
+	return "Send to Grup Topic"
+}
+
+func SetSendTarget(target string) {
+	botConfigMutex.Lock()
+	if target == "direct" {
+		botConfig.SendTarget = "direct"
+	} else {
+		botConfig.SendTarget = "group"
+	}
 	data, _ := json.MarshalIndent(botConfig, "", "  ")
 	_ = os.WriteFile(botConfigFile, data, 0644)
 	botConfigMutex.Unlock()
