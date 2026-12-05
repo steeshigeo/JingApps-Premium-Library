@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.snapbreak.fishinginc_1796507654",
+    "app_name": "Fishing Inc",
+    "version": "1.0.6",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Freeze Gold → preserve your currency balance\n- Unlimited Gold → increases instead of decreases with each transaction\n- Freeze Casts → lock your cast count in place\n- One-Click Catch → land fish instantly with a single tap\n- Always Perfect Catch → every cast succeeds without fail\n- Unlock All Fish → access every species from the start\n- Complete All Achievements → instantly earn all achievement rewards\n- Trigger Kraken Event → summon the legendary encounter on demand\n- Additional Perks\n- No Ads → uninterrupted gameplay\n- Deluxe Bundle Purchased → premium content unlocked",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.snapbreak.fishinginc_1796507654.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.tinybatgames.lootrunarpg_1796507622",
     "app_name": "Lootruna",
     "version": "0.11.0",
