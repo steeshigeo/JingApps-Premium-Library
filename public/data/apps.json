@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.bytenpixels.irispro_1796520614",
+    "app_name": "Pro Camera : Iris",
+    "version": "1.4",
+    "min_ios": "17.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just in case, log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.bytenpixels.irispro_1796520614.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "de.firatcan.Song-Infos_1796520608",
     "app_name": "Song Infos - your music stats",
     "version": "1.44.0",
