@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.runcut_1796520706",
+    "app_name": "RunCut: Run \u0026 Ride Video Maker",
+    "version": "2.6.0",
+    "min_ios": "15.6",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just in case, log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.runcut_1796520706.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "io.castain.Art-Toolkit_1796520697",
     "app_name": "Paint Smart: Improve your Art",
     "version": "2.0.0",
