@@ -658,26 +658,32 @@ func ExtractIPAIcon(ipaPath, outputDir string) (string, error) {
 	defer r.Close()
 
 	var iconFile *zip.File
+	bestScore := -1
 
 	for _, f := range r.File {
 		name := strings.ToLower(f.Name)
-		if strings.HasPrefix(name, "payload/") && strings.HasSuffix(name, ".png") {
-			if strings.Contains(name, "appicon") {
-				iconFile = f
-				if strings.Contains(name, "60x60@2x") || strings.Contains(name, "60x60@3x") || strings.Contains(name, "76x76@2x") {
-					break
-				}
-			}
+		if !strings.HasPrefix(name, "payload/") || !strings.HasSuffix(name, ".png") {
+			continue
 		}
-	}
+		if !strings.Contains(name, "appicon") && !strings.Contains(name, "icon") {
+			continue
+		}
 
-	if iconFile == nil {
-		for _, f := range r.File {
-			name := strings.ToLower(f.Name)
-			if strings.HasPrefix(name, "payload/") && strings.HasSuffix(name, ".png") && strings.Contains(name, "icon") {
-				iconFile = f
-				break
-			}
+		score := 1
+		if strings.Contains(name, "appicon") {
+			score += 10
+		}
+		if strings.Contains(name, "@3x") || strings.Contains(name, "1024") || strings.Contains(name, "512") {
+			score += 20
+		} else if strings.Contains(name, "83.5x83.5@2x") || strings.Contains(name, "76x76@2x") {
+			score += 15
+		} else if strings.Contains(name, "60x60@2x") || strings.Contains(name, "@2x") {
+			score += 10
+		}
+
+		if score > bestScore {
+			bestScore = score
+			iconFile = f
 		}
 	}
 
@@ -704,7 +710,7 @@ func ExtractIPAIcon(ipaPath, outputDir string) (string, error) {
 	}
 
 	jpgOutputPath := filepath.Join(outputDir, "thumb_"+strings.TrimSuffix(filepath.Base(iconFile.Name), filepath.Ext(iconFile.Name))+".jpg")
-	cmd := exec.Command("sips", "-s", "format", "jpeg", rawIconPath, "--out", jpgOutputPath)
+	cmd := exec.Command("sips", "-s", "format", "jpeg", "-s", "formatOptions", "95", "-Z", "320", rawIconPath, "--out", jpgOutputPath)
 	if err := cmd.Run(); err == nil {
 		os.Remove(rawIconPath)
 		return jpgOutputPath, nil
@@ -714,22 +720,32 @@ func ExtractIPAIcon(ipaPath, outputDir string) (string, error) {
 }
 
 func GetAppIconThumbnail(meta AppMetadata, ipaPath, outputDir string) string {
-	// Prioritas 1: Ambil ikon 100x100px dari App Store
+	// Prioritas 1: Ambil ikon resolusi tinggi dari App Store lalu resize presisi ke 320x320px (batas maksimal Telegram thumbnail)
 	if meta.ArtworkURL != "" {
-		rawStoreIcon := filepath.Join(outputDir, "raw_appstore_"+sanitizeFilename(meta.BundleID)+".png")
+		rawStoreIcon := filepath.Join(outputDir, "raw_appstore_"+sanitizeFilename(meta.BundleID)+".jpg")
 		jpgStoreIcon := filepath.Join(outputDir, "thumb_appstore_"+sanitizeFilename(meta.BundleID)+".jpg")
 
-		if err := downloadFile(meta.ArtworkURL, rawStoreIcon); err == nil {
-			cmd := exec.Command("sips", "-s", "format", "jpeg", rawStoreIcon, "--out", jpgStoreIcon)
-			if err := cmd.Run(); err == nil {
-				os.Remove(rawStoreIcon)
-				return jpgStoreIcon
+		candidateURLs := []string{
+			strings.Replace(meta.ArtworkURL, "100x100bb", "512x512bb", 1),
+			strings.Replace(meta.ArtworkURL, "100x100bb", "1024x1024bb", 1),
+			meta.ArtworkURL,
+		}
+
+		for _, u := range candidateURLs {
+			if err := downloadFile(u, rawStoreIcon); err == nil {
+				if info, stErr := os.Stat(rawStoreIcon); stErr == nil && info.Size() > 500 {
+					cmd := exec.Command("sips", "-s", "format", "jpeg", "-s", "formatOptions", "95", "-z", "320", "320", rawStoreIcon, "--out", jpgStoreIcon)
+					if err := cmd.Run(); err == nil {
+						os.Remove(rawStoreIcon)
+						return jpgStoreIcon
+					}
+					return rawStoreIcon
+				}
 			}
-			return rawStoreIcon
 		}
 	}
 
-	// Prioritas 2 (Fallback): Ekstrak dari file IPA jika aplikasi tidak tersedia di App Store
+	// Prioritas 2 (Fallback): Ekstrak resolusi tertinggi dari file IPA jika aplikasi tidak tersedia di App Store
 	iconPath, err := ExtractIPAIcon(ipaPath, outputDir)
 	if err == nil && iconPath != "" {
 		return iconPath
