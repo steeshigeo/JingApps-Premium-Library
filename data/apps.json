@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.zerone.hidesktop_1796581316",
+    "app_name": "iScreen - Widgets \u0026 Wallpaper",
+    "version": "5.1.40",
+    "min_ios": "15.0",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just in case, log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.zerone.hidesktop_1796581316.jpg",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "com.weather.overdrop_1796581120",
     "app_name": "Overdrop - Weather \u0026 Widgets",
     "version": "2.5.0",
