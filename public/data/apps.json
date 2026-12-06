@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.weather.overdrop_1796517583",
+    "app_name": "Overdrop - Weather \u0026 Widgets",
+    "version": "2.4.0",
+    "min_ios": "16.6",
+    "category": "Weather",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn’t work, Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.weather.overdrop_1796517583.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.oppanagames.car.simulator_1796511086",
     "app_name": "Car Simulator 2",
     "version": "1.64.12",
