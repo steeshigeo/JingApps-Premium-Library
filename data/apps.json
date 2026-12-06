@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.magneticzero.pennies_1796520628",
+    "app_name": "Pennies: Budget \u0026 Bill Tracker",
+    "version": "6.6.3",
+    "min_ios": "15.0",
+    "category": "Finance",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just in case, log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.magneticzero.pennies_1796520628.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.bytenpixels.irispro_1796520614",
     "app_name": "Pro Camera : Iris",
     "version": "1.4",
