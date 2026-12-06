@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.bitsmedia.muslimpro_1796532417",
+    "app_name": "Muslim Pro: Quran \u0026 Athan",
+    "version": "17.12",
+    "min_ios": "15.0",
+    "category": "Reference",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just in case, log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.bitsmedia.muslimpro_1796532417.jpg",
+    "updated_at": "2026-12-06"
+  },
+  {
     "id": "com.ADPTVLTD.push_1796532258",
     "app_name": "PUSH Workout \u0026 Gym Tracker",
     "version": "4.3.4",
