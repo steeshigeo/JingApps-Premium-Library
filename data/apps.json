@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.myswimpro.apps.MySwimPro_1796582090",
+    "app_name": "MySwimPro: #1 Swim Workout App",
+    "version": "9.11.0",
+    "min_ios": "17.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just in case, log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.myswimpro.apps.MySwimPro_1796582090.jpg",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "com.YunFang.PhotoGrid_1796581964",
     "app_name": "PhotoGrid: Video Collage Maker",
     "version": "9.3.62",
