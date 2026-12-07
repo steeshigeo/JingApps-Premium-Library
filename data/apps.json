@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.izzle.go_1796632076",
+    "app_name": "Guidus One",
+    "version": "1.5.3",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Damage Multiplier → boost your attack power\n- Defense Multiplier → increase your survivability\n- Currency Multiplier → earn resources faster\n- No ADS → uninterrupted gameplay",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.izzle.go_1796632076.jpg",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "com.unimob.idle.cat.farm_1796631977",
     "app_name": "Idle Gnome Garden",
     "version": "1.9.0",
