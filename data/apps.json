@@ -1,5 +1,19 @@
 [
   {
+    "id": "xyz.nextalone.nagram_1796633652",
+    "app_name": "Nagram",
+    "version": "13.5",
+    "min_ios": "18.0",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Telegram + iQTele",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Telegram with iQTele 1.6 tweak for iOS.\n\n- Setup:\n1.) Go to Telegram Settings\n2.) Tap the iQ logo at the top right-hand corner\n\n- Included:\n— iQTele 1.6\n\n- Credits:\n— iQTele 1.6 by @r71il",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/xyz.nextalone.nagram_1796633652.jpg",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "com.spotify.client_1796633513",
     "app_name": "Spotify",
     "version": "9.2.4",
