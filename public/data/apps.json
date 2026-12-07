@@ -1,5 +1,19 @@
 [
   {
+    "id": "games.synthez.zombie.survival.multiplayer_1796631512",
+    "app_name": "Dead Impact",
+    "version": "0.2.301035",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Freeze Everything\n- 1 Stat Point Requirement\n- Quick Level Up\n- No Craft Item Requirement\n- Unlimited Durability",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/games.synthez.zombie.survival.multiplayer_1796631512.jpg",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "com.ninjakiwi.sasza4_1796630994",
     "app_name": "SAS",
     "version": "2.2.2",
