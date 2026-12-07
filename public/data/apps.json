@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.joytunes.Sing_1796634425",
+    "app_name": "Simply Sing",
+    "version": "3.3.0",
+    "min_ios": "16.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.joytunes.Sing_1796634425.jpg",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "uni.cbum_1796634370",
     "app_name": "STNDRD Workout \u0026 Fitness Plans",
     "version": "4.1.68",
