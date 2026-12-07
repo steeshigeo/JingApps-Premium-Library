@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mangacrush.ios_1796623751",
+    "app_name": "Tachimanga",
+    "version": "5.5",
+    "min_ios": "15.0",
+    "category": "Entertainment",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just in case, log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mangacrush.ios_1796623751.jpg",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "at.stefanstangl.CuteWeather_1796623651",
     "app_name": "CuteWeather: weather widget",
     "version": "6.0.1",
