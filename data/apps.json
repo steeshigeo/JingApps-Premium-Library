@@ -1,5 +1,19 @@
 [
   {
+    "id": "at.stefanstangl.CuteWeather_1796623651",
+    "app_name": "CuteWeather: weather widget",
+    "version": "6.0.1",
+    "min_ios": "15.0",
+    "category": "Weather",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just in case, log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/at.stefanstangl.CuteWeather_1796623651.jpg",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "com.iqraapp.Iqra_1796582755",
     "app_name": "Tarteel: AI Quran Memorization",
     "version": "5.83.6",
