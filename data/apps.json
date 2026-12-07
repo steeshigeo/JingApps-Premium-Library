@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.unimob.idle.cat.farm_1796631977",
+    "app_name": "Idle Gnome Garden",
+    "version": "1.9.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Add ALL Currency",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.unimob.idle.cat.farm_1796631977.jpg",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "games.synthez.zombie.survival.multiplayer_1796631512",
     "app_name": "Dead Impact",
     "version": "0.2.301035",
