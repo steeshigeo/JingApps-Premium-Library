@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.google.ios.youtubemusic_1796634029",
+    "app_name": "YouTube Music",
+    "version": "9.49.2",
+    "min_ios": "17.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "YTMUltimate+ (MaxMusic) No PIP",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "YouTube Music with YTMUltimate 2.4.1 \u0026 extra tweaks for iOS (without YouMusicPIP).\n\n- Setup (Download Music):\n1.) Play any song\n2.) Scroll from right-to-left on the toolbar until you see Download and tap it\n3.) Tap on Download audio\n4.) Swipe down to exit song\n5.) Tap on the Downloads icon on the bottom tab bar\n6.) Swipe from right-to-left on the song you want to save\n7.) Tap the blue share icon to save the song\n\n- Included:\n— YTMUltimate 2.4.1\n— ReturnYouTubeMusicDislike\n— YTMABConfig\n— VolumeBoostYT\n\n- Credits:\n— YTMUltimate 2.4.1 by @dvntm\n— Updated Downloader by Mark02-2012",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.google.ios.youtubemusic_1796634029.jpg",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "com.google.ios.youtubemusic_1796633978",
     "app_name": "YouTube Music",
     "version": "9.49.2",
