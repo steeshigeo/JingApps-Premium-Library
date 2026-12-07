@@ -1,5 +1,19 @@
 [
   {
+    "id": "fitnessworkout.app_1796662923",
+    "app_name": "Fitness Coach - Workout Plan",
+    "version": "2.13.5",
+    "min_ios": "16.4",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 Blatans",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/fitnessworkout.app_1796662923.jpg",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "com.apalonapps.pdffree_1796653837",
     "app_name": "Scan Hero: PDF Scanner",
     "version": "4.24.37",
