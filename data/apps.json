@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.google.ios.youtube_1796633786",
+    "app_name": "YouTube",
+    "version": "20.21.6",
+    "min_ios": "17.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "YouTube 20.21.6 + YTKACE (iOS 15+)",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "YouTube 20.21.6 with YTKACE 1.2.0 \u0026 extra tweaks (iOS 15+).\n- All other previous tweaks are integrated inside YTKACE\n\n- Included:\n— YTKACE 1.2.0\n— OpenInYouTube Safari Extension\n— Liquid Glass\n— YTABConfig, LowContrastMode, YouGroupSettings, VolumeBoostYT\n\n- Credits:\n— YTKACE 1.2.0 by @itzzace0",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.google.ios.youtube_1796633786.jpg",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "xyz.nextalone.nagram_1796633708",
     "app_name": "Nagram",
     "version": "13.5",
