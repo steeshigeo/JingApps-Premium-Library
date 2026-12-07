@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.facebook.Messenger_1796634132",
+    "app_name": "Messenger",
+    "version": "589.0.0",
+    "min_ios": "15.1",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Messenger + Messenger Plus",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Messenger with Messenger Plus 1.0.2 tweak for iOS.\n- Release Notes: https://github.com/shajon-dev/Messenger-Plus/releases/tag/v1.0.2\n\n- Setup:\n1.) Press and hold \"messenger\" at the top\n\n- Included:\n— Messenger Plus 1.0.2\n\n- Credits:\n— Messenger Plus by SHAJON-404 (https://github.com/shajon-dev/Messenger-Plus)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.facebook.Messenger_1796634132.jpg",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "com.google.ios.youtubemusic_1796634029",
     "app_name": "YouTube Music",
     "version": "9.49.2",
