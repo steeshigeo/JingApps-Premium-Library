@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.oversea.miniworld_1796633382",
+    "app_name": "Mini World",
+    "version": "1.7.15",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- God Mode → makes your character invulnerable to damage",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.oversea.miniworld_1796633382.jpg",
+    "updated_at": "2026-12-07"
+  },
+  {
     "id": "com.camelgames.aoz_1796632978",
     "app_name": "Age of Origins",
     "version": "1.3.884",
