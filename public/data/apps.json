@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.consumedbycode.slopes_1796749767",
+    "app_name": "Slopes: Ski \u0026 Snowboard",
+    "version": "2026.22",
+    "min_ios": "18.0",
+    "category": "Sports",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.consumedbycode.slopes_1796749767.jpg",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "com.endel.endel_1796740246",
     "app_name": "Endel: Focus \u0026 Sleep Sounds",
     "version": "4.49.359",
