@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mwm.stems_1796724861",
+    "app_name": "Stemz: remover vocal audio pro",
+    "version": "6.00.09",
+    "min_ios": "17.6",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mwm.stems_1796724861.jpg",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "com.frameoneapps.Crsel_1796724416",
     "app_name": "Crsel: Carousel, Collage Maker",
     "version": "1.6.9",
