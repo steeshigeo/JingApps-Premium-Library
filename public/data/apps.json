@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.duolingo.DuolingoMobile_1796689204",
+    "app_name": "Duolingo: Learn Languages",
+    "version": "7.151.0",
+    "min_ios": "18.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 Blatans",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.duolingo.DuolingoMobile_1796689204.jpg",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "com.lexwarelabs.goodmorning_1796689123",
     "app_name": "Sleep Cycle - Tracker \u0026 Sounds",
     "version": "6.26.480",
