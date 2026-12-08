@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.lexwarelabs.goodmorning_1796689123",
+    "app_name": "Sleep Cycle - Tracker \u0026 Sounds",
+    "version": "6.26.480",
+    "min_ios": "16.2",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 Blatans",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.lexwarelabs.goodmorning_1796689123.jpg",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "com.cloud-compiler_1796663551",
     "app_name": "CodeSnack IDE: AI Coding Agent",
     "version": "6.9.0",
