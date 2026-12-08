@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.andyworks.weather_1796689669",
+    "app_name": "(Not Boring) Weather",
+    "version": "3.55",
+    "min_ios": "18.0",
+    "category": "Weather",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 Blatans",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.andyworks.weather_1796689669.jpg",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "com.youssef.developer.Full-Browser_1796689594",
     "app_name": "TOR Browser: Onion VPN \u0026 Orbot",
     "version": "12.9",
