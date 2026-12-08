@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.skylum.luminaripad_1796723433",
+    "app_name": "Luminar: Photo Editor\u0026Enhancer",
+    "version": "4.7.1",
+    "min_ios": "17.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.skylum.luminaripad_1796723433.jpg",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "com.ahmetserdarkaradeniz.Phocus_1796722953",
     "app_name": "Phocus: DSLR Portrait Camera",
     "version": "3.6.3",
