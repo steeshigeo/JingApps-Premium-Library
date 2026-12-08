@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.endel.endel_1796740246",
+    "app_name": "Endel: Focus \u0026 Sleep Sounds",
+    "version": "4.49.359",
+    "min_ios": "26.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.endel.endel_1796740246.jpg",
+    "updated_at": "2026-12-08"
+  },
+  {
     "id": "com.lightricks.Enlight-Video_1796740108",
     "app_name": "Videoleap: AI Video Editor",
     "version": "2.90",
