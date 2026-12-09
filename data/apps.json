@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.playstack.dicevaders_1796842155",
+    "app_name": "Dicevaders",
+    "version": "1.1.2",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- PREMIUM → Premium content unlocked",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.playstack.dicevaders_1796842155.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.zuuks.bus.simulator.ultimate_1796842040",
     "app_name": "Bus Simulator",
     "version": "256",
