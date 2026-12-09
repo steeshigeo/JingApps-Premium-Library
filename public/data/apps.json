@@ -1,5 +1,19 @@
 [
   {
+    "id": "io.randomco.travel_1796809830",
+    "app_name": "Travel Town",
+    "version": "2.12.1860",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Freeze Energy",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/io.randomco.travel_1796809830.jpg",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "app.chudo_1796801974",
     "app_name": "3D Modeling: Blender Shapeyard",
     "version": "5.35.4",
