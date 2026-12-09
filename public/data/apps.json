@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.locket.Locket_1796799400",
+    "app_name": "Locket Widget",
+    "version": "2.76.1",
+    "min_ios": "15.0",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.locket.Locket_1796799400.jpg",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "com.impalastudios.drawingcoloringbook_1796750098",
     "app_name": "Coloring Book∘ Color Party",
     "version": "1.5.10",
