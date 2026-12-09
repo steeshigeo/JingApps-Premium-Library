@@ -1,5 +1,19 @@
 [
   {
+    "id": "mx.cesaralvarez.footballlegacy_1796812443",
+    "app_name": "Football Legacy",
+    "version": "1.42",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Double Pay → Earn 2x wages, match bonuses, and sponsor payouts\n- Double Match XP → Gain 2x XP from every match\n- Free Shop Purchases → Buy anything in the shop without spending cash (Game Cash Not IAP)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/mx.cesaralvarez.footballlegacy_1796812443.jpg",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "com.popcap.ios.PvZ2_1796812334",
     "app_name": "Plants vs. Zombies™ 2",
     "version": "1014",
