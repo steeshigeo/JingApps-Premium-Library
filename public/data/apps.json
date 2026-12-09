@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.TreeObit.FpsZombieShooter_1796841327",
+    "app_name": "DeadTown",
+    "version": "0.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Never Die → stay alive through every zombie encounter\n- One Hit Kill → take down enemies in a single hit\n- Infinite Ammo → never run dry during a fight\n- No Recoil → keep your aim steady while firing\n- Infinite Stamina → keep moving without running out of energy\n- Unlimited Resources → keep a full supply of in-game resources",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.TreeObit.FpsZombieShooter_1796841327.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "mx.cesaralvarez.footballlegacy_1796812443",
     "app_name": "Football Legacy",
     "version": "1.42",
