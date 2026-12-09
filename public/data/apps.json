@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.leapingcoyote.rungo_1796800782",
+    "app_name": "RunGo - The Best Routes to Run",
+    "version": "7.5",
+    "min_ios": "15",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.leapingcoyote.rungo_1796800782.jpg",
+    "updated_at": "2026-12-09"
+  },
+  {
     "id": "com.risesci.nyx_1796800353",
     "app_name": "RISE: Sleep Tracker",
     "version": "0.1.659",
