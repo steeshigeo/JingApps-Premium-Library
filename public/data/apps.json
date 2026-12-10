@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.borysk.dreamy_1796911616",
+    "app_name": "Dreamy AI Dream Interpretation",
+    "version": "2.0.0",
+    "min_ios": "26.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.borysk.dreamy_1796911616.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.aoklab.fewerphotos_1796911582",
     "app_name": "Swipewipe: Photo Cleaner",
     "version": "3.5.8",
