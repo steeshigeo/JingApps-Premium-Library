@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.andyworks.vibes_1796896088",
+    "app_name": "(Not Boring) Vibes",
+    "version": "1.31",
+    "min_ios": "26.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.andyworks.vibes_1796896088.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "at.stefanstangl.CuteWeather_1796895985",
     "app_name": "CuteWeather: weather widget",
     "version": "6.0.4",
