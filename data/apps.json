@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.agent.super.extension.safari_1796887748",
+    "app_name": "Super Agent for Safari",
+    "version": "4.7.11",
+    "min_ios": "17",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.agent.super.extension.safari_1796887748.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "co.airapps.scannerapp_1796887736",
     "app_name": "Scanner Air - Scan Documents",
     "version": "2026.11.8",
