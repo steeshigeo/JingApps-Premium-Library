@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.bpmhealth.boostfitness_1796887855",
+    "app_name": "Boostcamp: Workout Tracker",
+    "version": "271",
+    "min_ios": "15.1",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.bpmhealth.boostfitness_1796887855.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "scannerapp.free_1796887819",
     "app_name": "Scanner – Scan PDF, ID \u0026 Docs",
     "version": "2.12.14",
