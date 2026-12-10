@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.linecorp.b612_1796887969",
+    "app_name": "B612 AI Photo\u0026Video Editor",
+    "version": "15.5.10",
+    "min_ios": "16.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.linecorp.b612_1796887969.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "net.mkswap.Dropshare-iOS_1796887919",
     "app_name": "Dropshare - File Sharing Tool",
     "version": "3.69.1",
