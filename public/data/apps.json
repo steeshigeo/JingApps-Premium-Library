@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.niko.PocketWidgetsApp_1796875260",
+    "app_name": "Koco Widgets: App Launcher",
+    "version": "1.28.11",
+    "min_ios": "18.0",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.niko.PocketWidgetsApp_1796875260.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.soccerFitYou.App_1796875238",
     "app_name": "B42 - Soccer Training",
     "version": "7.17.3",
