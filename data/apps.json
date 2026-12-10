@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.calories-ninja_1796875078",
+    "app_name": "Ninja Fit: AI Calorie Tracker",
+    "version": "1.33.9",
+    "min_ios": "16.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.calories-ninja_1796875078.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.shaamsoftware.seemecook_1796875057",
     "app_name": "SeeMeCook: Recipe Saver",
     "version": "9.0",
