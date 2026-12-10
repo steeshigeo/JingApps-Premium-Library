@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.orange.telephone_1796896419",
+    "app_name": "Orange Phone",
+    "version": "7.3.6",
+    "min_ios": "18.6",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.orange.telephone_1796896419.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.frameoneapps.Crsel_1796896406",
     "app_name": "Crsel: Carousel, Collage Maker",
     "version": "1.7.0",
