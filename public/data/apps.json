@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.oribot.origami_1796911523",
+    "app_name": "Origami - Fold \u0026 Learn",
+    "version": "5.7",
+    "min_ios": "15.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.oribot.origami_1796911523.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.joytunes.asla_1796896547",
     "app_name": "Simply Piano: Learn Piano Fast",
     "version": "9.11.12",
