@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.maxty.gofitness_1796896494",
+    "app_name": "ProFit: Workout Planner",
+    "version": "8.11.1",
+    "min_ios": "17.6",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.maxty.gofitness_1796896494.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.joytunes.Draw_1796896477",
     "app_name": "Simply Draw: Learn to Draw",
     "version": "1.29.0",
