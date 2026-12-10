@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.swirski.photo-booth-a7m3_1796875384",
+    "app_name": "Shutter+ Sony Camera Remote",
+    "version": "6.2.0",
+    "min_ios": "16.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.swirski.photo-booth-a7m3_1796875384.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.puckey.radiogarden_1796875370",
     "app_name": "Radio Garden Live",
     "version": "5.1.0",
