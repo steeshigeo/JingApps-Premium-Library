@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mmt.bookvo_1796875157",
+    "app_name": "Bookvo: English Books",
+    "version": "8.0.2",
+    "min_ios": "15.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mmt.bookvo_1796875157.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.emrecanacer.AILanguage_1796875150",
     "app_name": "AI Language Tutor - Fluently",
     "version": "1.4.0",
