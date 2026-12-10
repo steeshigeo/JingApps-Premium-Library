@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.yana.yanapp_1796875106",
+    "app_name": "Yana: Cozy Self-Care",
+    "version": "6.1.8",
+    "min_ios": "15.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.yana.yanapp_1796875106.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.calories-ninja_1796875078",
     "app_name": "Ninja Fit: AI Calorie Tracker",
     "version": "1.33.9",
