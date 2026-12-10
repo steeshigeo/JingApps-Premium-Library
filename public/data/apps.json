@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.duolingo.DuolingoMobile_1796896155",
+    "app_name": "Duolingo: Learn Languages",
+    "version": "7.151.1",
+    "min_ios": "18.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.duolingo.DuolingoMobile_1796896155.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.andyworks.vibes_1796896088",
     "app_name": "(Not Boring) Vibes",
     "version": "1.31",
