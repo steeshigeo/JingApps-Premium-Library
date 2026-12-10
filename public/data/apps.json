@@ -1,5 +1,19 @@
 [
   {
+    "id": "co.airapps.waterreminder_1796887692",
+    "app_name": "Water Air: Water Tracker",
+    "version": "2026.11.7",
+    "min_ios": "16.6",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/co.airapps.waterreminder_1796887692.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "co.codeleap.bearable_1796887669",
     "app_name": "Bearable - Symptom Tracker",
     "version": "1.0.620",
