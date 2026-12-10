@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.soccerFitYou.App_1796875238",
+    "app_name": "B42 - Soccer Training",
+    "version": "7.17.3",
+    "min_ios": "16.0",
+    "category": "Sports",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.soccerFitYou.App_1796875238.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "us.besttime.enil_1796875224",
     "app_name": "Level Read: Daily English News",
     "version": "2.0.0",
