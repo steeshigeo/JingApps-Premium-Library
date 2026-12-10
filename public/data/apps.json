@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.demind.lifestack-calendar_1796875456",
+    "app_name": "Lifestack: AI Planner for ADHD",
+    "version": "3.0.10",
+    "min_ios": "15.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.demind.lifestack-calendar_1796875456.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "app.runcut_1796875446",
     "app_name": "RunCut: Run \u0026 Ride Video Maker",
     "version": "2.6.3",
