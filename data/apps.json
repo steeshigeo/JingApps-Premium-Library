@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.joytunes.Draw_1796896477",
+    "app_name": "Simply Draw: Learn to Draw",
+    "version": "1.29.0",
+    "min_ios": "15.2",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.joytunes.Draw_1796896477.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.roehl.habitkit_1796896454",
     "app_name": "Habit Tracker - HabitKit",
     "version": "1.19.5",
