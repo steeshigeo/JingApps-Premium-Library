@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.tripathysattvik.posepal_1796912154",
+    "app_name": "PosePal: AI Photo Pose Guide",
+    "version": "1.2.7",
+    "min_ios": "18.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.tripathysattvik.posepal_1796912154.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "app.cranberry.splash_1796912110",
     "app_name": "Splash - Impostor Game",
     "version": "3.0.5",
