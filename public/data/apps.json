@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.vanilla.picoboom_1796875174",
+    "app_name": "Picoboom Color Hunt \u0026 Imposter",
+    "version": "1.0.59",
+    "min_ios": "16.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.vanilla.picoboom_1796875174.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.alexnsbmr.fontify_1796875165",
     "app_name": "Fontify - Fonts for iPhones",
     "version": "1.2.0",
