@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ADPTVLTD.push_1796912606",
+    "app_name": "PUSH Workout \u0026 Gym Tracker",
+    "version": "4.4.0",
+    "min_ios": "16.4",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ADPTVLTD.push_1796912606.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.ClassDojo_1796912538",
     "app_name": "ClassDojo",
     "version": "18.64.0",
