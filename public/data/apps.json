@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.do.flipclock_1796911854",
+    "app_name": "TickClock-Widget flipclock",
+    "version": "6.12.1",
+    "min_ios": "17.0",
+    "category": "Lifestyle",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.do.flipclock_1796911854.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.borysk.dreamy_1796911616",
     "app_name": "Dreamy AI Dream Interpretation",
     "version": "2.0.0",
