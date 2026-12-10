@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.xeelafitness.xeelafitness_1796912196",
+    "app_name": "Xeela: Weight Loss \u0026 Fitness",
+    "version": "3.5.6",
+    "min_ios": "15.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.xeelafitness.xeelafitness_1796912196.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.tripathysattvik.posepal_1796912154",
     "app_name": "PosePal: AI Photo Pose Guide",
     "version": "1.2.7",
