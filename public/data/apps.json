@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.runcut_1796875048",
+    "app_name": "RunCut: Run \u0026 Ride Video Maker",
+    "version": "2.6.1",
+    "min_ios": "15.6",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.runcut_1796875048.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.ziikr.ios.notewise_1796875041",
     "app_name": "Notewise - AI Notes, PDF, Docs",
     "version": "4.2.9",
