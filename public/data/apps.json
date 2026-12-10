@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.kinemaster.kios_1796887246",
+    "app_name": "KineMaster - AI Video Editor",
+    "version": "8.3.1",
+    "min_ios": "18.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.kinemaster.kios_1796887246.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.IpadWhatsapp.InternetRocks_1796887204",
     "app_name": "Hello AI - Chatbot Assistant",
     "version": "2026.11.10",
