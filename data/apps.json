@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.impalastudios.pianofree_1796887894",
+    "app_name": "Piano ٞ",
+    "version": "2.27.3",
+    "min_ios": "16.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.impalastudios.pianofree_1796887894.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.bpmhealth.boostfitness_1796887855",
     "app_name": "Boostcamp: Workout Tracker",
     "version": "271",
