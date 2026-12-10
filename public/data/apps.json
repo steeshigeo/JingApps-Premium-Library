@@ -1,5 +1,19 @@
 [
   {
+    "id": "us.besttime.enil_1796875224",
+    "app_name": "Level Read: Daily English News",
+    "version": "2.0.0",
+    "min_ios": "15.1",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/us.besttime.enil_1796875224.jpg",
+    "updated_at": "2026-12-10"
+  },
+  {
     "id": "com.Pattrn_1796875219",
     "app_name": "Pattrn - Discipline Tracker",
     "version": "3.2.7",
