@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.moonlab.unfoldstories_1797005028",
+    "app_name": "Unfold: Reels \u0026 Story Maker",
+    "version": "8.170.0",
+    "min_ios": "16.6",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.moonlab.unfoldstories_1797005028.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.touchbyte.PhotoSync_1797003243",
     "app_name": "PhotoSync – transfer photos",
     "version": "4.11",
