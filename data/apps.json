@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.tactilegames.simonscatmatch_1796979558",
+    "app_name": "Simon's Cat Match!",
+    "version": "1.65.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Freeze Everything → coins, lives, boosters etc will not decrease\n- Freeze Moves → preserve your move count\n- Auto Win → complete levels automatically",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.tactilegames.simonscatmatch_1796979558.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.aoklab.fewerphotos_1796979348",
     "app_name": "Swipewipe: Photo Cleaner",
     "version": "3.5.8",
