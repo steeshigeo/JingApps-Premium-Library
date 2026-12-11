@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.spotify.client_1797001013",
+    "app_name": "Spotify: Music and Podcasts",
+    "version": "9.2.2",
+    "min_ios": "16.1",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Retrine No PlugIns",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Retrine 1.0.1 — Spotify tweak for iOS.\n- Retrine is a GPL-3.0 fork of Vitrine\n- For SideStore/AltStore/Sideloadly\n- Release Notes: https://github.com/oneulddu/Retrine/releases\n\n- Setup:\n1.) Open Spotify\n2.) Tap on your Spotify profile picture on the top corner\n3.) Tap Mod Settings\n4.) Tap on Premium, ads \u0026 privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify\n\n- Included:\n— Retrine 1.0.1\n— OpenInSpotify Safari Extension\n— Liquid Glass\n— Pixie Download Manager\n\n- Credits:\n— Retrine by oneulddu (Forked from Vitrine by MyNameIsJeff)\n— https://github.com/oneulddu/Retrine",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.spotify.client_1797001013.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.spotify.client_1797000970",
     "app_name": "Spotify: Music and Podcasts",
     "version": "9.2.2",
