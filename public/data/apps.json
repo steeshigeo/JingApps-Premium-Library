@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.bloomberg.Bloomberg_1796968337",
+    "app_name": "Bloomberg: Business News Daily",
+    "version": "6.72.0",
+    "min_ios": "10.0",
+    "category": "News",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.bloomberg.Bloomberg_1796968337.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "io.houseofmars.Pearla_1796968275",
     "app_name": "Pearla Verana - Pro Camera",
     "version": "4.3.1",
