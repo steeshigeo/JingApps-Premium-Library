@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.kiloo.subwaysurfers_1796981940",
+    "app_name": "Subway Surfers",
+    "version": "3.72.20",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Free Store (not Free iAP)\n- Unlock Characters Outfit\n- Custom Jump Height\n- No Clip (To end level swipe to left til you get dizzy, swipe again and you will lose)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.kiloo.subwaysurfers_1796981940.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.dreamgames.royalmatch_1796981648",
     "app_name": "Royal Match",
     "version": "41304",
