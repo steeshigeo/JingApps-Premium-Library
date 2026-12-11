@@ -1,5 +1,19 @@
 [
   {
+    "id": "dazz.camera.vintagecamera_1796972359",
+    "app_name": "Dazz Cam - Vintage Camera",
+    "version": "2.18.1",
+    "min_ios": "16.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 Blatantz",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/dazz.camera.vintagecamera_1796972359.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.burbn.instagram_1796972137",
     "app_name": "Instagram",
     "version": "458.0.0",
