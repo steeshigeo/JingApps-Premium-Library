@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.burbn.instagram_1797000754",
+    "app_name": "Instagram",
+    "version": "458.0.0",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "RyukGram No PlugIns",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "RyukGram 2.0.0 — Instagram tweak for iOS.\n- For SideStore/AltStore/Sideloadly\n- Release Notes: https://github.com/astral-app/astral\n\n- Included:\n— RyukGram 2.0.0\n— OpenInInstagram Safari Extension\n\n- Credits:\n— RyukGram 2.0.0 by @axryuk",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.burbn.instagram_1797000754.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.burbn.instagram_1797000636",
     "app_name": "Instagram",
     "version": "458.0.0",
