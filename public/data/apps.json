@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.facebook.Facebook_1796971112",
+    "app_name": "Facebook",
+    "version": "590.1.0",
+    "min_ios": "15.1",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Facebook + Facebook Plus",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Facebook 590.1.0 with Facebook Plus 1.1.2 tweak for iOS.\n- Requires App Groups Entitlement\n\n- Setup:\n1.) Press and hold the Home tab bar icon\nOR\n2.) Press and hold \"facebook\" at the top\n\n- Included:\n— Facebook Plus 1.1.2\n— Liquid Glass tab bar\n— OpenInFacebook Safari Extension\n\n- Credits:\n— Facebook Plus 1.1.2 by SHAJON-404",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.facebook.Facebook_1796971112.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.facebook.Facebook_1796970785",
     "app_name": "Facebook",
     "version": "590.1.0",
