@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.gtgames.girlwarrior_1796982206",
+    "app_name": "Raising a Female Warrior",
+    "version": "1.0.39",
+    "min_ios": "10.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Damage Multiplier → amplify your warriors’ attack output\n- Defense Multiplier → boost your squad’s survivability\n- Currency Multiplier → earn gold faster from all sources\n- Experience Multiplier → level up and awaken warriors quicker\n- Attack Speed Multiplier → increase combat tempo and battle efficiency",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.gtgames.girlwarrior_1796982206.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.kiloo.subwaysurfers_1796981940",
     "app_name": "Subway Surfers",
     "version": "3.72.20",
