@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.hammerandchisel.discord_1797000435",
+    "app_name": "Discord - Talk, Play, Hang Out",
+    "version": "357.1",
+    "min_ios": "16.0",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Discord + Unbound",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Discord with Unbound tweak for iOS.\n- More Info: https://unbound.rip\n\n- Setup:\n1.) Open Discord\n2.) Tap your Profile Picture on the bottom\n3.) Tap Settings on the tab bar\n4.) Unbound settings are at the top of the Settings page\n\n- Included:\n— Unbound\n— OpenInDiscord Safari Extension\n\n- Credits:\n— Unbound (https://unbound.rip)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.hammerandchisel.discord_1797000435.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.nuvio.media_1797000363",
     "app_name": "Nuvio Enhanced",
     "version": "1.1.0-beta.7",
