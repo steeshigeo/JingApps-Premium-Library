@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.lacroix.dev.Life_1796968088",
+    "app_name": "Time Left • Be Present",
+    "version": "2026.25",
+    "min_ios": "17.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.lacroix.dev.Life_1796968088.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.jonathanspooner.luts_1796968060",
     "app_name": "ReDo: Film Filters \u0026 Presets",
     "version": "4.19.0",
