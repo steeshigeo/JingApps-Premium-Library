@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.nuvio.media_1797000363",
+    "app_name": "Nuvio Enhanced",
+    "version": "1.1.0-beta.7",
+    "min_ios": "16.1",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Nuvio Enhanced Release",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Nuvio (Enhanced Release) — A free, open-source media player for iOS. Play your media and turn it into a library with artwork, ratings, subtitles, and synced playback progress across screens.\n- Compatible with Stremio Addons: https://stremio-addons.net\n- More Info: https://nuvio.tv",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.nuvio.media_1797000363.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.nuvio.media_1797000332",
     "app_name": "Nuvio",
     "version": "1.1.0-beta.7",
