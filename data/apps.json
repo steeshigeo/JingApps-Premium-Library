@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.virtualverse.deadmile_1796982453",
+    "app_name": "DEAD MILE",
+    "version": "1.6.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Never Die → your units remain invulnerable\n- One Hit Kill → eliminate any enemy in a single strike\n- Invincible Base → your house cannot fall\n- Unlimited Courage → deploy units without resource limits\n- No Reload → weapons fire continuously\n- Freeze Enemies → halt zombie movement at will\n- Unlimited Currency → spend freely on upgrades and unlocks",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.virtualverse.deadmile_1796982453.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.gtgames.girlwarrior_1796982206",
     "app_name": "Raising a Female Warrior",
     "version": "1.0.39",
