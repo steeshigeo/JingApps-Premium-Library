@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.locket.Locket_1797010488",
+    "app_name": "Locket Widget",
+    "version": "2.77.0",
+    "min_ios": "15.0",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.locket.Locket_1797010488.jpg",
+    "updated_at": "2026-12-12"
+  },
+  {
     "id": "com.hevyapp.hevy_1797010450",
     "app_name": "Hevy - Workout Tracker Gym Log",
     "version": "3.5.0",
