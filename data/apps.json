@@ -1,5 +1,19 @@
 [
   {
+    "id": "cz.kolbi.wqfiles_1796968343",
+    "app_name": "WQ Files",
+    "version": "0.9.51",
+    "min_ios": "26.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Custom Apps",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "File browser, app data manager and cache cleaner for iOS 27 (worse_query, no jailbreak)\n\n• Changelogs:\nWorse Query Files 0.9.51\n• New:\n- Custom App Icons: Long-press any app -\u003e Choose Icon... to search and apply any App Store icon (built for re-signed sideloaded apps).\n- Wi-Fi Sharing Overwrites: Added \"Replace Existing Files\" option for uploads (safely backs up replaced files to File Backups).\n\n• Fixed \u0026 Changed:\n- Regional App Store Icons: Fetches icons from your device language's regional store and prevents captive Wi-Fi portals from breaking icon lookups.\n- Safer SQLite Handling: Fixed -wal restore omissions, blocked separating databases from active -wal files, and refreshed rows modified by triggers.\n- File \u0026 Editor Stability: Preserved UNIX permissions on ZIP extraction, fixed multi-byte text files opening as hex, added unsaved-changes alerts when toggling New Design, and made Wi-Fi Sharing's Stop button halt active downloads.\n- Performance \u0026 Localization: Reduced memory and disk overhead across file opening, SQLite lists, Wi-Fi uploads, and folder counts; updated all 44 translations.\n\n• Credits: https://github.com/kolbicz/WQFiles",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/cz.kolbi.wqfiles_1796968343.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.bloomberg.Bloomberg_1796968337",
     "app_name": "Bloomberg: Business News Daily",
     "version": "6.72.0",
