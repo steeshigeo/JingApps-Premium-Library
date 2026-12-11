@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.joytunes.asla_1796985013",
+    "app_name": "Simply Piano",
+    "version": "9.11.13",
+    "min_ios": "15.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.joytunes.asla_1796985013.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "tech.sketchar.ios_1796984755",
     "app_name": "Sketchar",
     "version": "11.1",
