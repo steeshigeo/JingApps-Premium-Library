@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.tripathysattvik.posepal_1796998771",
+    "app_name": "PosePal",
+    "version": "1.2.8",
+    "min_ios": "18.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.tripathysattvik.posepal_1796998771.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.wemagineai.citrus_1796998700",
     "app_name": "Citrus 1 Tap Photo Enhancer AI",
     "version": "2.6.4",
