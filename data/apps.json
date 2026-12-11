@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.leshko.flap_1797010522",
+    "app_name": "Flacbox: Hi-Res Music Player",
+    "version": "7.9",
+    "min_ios": "15.5",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.leshko.flap_1797010522.jpg",
+    "updated_at": "2026-12-12"
+  },
+  {
     "id": "com.locket.Locket_1797010488",
     "app_name": "Locket Widget",
     "version": "2.77.0",
