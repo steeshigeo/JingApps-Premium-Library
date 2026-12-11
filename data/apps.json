@@ -1,5 +1,19 @@
 [
   {
+    "id": "ru.routes.peakvisor_1796979918",
+    "app_name": "Hiking and Skiing - PeakVisor",
+    "version": "5.130",
+    "min_ios": "16.0",
+    "category": "Navigation",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 Blatantz",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/ru.routes.peakvisor_1796979918.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "net.metaquotes.MetaTrader5Terminal_1796979591",
     "app_name": "MetaTrader 5",
     "version": "5.0.3351",
