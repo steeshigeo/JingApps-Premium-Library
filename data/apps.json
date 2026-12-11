@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.quanto.quanto_1796998565",
+    "app_name": "Quanto",
+    "version": "1.12.3",
+    "min_ios": "15.5",
+    "category": "Finance",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.quanto.quanto_1796998565.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "co.theplanty.plant.identification.care_1796998466",
     "app_name": "Plant Identifier, Care",
     "version": "1.24.7",
