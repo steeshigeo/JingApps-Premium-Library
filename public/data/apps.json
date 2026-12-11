@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.dreamgames.royalmatch_1796981648",
+    "app_name": "Royal Match",
+    "version": "41304",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Coins\n- Stars Freeze\n- Lives Free\n- ViP Frame Unlocked\n- ViP Badge Unlocked\n- ViP Name Style\n- Moves Max\n- Booster Max\n- Colour Spawn",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.dreamgames.royalmatch_1796981648.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.superplaystudios.dicedreams_1796981386",
     "app_name": "Dice Dreams™",
     "version": "1.116.0",
