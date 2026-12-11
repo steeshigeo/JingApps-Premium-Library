@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ireloc.ios_1797011349",
+    "app_name": "iReloc",
+    "version": "1.1.0",
+    "min_ios": "16.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "iReloc Virtual Positioning",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "iReloc Virtual Positioning 1.1.0 — Device-level positioning simulation app running natively on iPhone and iPad.\n- Achieves device-level virtual positioning through virtual peripherals and iAP2 endpoints via CoreAccessories\n- Completes iAP2 link synchronization, MFi-v3 authentication, and real-time NMEA-0183 ($GPGGA / $GPRMC) coordinate streaming\n- Works independently even on cellular networks with no physical peripherals, computer, pairing files, proxy loops, VPN, or Wi-Fi required\n\n- Credits:\n— iReloc by copymuse (https://github.com/copymuse/iReloc)\n— Original project Reloc by Reukix (https://github.com/Reukix/Reloc)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ireloc.ios_1797011349.jpg",
+    "updated_at": "2026-12-12"
+  },
+  {
     "id": "com.ispazio.Wallpapers-Central_1797010541",
     "app_name": "Wallpapers Central: Live 4K",
     "version": "2.8.6",
