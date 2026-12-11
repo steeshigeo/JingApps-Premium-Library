@@ -1,5 +1,19 @@
 [
   {
+    "id": "net.metaquotes.MetaTrader5Terminal_1796979591",
+    "app_name": "MetaTrader 5",
+    "version": "5.0.3351",
+    "min_ios": "11.0",
+    "category": "Finance",
+    "is_patched": true,
+    "modified": "Decrypted .IPA only",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Metatrader 5 old version",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/net.metaquotes.MetaTrader5Terminal_1796979591.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.tactilegames.simonscatmatch_1796979558",
     "app_name": "Simon's Cat Match!",
     "version": "1.65.1",
