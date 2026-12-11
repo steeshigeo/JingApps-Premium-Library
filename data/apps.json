@@ -1,5 +1,19 @@
 [
   {
+    "id": "co.theplanty.plant.identification.care_1796998466",
+    "app_name": "Plant Identifier, Care",
+    "version": "1.24.7",
+    "min_ios": "16.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/co.theplanty.plant.identification.care_1796998466.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.joytunes.asla_1796985013",
     "app_name": "Simply Piano",
     "version": "9.11.13",
