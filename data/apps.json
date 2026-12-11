@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.superplaystudios.dicedreams_1796981386",
+    "app_name": "Dice Dreams™",
+    "version": "1.116.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Unlimited Coins (afford regardless of if you have enough)\n- Unlimited Rolls",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.superplaystudios.dicedreams_1796981386.jpg",
+    "updated_at": "2026-12-11"
+  },
+  {
     "id": "com.tactilegames.simonscatmatch_1796981087",
     "app_name": "Simon's Cat Match!",
     "version": "1.65.1",
