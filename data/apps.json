@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mad.FlipClock_1797036891",
+    "app_name": "Zen Flip Clock - Minimal Timer",
+    "version": "4.17.0",
+    "min_ios": "15.0",
+    "category": "Lifestyle",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mad.FlipClock_1797036891.jpg",
+    "updated_at": "2026-12-12"
+  },
+  {
     "id": "com.kuro121vn.battletask_1797036871",
     "app_name": "BattleTask: Gamified To-Do RPG",
     "version": "5.1.0",
