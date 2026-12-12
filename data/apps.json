@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.book.summaries.reading_1797037087",
+    "app_name": "GrowMe: Lazy Reading",
+    "version": "1.5.1",
+    "min_ios": "17.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.book.summaries.reading_1797037087.jpg",
+    "updated_at": "2026-12-12"
+  },
+  {
     "id": "com.andyworks.calculator_1797037037",
     "app_name": "(Not Boring) Calculator",
     "version": "3.25",
