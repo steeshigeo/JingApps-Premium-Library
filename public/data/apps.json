@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.untitledinbrackets.untitled-ios_1797036788",
+    "app_name": "[untitled]",
+    "version": "1.32.0",
+    "min_ios": "17.6",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.untitledinbrackets.untitled-ios_1797036788.jpg",
+    "updated_at": "2026-12-12"
+  },
+  {
     "id": "com.zuzu.peekapic_1797036760",
     "app_name": "pico cam: Dynamic Island pics",
     "version": "1.9.0",
