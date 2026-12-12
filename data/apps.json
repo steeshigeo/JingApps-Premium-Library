@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.shervinkoushan.anytracker_1797036905",
+    "app_name": "Price Tracker: AnyTracker",
+    "version": "5.2.9",
+    "min_ios": "16.0",
+    "category": "Shopping",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.shervinkoushan.anytracker_1797036905.jpg",
+    "updated_at": "2026-12-12"
+  },
+  {
     "id": "com.mad.FlipClock_1797036891",
     "app_name": "Zen Flip Clock - Minimal Timer",
     "version": "4.17.0",
