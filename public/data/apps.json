@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ClassDojo_1797036718",
+    "app_name": "ClassDojo",
+    "version": "18.65.0",
+    "min_ios": "18.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ClassDojo_1797036718.jpg",
+    "updated_at": "2026-12-12"
+  },
+  {
     "id": "sato.tokyo.pixel-me_1797036690",
     "app_name": "AI Pixel Art Camera - PixelMe",
     "version": "4.28.61",
