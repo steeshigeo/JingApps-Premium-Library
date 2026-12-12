@@ -1,5 +1,19 @@
 [
   {
+    "id": "matekovacs.Teleprompter_1797083473",
+    "app_name": "Teleprompter.com",
+    "version": "13.4.1",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/matekovacs.Teleprompter_1797083473.jpg",
+    "updated_at": "2026-12-12"
+  },
+  {
     "id": "com.mys.razr_1797083442",
     "app_name": "Razr - Street Camera",
     "version": "30.0",
