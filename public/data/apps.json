@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.weather.overdrop_1797037146",
+    "app_name": "Overdrop - Weather \u0026 Widgets",
+    "version": "2.5.2",
+    "min_ios": "16.6",
+    "category": "Weather",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.weather.overdrop_1797037146.jpg",
+    "updated_at": "2026-12-12"
+  },
+  {
     "id": "com.book.summaries.reading_1797037087",
     "app_name": "GrowMe: Lazy Reading",
     "version": "1.5.1",
