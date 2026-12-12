@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.funnmedia.HealthMinder_1797036744",
+    "app_name": "HealthView: Apple Health App",
+    "version": "4.4.0",
+    "min_ios": "16.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.funnmedia.HealthMinder_1797036744.jpg",
+    "updated_at": "2026-12-12"
+  },
+  {
     "id": "com.ckbusiness.Wishlists_1797036734",
     "app_name": "Wishlists - online wishlist",
     "version": "3.8.27",
