@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ryujinlabs.havocrown_1797131796",
+    "app_name": "Havocrown",
+    "version": "1.1.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Reveal Map → shows the full arena layout\n- Reveal Enemies → displays enemy fighter locations",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ryujinlabs.havocrown_1797131796.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.iamlukethedev.dead-days_1797131690",
     "app_name": "End Camp",
     "version": "1.28.0",
