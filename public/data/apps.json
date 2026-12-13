@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.underneath.v2_1797183058",
+    "app_name": "Underneath - Food Scanner",
+    "version": "2.0.12",
+    "min_ios": "16.4",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.underneath.v2_1797183058.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "de.kruschel.flashtex_1797183033",
     "app_name": "Flashtex: Study Flashcards",
     "version": "2.5.0",
