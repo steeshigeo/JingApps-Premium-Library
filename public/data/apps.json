@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.maxty.gofitness_1797128782",
+    "app_name": "ProFit: Workout Planner",
+    "version": "8.11.2",
+    "min_ios": "17.6",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.maxty.gofitness_1797128782.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.endel.endel_1797128759",
     "app_name": "Endel: Focus \u0026 Sleep Sounds",
     "version": "4.49.366",
