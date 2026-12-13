@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mo.krlqs_1797132045",
+    "app_name": "Dragon W",
+    "version": "1.0.1",
+    "min_ios": "10.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- No Skill Cooldown → skills ready without waiting for cooldowns\n- Move Speed Multiplier → boosts how fast your character moves\n- Jump Height Multiplier → raises how high your character jumps\n- Zoom Out (Field of View) → widens the view to show more of the battlefield",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mo.krlqs_1797132045.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.ryujinlabs.havocrown_1797131796",
     "app_name": "Havocrown",
     "version": "1.1.1",
