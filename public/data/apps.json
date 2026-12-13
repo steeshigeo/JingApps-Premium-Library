@@ -1,5 +1,19 @@
 [
   {
+    "id": "cz.kolbi.wqfiles_1797180348",
+    "app_name": "WQ Files",
+    "version": "0.9.63",
+    "min_ios": "15.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Worse Query Files",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Worse Query Files 0.9.63 — File manager utility for iOS.\n- Release Notes: https://github.com/kolbicz/WQFiles/releases/tag/v0.9.63\n\n- What's New:\n— Favorites Placement: Added \"Show at the Top\" in the Favorites menu to pin Favorites above Containers (New Design)\n— Wi-Fi Sharing Security: Added progressive password lockout on failed attempts and an 8-connection limit per IP\n\n- Changed:\n— Improved hotd0g Troubleshooting: Error 4097/EPERM now instructs restarting the device (or restarting siriactionsd on jailbroken setups) and fails fast when the service drops\n— UI \u0026 Workflow Polish: Switched selection toolbar to compact icons, prevented the Choose Icon keyboard from covering Photos/Files buttons, and applied Access Route changes immediately without restarting\n— Safer Imports \u0026 Speed: Added \"Keep Both\" when importing over unreadable items, multi-screen unsaved edit warnings, and faster post-backup scans and folder search sorting\n\n- Fixed:\n— Sandbox \u0026 Restore Safety: Fixed inverted \"worse_query only\" routing and prevented older backups without checklists from wiping unbacked-up data during restores\n— Database \u0026 Editor Stability: Ensured SQLite files move atomically with -wal files, prevented binary plist memory spikes, fixed invalid UTF-8 text display, and capped syntax highlighting freezes\n— Cache, Shortcuts \u0026 iOS 15/16: Excluded WQ Files from Cache Cleaner, blocked unstable Shortcuts restores, fixed iOS 15/16 empty-folder messages and background database loops, and corrected translation errors\n\n- Credits:\n— Worse Query Files by kolbicz (https://github.com/kolbicz/WQFiles)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/cz.kolbi.wqfiles_1797180348.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.apalonapps.wlf_1797172668",
     "app_name": "Weather Live°",
     "version": "7.24.46",
