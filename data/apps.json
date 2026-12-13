@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.liftandcast.liftandcast_1797183080",
+    "app_name": "Shift - Workout with podcasts",
+    "version": "6.0.3",
+    "min_ios": "26.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.liftandcast.liftandcast_1797183080.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "com.underneath.v2_1797183058",
     "app_name": "Underneath - Food Scanner",
     "version": "2.0.12",
