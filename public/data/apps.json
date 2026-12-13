@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.playrix.township-ios_1797130737",
+    "app_name": "Township",
+    "version": "41.0.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Freeze Currencies",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.playrix.township-ios_1797130737.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.klab.bleach_1797130676",
     "app_name": "Bleach",
     "version": "18.3.0",
