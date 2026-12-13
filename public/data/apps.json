@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.sfun.snapedit_1797129782",
+    "app_name": "SnapEdit: Photo Editor AI",
+    "version": "6.33.1",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.sfun.snapedit_1797129782.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.grailr.CARROTweather_1797129741",
     "app_name": "CARROT Weather: Alerts \u0026 Radar",
     "version": "6.10",
