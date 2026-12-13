@@ -1,5 +1,19 @@
 [
   {
+    "id": "io.lonepalm.Retro_1797170912",
+    "app_name": "Retro — Photos with Friends",
+    "version": "131.0",
+    "min_ios": "17.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/io.lonepalm.Retro_1797170912.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.yana.yanapp_1797170780",
     "app_name": "Yana",
     "version": "6.2.0",
