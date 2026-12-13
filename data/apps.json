@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.joytunes.SimplyGuitar_1797172261",
+    "app_name": "Simply Guitar",
+    "version": "10.33",
+    "min_ios": "15.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.joytunes.SimplyGuitar_1797172261.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.tranzmate.tranzmate1_1797171882",
     "app_name": "Moovit",
     "version": "5.207.0",
