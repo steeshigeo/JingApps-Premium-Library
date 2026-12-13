@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.specops.shooter_1797131338",
+    "app_name": "Spec Ops",
+    "version": "1.0.2",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Add Currency → adds funds to your balance\n- Higher Damage → hits enemies harder\n- God Mode → keeps your trooper from taking damage\n- Kill All Enemies → clears enemies from the area at once\n- Instant Win → completes a run immediately\n- Skip All Ads → removes ad interruptions",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.specops.shooter_1797131338.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.oppanagames.car.simulator_1797131073",
     "app_name": "Car Simulator 2",
     "version": "1.65.2",
