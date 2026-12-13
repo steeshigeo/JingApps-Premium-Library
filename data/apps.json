@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.music.bitchord_1797180824",
+    "app_name": "BitChord",
+    "version": "1.3.5",
+    "min_ios": "17.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "BitChord",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "BitChord — A modern YouTube Music client with clean aesthetics inspired by Apple Music.\n- Supports word-synced lyrics that light up as they're sung, starting on the first note\n- Supports Lossless and Dolby Atmos where available\n- Offline playback support (music keeps playing with no signal)\n- More Info: https://github.com/K007-K/BitChord\n\n- Included:\n— Liquid Glass\n\n- Credits:\n— BitChord by Karthik (https://github.com/K007-K/BitChord)\n— Forked from maanya145 (https://github.com/maanya145/BitChord-iOS)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.music.bitchord_1797180824.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.mxfia19.TwitchUnblockTV_1797180593",
     "app_name": "TwitchUnblock",
     "version": "0.1.74",
