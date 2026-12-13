@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.lake.coloring_1797129883",
+    "app_name": "Lake: Coloring Book for Adults",
+    "version": "5.1.0",
+    "min_ios": "18.0",
+    "category": "Lifestyle",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.lake.coloring_1797129883.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.locket.Locket_1797129818",
     "app_name": "Locket Widget",
     "version": "2.77.1",
