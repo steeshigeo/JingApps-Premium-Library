@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.epicoro.castleclashers_1797130467",
+    "app_name": "Castle Busters",
+    "version": "1.24.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Unit Damage Multiplier → boost your crew’s firepower\n- Unit Defence Multiplier → strengthen your units against enemy attacks\n- Unit God Mode → make your crew invincible\n- Castle Damage Multiplier → amplify your castle’s destructive power\n- Castle Defence Multiplier → fortify your defenses\n- Castle God Mode → render your castle indestructible\n- Unlimited Currencies → earn or spend without limits\n- Unlock All Units → access every crew member instantly\n- Cheat Menu → control all hacks in one place\n- No Ads → enjoy uninterrupted gameplay",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.epicoro.castleclashers_1797130467.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "io.castain.Art-Toolkit_1797130306",
     "app_name": "Paint Smart: Improve your Art",
     "version": "2.1.0",
