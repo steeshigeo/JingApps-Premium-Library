@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.path36.SpliceFree_1797145171",
+    "app_name": "Splice",
+    "version": "4.28.76",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.path36.SpliceFree_1797145171.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.penguinbit.fastdownload_1797145133",
     "app_name": "fGet",
     "version": "1.8.0",
