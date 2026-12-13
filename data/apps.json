@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mxfia19.TwitchUnblock_1797180584",
+    "app_name": "TwitchUnblock",
+    "version": "1.7.4",
+    "min_ios": "16.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "TwitchUnblock (iOS)",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "TwitchUnblock 1.7.4 — An open-source native SwiftUI Twitch client for iOS that lets you watch VODs and live streams without a subscription, at full quality.\n\n- Setup (Enable Liquid Glass):\n1.) Tap on your Profile Picture in the top corner\n2.) Tap on General\n3.) Toggle ON Liquid Glass\n\n- Included:\n— Liquid Glass\n\n- Credits:\n— TwitchUnblock by MXFia19 (https://github.com/MXFia19/TwitchUnblock)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mxfia19.TwitchUnblock_1797180584.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "cz.kolbi.wqfiles_1797180348",
     "app_name": "WQ Files",
     "version": "0.9.63",
