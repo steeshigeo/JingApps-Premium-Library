@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.veryo.apestd_1797131652",
+    "app_name": "Apes TD",
+    "version": "0.1.9992",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Spending Will Increase It → spend resources without losing them",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.veryo.apestd_1797131652.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.specops.shooter_1797131338",
     "app_name": "Spec Ops",
     "version": "1.0.2",
