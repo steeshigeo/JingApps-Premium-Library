@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.adobe.post_1797145121",
+    "app_name": "Adobe Express",
+    "version": "31.3.1",
+    "min_ios": "18.0",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.adobe.post_1797145121.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.mo.krlqs_1797132045",
     "app_name": "Dragon W",
     "version": "1.0.1",
