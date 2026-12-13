@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.apalonapps.wlf_1797172668",
+    "app_name": "Weather Live°",
+    "version": "7.24.46",
+    "min_ios": "15.0",
+    "category": "Weather",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.apalonapps.wlf_1797172668.jpg",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.joytunes.SimplyGuitar_1797172261",
     "app_name": "Simply Guitar",
     "version": "10.33",
