@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mxfia19.TwitchUnblockTV_1797180593",
+    "app_name": "TwitchUnblock",
+    "version": "0.1.74",
+    "min_ios": "16.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "TwitchUnblockTV (tvOS)",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "TwitchUnblockTV 0.1.74 — An open-source Twitch client for tvOS that lets you watch VODs and live streams without a subscription, at full quality.\n\n- Setup (Enable Liquid Glass):\n1.) Tap on your Profile Picture in the top corner\n2.) Tap on General\n3.) Toggle ON Liquid Glass\n\n- Included:\n— Liquid Glass\n\n- Credits:\n— TwitchUnblockTV by MXFia19 (https://github.com/MXFia19/TwitchUnblock)",
+    "thumbnail": "",
+    "updated_at": "2026-12-13"
+  },
+  {
     "id": "com.mxfia19.TwitchUnblock_1797180584",
     "app_name": "TwitchUnblock",
     "version": "1.7.4",
