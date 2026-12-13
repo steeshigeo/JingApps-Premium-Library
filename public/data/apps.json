@@ -1,5 +1,19 @@
 [
   {
+    "id": "tv.twitch_1797181279",
+    "app_name": "Twitch: Live Streaming",
+    "version": "32.4",
+    "min_ios": "16.4",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "TwitchAdblock",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "TwitchAdblock 0.1.33 — Twitch tweak for iOS.\n\n- Setup:\n1.) Go to Twitch Settings\n2.) Tap TwitchMods\n\n- Included:\n— TwitchAdblock 0.1.33\n— OpenInTwitch Safari Extension\n\n- Credits:\n— TwitchAdblock by gunnerkidBT (https://github.com/gunnerkidBT/TwitchAdBlock)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/tv.twitch_1797181279.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "com.spotify.client_1797181152",
     "app_name": "Spotify: Music and Podcasts",
     "version": "9.2.6",
