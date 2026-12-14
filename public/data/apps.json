@@ -1,5 +1,19 @@
 [
   {
+    "id": "RVS-Riverside.fm_1797264763",
+    "app_name": "Riverside: Record, Edit, Share",
+    "version": "4.26.1",
+    "min_ios": "18.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/RVS-Riverside.fm_1797264763.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "ai.verba.ios_1797262920",
     "app_name": "Verba: AI Edits, Video Reels",
     "version": "3.75.0",
