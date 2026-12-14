@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mangacrush.ios_1797222033",
+    "app_name": "Tachimanga",
+    "version": "5.6",
+    "min_ios": "15.0",
+    "category": "Entertainment",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mangacrush.ios_1797222033.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "com.lyftaios_1797221976",
     "app_name": "Lyfta: Gym \u0026 Workout Tracker",
     "version": "1.175",
