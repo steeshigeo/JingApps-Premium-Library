@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.adguard.AdguardExtension_1797245349",
+    "app_name": "AdGuard Ad Blocker for Safari",
+    "version": "4.5.27",
+    "min_ios": "15.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.adguard.AdguardExtension_1797245349.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "com.visualhype.pedometer_1797244646",
     "app_name": "Stepz - Step Counter \u0026 Tracker",
     "version": "4.10.37",
