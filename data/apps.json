@@ -1,5 +1,19 @@
 [
   {
+    "id": "tech.calstephens.Window_1797244537",
+    "app_name": "Window - Intermittent Fasting",
+    "version": "4.3.13",
+    "min_ios": "15.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/tech.calstephens.Window_1797244537.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "com.apalonapps.pdfeditor_1797244503",
     "app_name": "PDF Hero - PDF Editor \u0026 Reader",
     "version": "2.14.23",
