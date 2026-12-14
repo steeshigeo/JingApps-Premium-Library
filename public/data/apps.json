@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.apalonapps.alarmclockfree_1797244326",
+    "app_name": "Alarm Clock for Me - Wake Up!",
+    "version": "3.19.24",
+    "min_ios": "15.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.apalonapps.alarmclockfree_1797244326.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "com.yazio.ios.YAZIO_1797244301",
     "app_name": "AI Calorie Tracker by Yazio",
     "version": "26.50.1",
