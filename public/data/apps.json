@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.miniclip.8ballpoolmult_1797248373",
+    "app_name": "8 Ball Pool™",
+    "version": "56.35.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "8 Ball Pool + Fluorite",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "8 Ball Pool with Fluorite tweak for iOS.\n- Supports iPhone \u0026 iPad\n- Bypasses blacklist with no leaderboard ban\n- Try change substrate with ellekit if force close when signature\n\n• Included:\n— Fluorite Free (14-12)\n— Auto Play \u0026 Auto Aim (accurate shooting, auto pocket selection, slow shooting with realistic player alignment)\n— Long Aiming Line\n— Auto Lucky Shot\n— Auto Match Finding\n— Remove Ads\n— Blacklist Bypass \u0026 No Leaderboard Ban\n\n• Credits:\n— Fluorite",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.miniclip.8ballpoolmult_1797248373.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "com.readdle.PDFExpert5_1797248054",
     "app_name": "PDF Expert: Editor \u0026 Reader",
     "version": "7.26.5",
