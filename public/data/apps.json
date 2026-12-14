@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.solveit.lut-studio_1797240238",
+    "app_name": "LUT Studio: Color Grading App",
+    "version": "4.1.6",
+    "min_ios": "17.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.solveit.lut-studio_1797240238.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "at.stefanstangl.CuteWeather_1797232209",
     "app_name": "CuteWeather: weather widget",
     "version": "6.0.7",
