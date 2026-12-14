@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.neybox.Pillow_1797252416",
+    "app_name": "Pillow: Sleep Tracker",
+    "version": "6.8",
+    "min_ios": "17.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.neybox.Pillow_1797252416.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "com.daerisoft.thespikelive_1797249170",
     "app_name": "The Spike - Volleyball Story",
     "version": "8.5.203",
