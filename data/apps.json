@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.polarsteps.Polarsteps_1797283004",
+    "app_name": "Polarsteps",
+    "version": "10.25.0",
+    "min_ios": "18.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.polarsteps.Polarsteps_1797283004.jpg",
+    "updated_at": "2026-12-15"
+  },
+  {
     "id": "com.calories-ninja_1797282905",
     "app_name": "Ninja Fit",
     "version": "1.33.10",
