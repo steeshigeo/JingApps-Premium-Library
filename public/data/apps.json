@@ -1,5 +1,19 @@
 [
   {
+    "id": "io.labhouse.audioapp_1797264799",
+    "app_name": "Summary - AI Note Taker",
+    "version": "2.24.1",
+    "min_ios": "15.1",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/io.labhouse.audioapp_1797264799.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "RVS-Riverside.fm_1797264763",
     "app_name": "Riverside: Record, Edit, Share",
     "version": "4.26.1",
