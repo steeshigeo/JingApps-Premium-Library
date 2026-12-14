@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.itranslate.itranslateone_1797265920",
+    "app_name": "iTranslate Converse",
+    "version": "1.6.40",
+    "min_ios": "15.0",
+    "category": "Travel",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.itranslate.itranslateone_1797265920.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "com.elevateapp.elevate_1797265887",
     "app_name": "Elevate - Brain Training Games",
     "version": "5.270.0",
