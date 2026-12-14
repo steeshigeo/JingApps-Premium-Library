@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.edjing.edjingdjturntable_1797258438",
+    "app_name": "Edjing Mix: DJ Music Mixer App",
+    "version": "9.4.12",
+    "min_ios": "18.6",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.edjing.edjingdjturntable_1797258438.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "com.nixwang.decision_1797258376",
     "app_name": "Tiny Decisions: Spin Wheel",
     "version": "26.16",
