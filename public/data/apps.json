@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mwm.piano-app_1797240676",
+    "app_name": "Piano: Keyboard Lessons \u0026 Game",
+    "version": "3.67.00",
+    "min_ios": "15.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mwm.piano-app_1797240676.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "com.mwm.procolor_1797240297",
     "app_name": "Color Pop: AI Coloring Book",
     "version": "2.72.00",
