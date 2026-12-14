@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.adobe.lrmobilephone_1797282371",
+    "app_name": "Lightroom",
+    "version": "12.1.0",
+    "min_ios": "18.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.adobe.lrmobilephone_1797282371.jpg",
+    "updated_at": "2026-12-15"
+  },
+  {
     "id": "com.gingerlabs.Notability_1797282217",
     "app_name": "Notability",
     "version": "16.16.1",
