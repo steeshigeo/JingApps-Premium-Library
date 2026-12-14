@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.dajiu.stay.pro_1797222051",
+    "app_name": "Stay for Safari",
+    "version": "2.9.28",
+    "min_ios": "15.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.dajiu.stay.pro_1797222051.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "com.mangacrush.ios_1797222033",
     "app_name": "Tachimanga",
     "version": "5.6",
