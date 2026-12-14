@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.daerisoft.thespikelive_1797249170",
+    "app_name": "The Spike - Volleyball Story",
+    "version": "8.5.203",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "The Spike Cross",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "The Spike Cross 8.5.203 — Modded game for iOS (iOS 15+).\n\n• Included:\n— High Jump, Boom Jump \u0026 Super Strong Smash (customizable coefficient)\n— 100% Critical Smash \u0026 0 Latency Swing\n— Increased running speed on the field \u0026 aerial movement\n— Immortal Defense (God Defense, anti-penetration) \u0026 Auto Slide\n— No Cooldown \u0026 Skill Duration Retention\n— Auto-Play in all modes (Story, Tour, Colosseo, Raid, etc.)\n— Auto Skill with precise timing for all 28 skills\n— Super Fast Auto-Farm (Auto fight, auto win, skip dialogues)\n— Immortal HP/Shield for team \u0026 Destroy all enemy HP/Shield\n— Lock enemy points \u0026 Disable/Weaken AI Shield (Dumb AI)\n— +1 Point Bonus, Instant Win \u0026 Score Adjustment\n— Remove Ads \u0026 Display Live Score/Shield HUD",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.daerisoft.thespikelive_1797249170.jpg",
+    "updated_at": "2026-12-14"
+  },
+  {
     "id": "com.miniclip.8ballpoolmult_1797248373",
     "app_name": "8 Ball Pool™",
     "version": "56.35.0",
