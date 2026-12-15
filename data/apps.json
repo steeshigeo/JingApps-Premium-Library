@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.locket.Locket_1797361223",
+    "app_name": "Locket Widget",
+    "version": "2.77.2",
+    "min_ios": "15.0",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.locket.Locket_1797361223.jpg",
+    "updated_at": "2026-12-16"
+  },
+  {
     "id": "co.detail.duo_1797361150",
     "app_name": "Detail: AI Video Editor",
     "version": "6.1.4",
