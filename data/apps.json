@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.quanto.quanto_1797361400",
+    "app_name": "Quanto: Budget Expense Tracker",
+    "version": "2.0.0",
+    "min_ios": "17.0",
+    "category": "Finance",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.quanto.quanto_1797361400.jpg",
+    "updated_at": "2026-12-16"
+  },
+  {
     "id": "com.wikiloc.wikiloc_1797361362",
     "app_name": "Wikiloc - Trails of the World",
     "version": "3.31.4",
