@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.gingerlabs.Notability_1797362300",
+    "app_name": "Notability: AI Notes \u0026 Study",
+    "version": "16.16.1",
+    "min_ios": "18.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.gingerlabs.Notability_1797362300.jpg",
+    "updated_at": "2026-12-16"
+  },
+  {
     "id": "net.whatsapp.WhatsApp_1797362157",
     "app_name": "WhatsApp",
     "version": "26.47.74",
