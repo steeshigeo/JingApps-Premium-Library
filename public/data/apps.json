@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.robnorback.LiveTranscribe_1797362056",
+    "app_name": "Live Transcribe",
+    "version": "2.105",
+    "min_ios": "15.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.robnorback.LiveTranscribe_1797362056.jpg",
+    "updated_at": "2026-12-16"
+  },
+  {
     "id": "com.funnmedia.HealthMinder_1797362015",
     "app_name": "HealthView: Apple Health App",
     "version": "4.4.1",
