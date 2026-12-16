@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.spotify.client_1797441294",
+    "app_name": "Spotify: Music and Podcasts",
+    "version": "9.2.6",
+    "min_ios": "16.1",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Retrine + Pixie + Clover",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Spotify 9.2.6 with Retrine 1.0.2-b5, Pixie, and Clover 0.0.1 tweaks for iOS.\n- Retrine is a GPL-3.0 fork of Vitrine\n- For Feather and a Paid Certificate\n- Release Notes: https://github.com/oneulddu/Retrine/releases/tag/v1.0.2-beta.5\n\n- Setup:\n1.) Open Spotify\n2.) Tap on your Spotify profile picture on the top corner\n3.) Tap Mod Settings\n4.) Tap on Premium, ads \u0026 privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify\n\n- Included:\n— Retrine 1.0.2-b5\n— Pixie Download Manager\n— Clover Shaders 0.0.1\n— OpenInSpotify Safari Extension\n— Liquid Glass\n\n- Credits:\n— Retrine by oneulddu (https://github.com/oneulddu/Retrine)\n— Forked from Vitrine by MyNameIsJeff (https://github.com/My-Name-Is-Jeff/vitrine)\n— Clover Shaders by @Spy_0G",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.spotify.client_1797441294.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.google.ios.youtube_1797441229",
     "app_name": "YouTube",
     "version": "21.50.4",
