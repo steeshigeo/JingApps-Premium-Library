@@ -1,5 +1,19 @@
 [
   {
+    "id": "co.zestapp.mobile_1797440929",
+    "app_name": "Zest: Meal Planner \u0026 Recipes",
+    "version": "9.19.0",
+    "min_ios": "17.0",
+    "category": "Food \u0026 Drink",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/co.zestapp.mobile_1797440929.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.Pattrn_1797440899",
     "app_name": "Pattrn - Discipline Tracker",
     "version": "3.3.1",
