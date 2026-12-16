@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.kingsoft.office.g.wpsoffice_1797439072",
+    "app_name": "WPS Office-AI Doc, PDF, Sheet",
+    "version": "26.12.0",
+    "min_ios": "16.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.kingsoft.office.g.wpsoffice_1797439072.jpg",
+    "updated_at": "2026-12-16"
+  },
+  {
     "id": "com.frontrow.vlog_1797438919",
     "app_name": "VN: Photo \u0026 Video Editor",
     "version": "2.27.1",
