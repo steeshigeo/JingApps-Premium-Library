@@ -1,5 +1,19 @@
 [
   {
+    "id": "co.airapps.finderbot_1797439731",
+    "app_name": "Find Air - My Device Tracker",
+    "version": "2026.11.12",
+    "min_ios": "16.6",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/co.airapps.finderbot_1797439731.jpg",
+    "updated_at": "2026-12-16"
+  },
+  {
     "id": "com.internet-rocks.codescanner_1797439700",
     "app_name": "QR Code Reader，Barcode Scanner",
     "version": "2026.12.1",
