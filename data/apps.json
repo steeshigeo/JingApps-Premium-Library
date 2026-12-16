@@ -1,5 +1,19 @@
 [
   {
+    "id": "ru.routes.peakvisor_1797437953",
+    "app_name": "Hiking and Skiing - PeakVisor",
+    "version": "5.131",
+    "min_ios": "16.0",
+    "category": "Navigation",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 DarkIT",
+    "tweaker": "",
+    "note": "— Not unlocked AI Token, Just give multiple limit of compression process of statuses.\n— Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/ru.routes.peakvisor_1797437953.jpg",
+    "updated_at": "2026-12-16"
+  },
+  {
     "id": "com.sillens.iShape_1797437879",
     "app_name": "Lifesum: AI Calorie Counter",
     "version": "24.2.0",
