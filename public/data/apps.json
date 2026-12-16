@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.adobe.lrmobilephone_1797438569",
+    "app_name": "Lightroom Photo Editor \u0026 Video",
+    "version": "12.1.1",
+    "min_ios": "18.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.adobe.lrmobilephone_1797438569.jpg",
+    "updated_at": "2026-12-16"
+  },
+  {
     "id": "com.adobe.lrmobile_1797438473",
     "app_name": "Adobe Lightroom for iPad",
     "version": "12.1.1",
