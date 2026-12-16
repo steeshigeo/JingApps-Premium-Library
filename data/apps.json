@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.dtd.playlist_1797440667",
+    "app_name": "Dtd Playlist-Daily Mood Music",
+    "version": "2.9.3",
+    "min_ios": "18.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.dtd.playlist_1797440667.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.bitalyze.app_1797440627",
     "app_name": "Bitalyze",
     "version": "1.5.9",
