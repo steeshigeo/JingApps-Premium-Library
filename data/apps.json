@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.joytunes.SimplyGuitar_1797439128",
+    "app_name": "Simply Guitar - Learn Guitar",
+    "version": "10.33.1",
+    "min_ios": "15.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.joytunes.SimplyGuitar_1797439128.jpg",
+    "updated_at": "2026-12-16"
+  },
+  {
     "id": "com.joytunes.Draw_1797439116",
     "app_name": "Simply Draw: Learn to Draw",
     "version": "1.30.0",
