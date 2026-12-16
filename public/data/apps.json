@@ -1,5 +1,19 @@
 [
   {
+    "id": "fr.blaukke_1797440514",
+    "app_name": "Blaukke: Train, Track, Perform",
+    "version": "2.4.7",
+    "min_ios": "16.4",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/fr.blaukke_1797440514.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.rethinkingstudio.CoupleIsland_1797440493",
     "app_name": "Couple Island: Love Widgets",
     "version": "1.9.3",
