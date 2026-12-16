@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.internet-rocks.codescanner_1797439700",
+    "app_name": "QR Code Reader，Barcode Scanner",
+    "version": "2026.12.1",
+    "min_ios": "17.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.internet-rocks.codescanner_1797439700.jpg",
+    "updated_at": "2026-12-16"
+  },
+  {
     "id": "com.mwm.procolor_1797439668",
     "app_name": "Color Pop: AI Coloring Book",
     "version": "2.72.01",
