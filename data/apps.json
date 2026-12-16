@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.dtl21.Recon-Bolt_1797442050",
+    "app_name": "Recon Bolt Revived",
+    "version": "2.6",
+    "min_ios": "16.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Recon Bolt Revived",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Recon Bolt Revived 2.6 — Open-source Valorant iOS companion built with SwiftUI (iOS 16.0+).\n- Maintained fork/revival of Recon Bolt\n- Match stats \u0026 MMR/RR analysis\n- Interactive widgets\n- Daily Store \u0026 Night Market rotations with local refresh notifications\n- Live lobby control \u0026 live match/agent select\n- Weapon loadouts \u0026 crosshair presets\n- For Feather and a Paid Certificate\n\n- Included:\n— Recon Bolt Revived 2.6\n\n- Credits:\n— Recon Bolt Revived by TMaume (https://github.com/TMaume/Recon-Bolt-Revived)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.dtl21.Recon-Bolt_1797442050.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.atebits.Tweetie2_1797442018",
     "app_name": "X",
     "version": "12.52",
