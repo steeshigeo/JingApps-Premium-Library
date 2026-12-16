@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.atebits.Tweetie2_1797442018",
+    "app_name": "X",
+    "version": "12.52",
+    "min_ios": "15.4",
+    "category": "News",
+    "is_patched": true,
+    "modified": "Twitter Branded + NeoFreeBird + TWIGalaxy",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Twitter Branded with NeoFreeBird 7.4.2 and TWIGalaxy 1.14 tweaks for iOS.\n\n- Setup (NeoFreeBird Settings):\n1.) Press and hold the Twitter icon at the top\n\n- Setup (Enable Native Replying):\n1.) Press and hold the Twitter icon at the top\n2.) Scroll down and tap Labs\n3.) Toggle OFF “Reply in web view”\n4.) To reply to any post, tap on any post, tap the “Post your reply” text box, type your reply, and tap Reply\n\n- Setup (Liquid Glass):\n1.) Press and hold the Twitter icon at the top\n2.) Tap Labs\n3.) Enable Liquid Glass\n\n- How to Download Videos:\n1.) From the timeline, tap on the three horizontal dots on the top right-hand corner of any post\n2.) Tap Download media\n3.) Tap the desired resolution\n\n- Included:\n— NeoFreeBird 7.4.2\n— TWIGalaxy 1.14\n— TWIGalaxy Downloader\n— OpenInTwitter Safari Extension\n— Liquid Glass\n\n- Credits:\n— NeoFreeBird 7.4.2 by orionblur (forked from @nyaathea)\n— TWIGalaxy 1.14 by @Dens0r\n— TWIGalaxy Downloader by @ir_config_pv",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.atebits.Tweetie2_1797442018.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.atebits.Tweetie2_1797441903",
     "app_name": "X",
     "version": "12.52",
