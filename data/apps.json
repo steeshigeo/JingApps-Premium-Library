@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.itwcalculator.worldradarfree_1797442188",
+    "app_name": "Weather Radar - NOAA Channel",
+    "version": "6.5.0",
+    "min_ios": "18.0",
+    "category": "Weather",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Ignore purchase popup's and restart the app if subscription isn't active",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.itwcalculator.worldradarfree_1797442188.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.lake.coloring_1797442154",
     "app_name": "Lake: Coloring Book for Adults",
     "version": "5.1.1",
