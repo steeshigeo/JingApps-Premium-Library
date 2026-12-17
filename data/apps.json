@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.snowcorp.soda_1797549466",
+    "app_name": "SODA - Natural Beauty Camera",
+    "version": "10.6.0",
+    "min_ios": "16.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 Blatantz",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.snowcorp.soda_1797549466.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.aiby.wtcoin_1797549413",
     "app_name": "Coin ID: Coin Value Identifier",
     "version": "1.31",
