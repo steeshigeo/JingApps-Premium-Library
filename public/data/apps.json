@@ -1,5 +1,19 @@
 [
   {
+    "id": "io.rodneyapps.LPN012-MultiCam_1797549942",
+    "app_name": "DuoShot - Dual Camera Recorder",
+    "version": "2.0.1",
+    "min_ios": "17",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/io.rodneyapps.LPN012-MultiCam_1797549942.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "io.mindist.well_1797549935",
     "app_name": "Numo: ADHD Brain Dump",
     "version": "12.10.4",
