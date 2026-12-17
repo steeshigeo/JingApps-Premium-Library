@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.alexnsbmr.fontify_1797549844",
+    "app_name": "Fontify - Fonts for iPhones",
+    "version": "1.2.1",
+    "min_ios": "17.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.alexnsbmr.fontify_1797549844.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.adobe.fresco.ios_1797549830",
     "app_name": "Adobe Fresco: Draw \u0026 Paint App",
     "version": "8.3.0",
