@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.cranberry.splash_1797550031",
+    "app_name": "Splash - Impostor Game",
+    "version": "3.0.6",
+    "min_ios": "16.6",
+    "category": "Entertainment",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.cranberry.splash_1797550031.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "io.rodneyapps.LPN012-MultiCam_1797549942",
     "app_name": "DuoShot - Dual Camera Recorder",
     "version": "2.0.1",
