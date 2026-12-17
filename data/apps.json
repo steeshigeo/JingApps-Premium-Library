@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.aiby.wtcoin_1797549413",
+    "app_name": "Coin ID: Coin Value Identifier",
+    "version": "1.31",
+    "min_ios": "16.0",
+    "category": "Reference",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 Blatantz",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.aiby.wtcoin_1797549413.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "org.skydomain.foodcamera_1797549393",
     "app_name": "Koloro: Presets \u0026 HD Enhancer",
     "version": "4.6.0",
