@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.karteto.application_1797472374",
+    "app_name": "Karteto: Vocabulary Flashcards",
+    "version": "0.11.11",
+    "min_ios": "14.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Ignore purchase popup's and restart the app if subscription isn't active",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.karteto.application_1797472374.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "onlabs.AppleFitnessWrap_1797472360",
     "app_name": "Fitness Wrapped: Workout Recap",
     "version": "4.2.8",
