@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.risesci.nyx_1797471959",
+    "app_name": "RISE: Sleep Tracker",
+    "version": "0.1.662",
+    "min_ios": "15.1",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Ignore purchase popup's and restart the app if subscription isn't active",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.risesci.nyx_1797471959.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "co.visualsupply.cam_1797471920",
     "app_name": "VSCO: Photo \u0026 Video Editor",
     "version": "464.0.1",
