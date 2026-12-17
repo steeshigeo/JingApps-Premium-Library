@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.frameoneapps.Crsel_1797471732",
+    "app_name": "Crsel: Carousel, Collage Maker",
+    "version": "1.7.2",
+    "min_ios": "17.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Ignore purchase popup's and restart the app if subscription isn't active",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.frameoneapps.Crsel_1797471732.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.chromanoir.Zeit_1797471687",
     "app_name": "Halide Mark III - Pro Camera",
     "version": "3.5.0",
