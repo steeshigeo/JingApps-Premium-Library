@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.Teaching.com.Reading_1797472475",
+    "app_name": "Learn to Read - Reading.com",
+    "version": "5.13.61",
+    "min_ios": "15.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Ignore purchase popup's and restart the app if subscription isn't active",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.Teaching.com.Reading_1797472475.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.retryapps.game.maps.irl_1797472436",
     "app_name": "Game Maps IRL",
     "version": "2.9",
