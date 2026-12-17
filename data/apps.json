@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.bytenpixels.irispro_1797472604",
+    "app_name": "Pro Camera : Iris",
+    "version": "1.5",
+    "min_ios": "17.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Ignore purchase popup's and restart the app if subscription isn't active",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.bytenpixels.irispro_1797472604.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.emrecanacer.AILanguage_1797472597",
     "app_name": "AI Language Tutor - Fluently",
     "version": "1.4.1",
