@@ -1,5 +1,19 @@
 [
   {
+    "id": "onlabs.AppleFitnessWrap_1797472360",
+    "app_name": "Fitness Wrapped: Workout Recap",
+    "version": "4.2.8",
+    "min_ios": "17.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Ignore purchase popup's and restart the app if subscription isn't active",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/onlabs.AppleFitnessWrap_1797472360.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.manev.mikhail.NoPressure_1797472343",
     "app_name": "Migraine Tracker: Pressure Pal",
     "version": "3.9.7",
