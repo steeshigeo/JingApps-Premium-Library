@@ -1,5 +1,19 @@
 [
   {
+    "id": "nutrition.coach_1797525681",
+    "app_name": "Nutrition Coach: AI Food Diary",
+    "version": "2.10.1",
+    "min_ios": "17.6",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/nutrition.coach_1797525681.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.duuro.moneyCoach_1797525610",
     "app_name": "MoneyCoach AI Budget Planner",
     "version": "14.1.2",
