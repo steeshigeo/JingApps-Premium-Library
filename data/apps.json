@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.wikiloc.wikiloc_1797522915",
+    "app_name": "Wikiloc - Trails of the World",
+    "version": "3.31.5",
+    "min_ios": "17.4",
+    "category": "Navigation",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 Blatantz",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.wikiloc.wikiloc_1797522915.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "co.codeleap.bearable_1797522843",
     "app_name": "Bearable - Symptom Tracker",
     "version": "1.0.621",
