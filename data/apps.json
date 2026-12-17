@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.apalonapps.clrbook_1797525730",
+    "app_name": "Coloring Book for Me",
+    "version": "4.50.30",
+    "min_ios": "15.0",
+    "category": "Entertainment",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.apalonapps.clrbook_1797525730.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.caliberfitness.app_1797525696",
     "app_name": "Caliber: Strength Training",
     "version": "5.19.0",
