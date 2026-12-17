@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.adobe.lrmobile_1797472166",
+    "app_name": "Adobe Lightroom for iPad",
+    "version": "12.1.2",
+    "min_ios": "18.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Ignore purchase popup's and restart the app if subscription isn't active",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.adobe.lrmobile_1797472166.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.skylum.luminaripad_1797472104",
     "app_name": "Luminar: Photo Editor\u0026Enhancer",
     "version": "5.0",
