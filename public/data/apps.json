@@ -1,5 +1,19 @@
 [
   {
+    "id": "bbauman.app.PlayMaker_1797550052",
+    "app_name": "AI Playlist Maker: PlaylistAI",
+    "version": "2.40",
+    "min_ios": "26.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/bbauman.app.PlayMaker_1797550052.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "app.cranberry.splash_1797550031",
     "app_name": "Splash - Impostor Game",
     "version": "3.0.6",
