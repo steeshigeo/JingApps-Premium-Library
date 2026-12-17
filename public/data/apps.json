@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.adobe.fresco.ios_1797549830",
+    "app_name": "Adobe Fresco: Draw \u0026 Paint App",
+    "version": "8.3.0",
+    "min_ios": "18.0",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Log in with a random account (switch to the U.S. region if Adobe is blocked). Select the highest plan and click Buy then Cancel and restart the app, you should now have premium",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.adobe.fresco.ios_1797549830.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "me.imgbase.videoday_1797549561",
     "app_name": "VDIT: AI Captions \u0026 Subtitles",
     "version": "5.1.1",
