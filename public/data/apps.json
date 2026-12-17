@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.dro1d.droid-weather_1797523549",
+    "app_name": "Cat Weather",
+    "version": "5.5.4",
+    "min_ios": "26.0",
+    "category": "Weather",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.dro1d.droid-weather_1797523549.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.adobe.photoshop.ios_1797523513",
     "app_name": "Adobe Photoshop: Photo Editor",
     "version": "7.8.3",
