@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.finch.finch_1797523901",
+    "app_name": "Finch: Self-Care Pet",
+    "version": "3.73.249",
+    "min_ios": "15.6",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.finch.finch_1797523901.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "fr.blaukke_1797523781",
     "app_name": "Blaukke: Train, Track, Perform",
     "version": "2.4.8",
