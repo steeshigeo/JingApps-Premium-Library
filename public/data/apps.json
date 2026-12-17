@@ -1,5 +1,19 @@
 [
   {
+    "id": "overlook.fing_1797523009",
+    "app_name": "Fing - Network Scanner",
+    "version": "12.13.7",
+    "min_ios": "16.4",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 Blatantz",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/overlook.fing_1797523009.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.glority.everlens_1797522948",
     "app_name": "Mobile Scanner App - Scan PDF",
     "version": "2.29.0",
