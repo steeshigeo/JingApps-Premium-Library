@@ -1,5 +1,33 @@
 [
   {
+    "id": "one4studio.wallpaper.one4wall_1797523999",
+    "app_name": "One4Wall: 4K \u0026 Live Wallpapers",
+    "version": "5.2.1",
+    "min_ios": "17.0",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/one4studio.wallpaper.one4wall_1797523999.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "com.dmytrocheverda.Charades_1797523966",
+    "app_name": "Charades - Family \u0026 Party Game",
+    "version": "2.14.5",
+    "min_ios": "18.6",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.dmytrocheverda.Charades_1797523966.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "rest.gotcha.flipo_1797523905",
     "app_name": "Flipo - Pomodoro Focus Timer",
     "version": "2.6.7",
