@@ -1,5 +1,19 @@
 [
   {
+    "id": "co.codeleap.bearable_1797522843",
+    "app_name": "Bearable - Symptom Tracker",
+    "version": "1.0.621",
+    "min_ios": "15.1",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 Blatantz",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/co.codeleap.bearable_1797522843.jpg",
+    "updated_at": "2026-12-17"
+  },
+  {
     "id": "com.calm.calmapp_1797522809",
     "app_name": "Calm",
     "version": "7.8",
