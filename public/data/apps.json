@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.noah.breakzero_1797598749",
+    "app_name": "BREAK ZERO",
+    "version": "0.1.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Ads Removed → enjoy uninterrupted gameplay\n- Damage Multiplier → amplify your spell output\n- God Mode → become invincible\n- One Hit Kill → eliminate enemies instantly\n- Infinite Gold → unlimited currency\n- Spending Pays You (Gold) → gain gold when you spend\n- Free In-Run Shop → access shop items at no cost\n- Spending Pays You (Run) → earn rewards when you spend during runs",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.noah.breakzero_1797598749.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "io.randomco.travel_1797598701",
     "app_name": "Travel Town",
     "version": "2.12.1871",
