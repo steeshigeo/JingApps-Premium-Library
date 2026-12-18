@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ninjakiwi.zombieassault_1797603603",
+    "app_name": "Zombie Assault",
+    "version": "1.6",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Damage Multiplier → amplify your firepower\n- Defence Multiplier → reduce incoming harm\n- God Mode → become invulnerable\n- Move Speed Multiplier → traverse faster\n- Unlimited Ammo → never run dry\n- Unlimited Deployables → call in support freely\n- Fire Rate Modifier → adjust your attack speed\n- No Skill Cooldown → use abilities instantly\n- Field of View Modifier → customize your perspective",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ninjakiwi.zombieassault_1797603603.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "zombie.survival.craft.z_1797602948",
     "app_name": "Last Day on Earth",
     "version": "1.55.1",
