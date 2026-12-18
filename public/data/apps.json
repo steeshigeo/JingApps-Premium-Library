@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.pandagaming.armada_1797598917",
+    "app_name": "Armada",
+    "version": "4.4.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- God Mode → take no damage in battle\n- Multiply Attack → deal amplified damage to enemies",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.pandagaming.armada_1797598917.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.noah.breakzero_1797598749",
     "app_name": "BREAK ZERO",
     "version": "0.1.0",
