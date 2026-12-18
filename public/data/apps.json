@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.fingersoft.hillclimbracing3_1797636963",
+    "app_name": "HillClimbRacing 3",
+    "version": "0.33.3",
+    "min_ios": "10.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Always 1st Place → keeps you in the lead at the finish\n- Freeze Fuel → stops your fuel from running out\n- Bot Speed Multiplier → changes how fast the bots race\n- Freeze Bots → holds rival bots in place\n- Unlimited Boost → keeps your boost available without limits",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.fingersoft.hillclimbracing3_1797636963.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "com.naturalmotion.customstreetracer2_1797636762",
     "app_name": "CSR 2",
     "version": "6.9.2",
