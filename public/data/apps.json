@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.wb.dc.dcwc_1797600219",
+    "app_name": "DC Worlds Collide Strategy RPG",
+    "version": "1.1.19",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Damage Multiplier → amplify your hero’s attack power\n- Defense Multiplier → boost your squad’s damage resistance\n- No Skill Cooldown → cast abilities instantly without waiting\n- No Skill Cost → use powers without spending resources\n- Always Our Turn → gain continuous action in battle",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.wb.dc.dcwc_1797600219.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.devolverdigital.ballxpit_1797599501",
     "app_name": "BALL x PIT",
     "version": "1.310",
