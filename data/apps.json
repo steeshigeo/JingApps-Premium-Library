@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.superplaystudios.dicedreams_1797636118",
+    "app_name": "Dice Dreams™",
+    "version": "1.117.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Unlimited Coins (afford regardless of if you have enough)\n- Unlimited Rolls",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.superplaystudios.dicedreams_1797636118.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "com.trivela.madfut_1797636058",
     "app_name": "MADFUT 27",
     "version": "27.2",
