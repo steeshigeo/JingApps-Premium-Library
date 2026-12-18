@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mobirix.mbbi_1797602105",
+    "app_name": "Blade Idle",
+    "version": "1.84.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Damage Multiplier\n- Never Die\n- No Skills Cooldown\n- Instant Win\n- Game Speed Multiplier\n\nNote: You need to complete tutorial until equip at least one skill.",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mobirix.mbbi_1797602105.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "soccer.score.star_1797601934",
     "app_name": "Soccer Superstar",
     "version": "0.4.2",
