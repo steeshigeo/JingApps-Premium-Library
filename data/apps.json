@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.iphonesoft3g.billiard_1797601023",
+    "app_name": "8 Ball by Pokerist™",
+    "version": "76.21.0",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Aim Guide Length → adjusts the length of the aiming guide\n- Aim Assist → helps you line up shots",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.iphonesoft3g.billiard_1797601023.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.orcas.eightball.poolgames.free_1797600873",
     "app_name": "Infinity 8 Ball™",
     "version": "2.79.0",
