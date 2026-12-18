@@ -1,5 +1,19 @@
 [
   {
+    "id": "cz.kolbi.wqfiles_1797638275",
+    "app_name": "WQ Files",
+    "version": "0.9.75",
+    "min_ios": "15.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Worse Query Files",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Worse Query Files 0.9.75\n\nNew:\n- Search Limit: Choose 1,000, 10,000, 100,000, or No Limit via the search screen's ••• menu (auto-reruns search and expands Largest Files scanning).\n- Show in Folder: Long-press any search result (List or Icons) to jump directly to its highlighted item, plus quick Share and Copy Path options.\n- Update with TrollStore: Tap the update banner to install the new .tipa directly via TrollStore (requires URL Scheme enabled) or download it in the browser.\n- Tap Tab to Scroll Up: Tapping the active tab again scrolls back to the top.\n\nFixed:\n- iOS 27.3 Support: Updated app record parsing for iOS 27.3 (24C69) to restore app names, icons, install states, and Data folder labels.\n- Delete Permissions (iOS 27): Fixed \"Operation not permitted\" errors when deleting files (including inside /private/var/mobile/Library) by requesting folder access before retrying.\n- Icons \u0026 UI Polish: Kept app icons cached in the app switcher preview, prevented row menus from jumping during active scans, fixed the iOS 26/27 Apps list header gap, and stopped the Quick Check card from resizing at launch.\n- Translations: Added translations for all new text across every supported language.\n\n- Credits:\n— Worse Query Files by kolbicz (https://github.com/kolbicz/WQFiles)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/cz.kolbi.wqfiles_1797638275.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "com.fingersoft.hillclimbracing3_1797636963",
     "app_name": "HillClimbRacing 3",
     "version": "0.33.3",
