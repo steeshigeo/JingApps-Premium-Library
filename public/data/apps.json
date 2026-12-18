@@ -1,5 +1,19 @@
 [
   {
+    "id": "hitzone.anima.spirit.guardians_1797601455",
+    "app_name": "Invokers",
+    "version": "0.63.2169",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Damage Multiplier → amplify your attack output\n- Defence Multiplier → reduce incoming damage\n- God Mode → become invulnerable\n- One-Hit Kill → defeat any enemy instantly\n- Move Speed Multiplier → traverse the world faster\n- Freeze Enemies → immobilize foes in combat\n- Enemies Don’t Attack → fight without retaliation\n- No Skill Cooldown → cast abilities continuously\n- No Dash Cooldown → dodge without delay",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/hitzone.anima.spirit.guardians_1797601455.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.minilegion.game_1797601156",
     "app_name": "Ugh, War Again",
     "version": "1.4.1",
