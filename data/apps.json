@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.playrix.gardenscapes-m3-ios_1797636170",
+    "app_name": "Gardenscapes",
+    "version": "10.1.5",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Infinite Moves → play without running out of turns\n- Infinite Boosters → activate power-ups freely\n- Infinite Lives → retry levels without limits",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.playrix.gardenscapes-m3-ios_1797636170.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "com.superplaystudios.dicedreams_1797636118",
     "app_name": "Dice Dreams™",
     "version": "1.117.0",
