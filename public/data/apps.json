@@ -1,5 +1,19 @@
 [
   {
+    "id": "sa.com.istoria_1797635389",
+    "app_name": "Learn English Easily - iStoria",
+    "version": "5.7.1",
+    "min_ios": "15.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/sa.com.istoria_1797635389.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "com.ironotes.Ironotes_1797635366",
     "app_name": "Workout Log - Ironotes",
     "version": "1.265",
