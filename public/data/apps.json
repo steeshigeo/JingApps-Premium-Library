@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.locket.Locket_1797613849",
+    "app_name": "Locket Widget",
+    "version": "2.78.0",
+    "min_ios": "15.0",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.locket.Locket_1797613849.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "com.alightcreative.motion_1797604919",
     "app_name": "Alight Motion",
     "version": "6.2.63",
