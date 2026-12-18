@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.sfun.snapedit_1797581143",
+    "app_name": "SnapEdit: Photo Editor AI",
+    "version": "6.34",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.sfun.snapedit_1797581143.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "bbauman.app.PlayMaker_1797550052",
     "app_name": "AI Playlist Maker: PlaylistAI",
     "version": "2.40",
