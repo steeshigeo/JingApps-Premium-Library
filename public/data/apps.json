@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.novacolony.game_1797602415",
+    "app_name": "Nova Colony",
+    "version": "2.0.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Add Premium Currency → spend freely on upgrades and cosmetics\n- Add Research Points → unlock technologies without delays\n- Unlock ViP → access premium perks and features",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.novacolony.game_1797602415.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.tapclap.merge.mansiontale_1797602188",
     "app_name": "Mansion Tale",
     "version": "1.169.3",
