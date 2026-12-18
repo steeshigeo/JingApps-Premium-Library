@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.soontothemoon.billiard.8ball.pool.9ball.snooker_1797600744",
+    "app_name": "8 Ball",
+    "version": "5.0.5",
+    "min_ios": "10.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Add Currency → adds currency to your account\n- ViP Active → keeps ViP perks switched on\n- ADS Skip → skips in-game ads\n- Opponent Can’t Shoot → stops rival players from taking a shot\n- Show Opponent’s Aim → reveals where your rival is lining up\n- Guide Line Max / Higher Aim Not Working → maxes the aiming guide line, while higher aim is noted as not working",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.soontothemoon.billiard.8ball.pool.9ball.snooker_1797600744.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.xagustudios.aceacademy_1797600704",
     "app_name": "Ace Academy Tennis Manager 26",
     "version": "1.3.3",
