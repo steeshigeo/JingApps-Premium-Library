@@ -1,5 +1,19 @@
 [
   {
+    "id": "tech.miidii.MDBlank_1797582063",
+    "app_name": "MD Widgets: Live Wallpaper",
+    "version": "4.4.5",
+    "min_ios": "17.0",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/tech.miidii.MDBlank_1797582063.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.sfun.snapedit_1797581143",
     "app_name": "SnapEdit: Photo Editor AI",
     "version": "6.34",
