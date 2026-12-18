@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.battlecreek.nolimit2_1797599396",
+    "app_name": "No Limit Drag Racing 2",
+    "version": "2.33.3",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Free Everything → all premium content accessible without payment\n- Unlimited Money \u0026 Gold → spend freely on car upgrades and customization\n- Unlimited XP → level up instantly and unlock all progression rewards\n- ViP → premium account status enabled from the start\n- No ADS → uninterrupted racing without video or banner interruptions",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.battlecreek.nolimit2_1797599396.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.rocketjump.racecars_1797599036",
     "app_name": "Rocket Rally",
     "version": "1.0.7",
