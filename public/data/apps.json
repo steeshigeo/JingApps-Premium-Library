@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.gamegarden.fd_1797598978",
+    "app_name": "Farmdale",
+    "version": "6.4.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Freeze Currencies → coins and magic crystals remain unchanged when spent",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.gamegarden.fd_1797598978.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.pandagaming.armada_1797598917",
     "app_name": "Armada",
     "version": "4.4.0",
