@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.chudo_1797590065",
+    "app_name": "3D Modeling: Blender Shapeyard",
+    "version": "5.35.9",
+    "min_ios": "16.0",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.chudo_1797590065.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.ADPTVLTD.push_1797589733",
     "app_name": "PUSH Workout \u0026 Gym Tracker",
     "version": "4.4.1",
