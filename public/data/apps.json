@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.bravolol.bravoLang.chineseDictionary_1797582571",
+    "app_name": "Dictionary \u0026 Translator",
+    "version": "36.8",
+    "min_ios": "15.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.bravolol.bravoLang.chineseDictionary_1797582571.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "tech.miidii.MDClock_1797582549",
     "app_name": "MD Clock - Flip Clock",
     "version": "2.79.1",
