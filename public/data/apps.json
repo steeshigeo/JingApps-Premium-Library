@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mobile-softing.coinmaster_1797601861",
+    "app_name": "Coin Master",
+    "version": "3.5.2820",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- iGameGod Added ( for speed )",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mobile-softing.coinmaster_1797601861.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.gloop.deltamobile_1797601818",
     "app_name": "Roblox",
     "version": "2.750.2040",
