@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.tapclap.merge.mansiontale_1797602188",
+    "app_name": "Mansion Tale",
+    "version": "1.169.3",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Free Store (not iAP) → no in-app purchases required\n- Auto Merge → automatically combines items during gameplay\n- PREMIUM → all premium features unlocked",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.tapclap.merge.mansiontale_1797602188.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.mobirix.mbbi_1797602105",
     "app_name": "Blade Idle",
     "version": "1.84.1",
