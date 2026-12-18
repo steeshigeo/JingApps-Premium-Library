@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ADPTVLTD.push_1797635210",
+    "app_name": "PUSH Workout \u0026 Gym Tracker",
+    "version": "4.4.1",
+    "min_ios": "16.4",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ADPTVLTD.push_1797635210.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "com.widget-kid_1797635179",
     "app_name": "TapeKit・Lab of Top Widgets・GIF",
     "version": "3.10.0",
