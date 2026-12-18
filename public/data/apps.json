@@ -1,5 +1,19 @@
 [
   {
+    "id": "zombie.survival.craft.z_1797602948",
+    "app_name": "Last Day on Earth",
+    "version": "1.55.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n\nCrafting, Building \u0026 Inventory:\n- Free Crafting, Building \u0026 Upgrading: No required items or level restrictions (avoid crafting unreleased items to prevent loading freezes).\n- Item Duplication \u0026 Split: Split or duplicate any item in your inventory.\n- Inbox Item Increase: Taking items from your inbox keeps a copy there for unlimited stacking.\n- Loot Boxes Hack: Open 1 loot box to gain 10,000.\n- Unlock All Blueprints: Unlocks all item blueprints and allows unlimited weapon blueprints via the Recycler/Weapon Specialist in Bunker Alfa.\n- Unlimited Consumables: Infinite food, water, and consumable supplies.\n\nCombat \u0026 Durability:\n- High Rate of Fire: One-hit kill effect (works best with shotguns).\n- Instant Bow Charge: Tap shoot to fire immediately without charging.\n- Infinite Durability: Weapons, items, and all armor never break.\n\nProgression \u0026 Safety:\n- Unlimited Skill Points: Spending skill points increases them instead.\n- Anti-Cheat: Disables built-in cheat detection.\n\nCompatibility Note:\n- Works on x64 / ARM64 iOS devices only.",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/zombie.survival.craft.z_1797602948.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.xagustudios.aceacademy_1797602594",
     "app_name": "Ace Academy Tennis Manager 26",
     "version": "1.3.4",
