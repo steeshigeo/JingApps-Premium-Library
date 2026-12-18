@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.shervinkoushan.anytracker_1797635457",
+    "app_name": "Price Tracker: AnyTracker",
+    "version": "5.2.12",
+    "min_ios": "16.0",
+    "category": "Shopping",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.shervinkoushan.anytracker_1797635457.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "com.lucentix.WhiteNoise_1797635442",
     "app_name": "Softly: Sleep \u0026 Relax Sounds",
     "version": "1.8.1",
