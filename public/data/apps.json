@@ -1,5 +1,19 @@
 [
   {
+    "id": "fantasy.survival.game.rpg_1797636331",
+    "app_name": "Grim Soul",
+    "version": "8.8.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n\nCrafting, Building \u0026 Inventory:\n- Free Crafting \u0026 Construction: Craft and build without required materials or level restrictions.\n- Items Don't Decrease \u0026 Duplicate on Split: Keep item counts intact and duplicate stacks when splitting.\n- Unlimited Storage Items: Expanded/unlimited storage capacity.\n- Unlimited Item Durability: Weapons and gear never break.\n- All Chests Unlocked: Access and open all chests (Normal \u0026 Heroic).\n\nCombat \u0026 Survival:\n- God Mode: Become invulnerable to damage.\n- One-Hit Kill: Defeat enemies instantly (linked to enemies; recommended to enable God Mode).\n- High Attack Speed \u0026 Increased Attack Range: Faster strikes with extended reach.\n\nEnergy, World \u0026 Movement:\n- Unlimited Energy / Instant Refills: Keep energy full with only 1 energy consumption.\n- Unlock Dungeon: Immediate access to locked dungeons.\n- Player Speed Hack: Adjust movement speed using the slider.\n\nNotes:\n- Toggle all features on/off via the in-game menu (iGMenu).",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/fantasy.survival.game.rpg_1797636331.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "com.sipidikou.carryon_1797636195",
     "app_name": "Viastamp",
     "version": "2.0.3",
