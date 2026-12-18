@@ -1,5 +1,19 @@
 [
   {
+    "id": "soccer.score.star_1797601934",
+    "app_name": "Soccer Superstar",
+    "version": "0.4.2",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Unlimited Rewinds\n- Big Goals\n- FREE IAP",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/soccer.score.star_1797601934.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.mobile-softing.coinmaster_1797601861",
     "app_name": "Coin Master",
     "version": "3.5.2820",
