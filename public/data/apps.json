@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.rocketjump.racecars_1797599036",
+    "app_name": "Rocket Rally",
+    "version": "1.0.7",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- God Mode → take no crash damage and never wreck, on land or in water\n- Infinite Boost → keeps boost full and always ready\n- Car Speed (slider, 100% (normal) to 300%) → scales your car’s top speed\n- Drive On Water → skim the surface instead of sinking and wrecking\n- No Return To Track → driving off course no longer teleports your car back\n- Freeze Game Timer → the race clock and the time limit stop counting\n- Opponent Speed (slider, 0% to 100%, holds the AI cars back) → slows the AI racers\n- Add Currencies (type any amount and toggle on to add it to every currency, toggle off/on to repeat) → boosts every currency balance\n- Freeze Fuel → starting a race no longer uses up fuel\n- Add Fuel (type any amount and toggle on to fill every car’s tank, clamped to its own max) → fills every car’s tank\n- Increase Max Fuel (type any amount and toggle on to raise every car’s tank capacity) → raises fuel capacity for every car",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.rocketjump.racecars_1797599036.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.gamegarden.fd_1797598978",
     "app_name": "Farmdale",
     "version": "6.4.1",
