@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.minilegion.game_1797601156",
+    "app_name": "Ugh, War Again",
+    "version": "1.4.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Damage Multiplier → raises the damage your units deal\n- Defense Multiplier → raises how much punishment your units can take\n- Unlock All Heroes → makes every hero available to use\n- Game Speed Multiplier → speeds up how fast the game runs\n- No ADS → removes in-game advertisements",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.minilegion.game_1797601156.jpg",
+    "updated_at": "2026-12-18"
+  },
+  {
     "id": "com.iphonesoft3g.billiard_1797601023",
     "app_name": "8 Ball by Pokerist™",
     "version": "76.21.0",
