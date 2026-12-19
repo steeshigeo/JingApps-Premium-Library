@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.swiftgram.ios_1797639062",
+    "app_name": "Swiftgram: Telegram mod client",
+    "version": "13.5.1",
+    "min_ios": "18.0",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Lead",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Swiftgram 13.5.1 TestFlight with Lead 2.0.4 and Swiftgram Pro for iOS.\n\n- Setup:\n1.) Go to Telegram Settings\n2.) Press and hold Ask a Question\n\n- Included:\n— Lead 2.0.4\n— Swiftgram Pro\n\n- Credits:\n— Lead 2.0.4 by @aquaonly\n— Swiftgram Pro crack by @lucaspedrosa",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.swiftgram.ios_1797639062.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "app.swiftgram.ios_1797639031",
     "app_name": "Swiftgram: Telegram mod client",
     "version": "13.5.1",
