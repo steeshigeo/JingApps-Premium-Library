@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.zarz.mornye_1797638465",
+    "app_name": "Mornye",
+    "version": "5.5.5",
+    "min_ios": "15.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Mornye",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Mornye — Get Spotify tracks in true FLAC from Tidal, Qobuz \u0026 Amazon Music with no account required.\n\n- Setup:\n1.) Download ALL .sflx files from https://github.com/mornyeapp/Mornye-Extension/tree/main/extensions (or zip: https://t.me/ipavaultchat/10100)\n2.) Open Mornye -\u003e Go to Settings\n3.) Tap Extensions -\u003e Install Extension\n4.) Select ALL the .sflx files. Tap Open\n5.) Toggle ON all the Extensions\n\n- Setup (Enable Liquid Glass):\n1.) Tap Settings tab on the tab bar\n2.) Tap Appearance\n3.) Tap Mornye\n\n- Credits:\n— Mornye by zarzet (https://github.com/mornyeapp/Mornye)\n— Extensions Registry (https://github.com/mornyeapp/Mornye-Extension)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.zarz.mornye_1797638465.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "app.vesper_1797638417",
     "app_name": "Vesper: Write Your Novel",
     "version": "0.6",
