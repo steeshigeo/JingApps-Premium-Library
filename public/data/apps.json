@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.agiletortoise.Drafts5_1797652796",
+    "app_name": "Drafts",
+    "version": "56.0.2",
+    "min_ios": "15.8",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.agiletortoise.Drafts5_1797652796.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "net.cementpla.FocusFlights_1797642846",
     "app_name": "FocusFlight - Focus Timer",
     "version": "2.2.2",
