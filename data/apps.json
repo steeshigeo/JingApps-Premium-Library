@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.vesper_1797638417",
+    "app_name": "Vesper: Write Your Novel",
+    "version": "0.6",
+    "min_ios": "27.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Vesper",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Vesper — A native iOS content hub for iPhone and iPad.\n- Brings movie and TV discovery, Stremio add-ons, and playback together\n- Find something to watch, save titles for later, and pick up where you left off\n- Includes AVPlayer (recommended for Dolby Vision and HDR playback)\n- Also supports external players: Infuse, Outplayer, or VLC\n\n- Credits:\n- Addons (Compatible with Stremio Addons): https://stremio-addons.net\n- More Info: https://github.com/DjangoCustard225/Vesper",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.vesper_1797638417.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "cz.kolbi.wqfiles_1797638275",
     "app_name": "WQ Files",
     "version": "0.9.75",
