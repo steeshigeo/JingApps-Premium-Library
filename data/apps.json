@@ -1,5 +1,19 @@
 [
   {
+    "id": "br.com.marcosatanaka.musicbox_1797642712",
+    "app_name": "MusicBox: Catalog and Organize",
+    "version": "1.8.9",
+    "min_ios": "17.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/br.com.marcosatanaka.musicbox_1797642712.jpg",
+    "updated_at": "2026-12-19"
+  },
+  {
     "id": "com.aplicativoslegais.Memes-For-WhatsApp_1797642702",
     "app_name": "Top Stickers Maker - WaSticker",
     "version": "5.0",
