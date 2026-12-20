@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.seastar.turrit_1797745932",
+    "app_name": "Turrit - AI Plus Messenger",
+    "version": "1.6.3",
+    "min_ios": "15.0",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Turrit + iQTele",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Turrit with iQTele 1.6-v2 tweak for iOS.\n\n- Setup:\n1.) Go to Turrit Settings\n2.) Press and hold About Turrit\n\n- Included:\n— iQTele 1.6-v2\n\n- Credits:\n— iQTele by @r71il",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.seastar.turrit_1797745932.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "xyz.nextalone.nagram_1797745903",
     "app_name": "Nagram",
     "version": "13.5",
