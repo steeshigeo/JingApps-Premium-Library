@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ziikr.ios.notewise_1797731018",
+    "app_name": "Notewise - AI Notes, PDF, Docs",
+    "version": "4.2.13",
+    "min_ios": "26.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ziikr.ios.notewise_1797731018.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "com.vanilla.picoboom_1797730986",
     "app_name": "Picoboom Color Hunt \u0026 Imposter",
     "version": "1.0.60",
