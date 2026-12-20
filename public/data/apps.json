@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.google.ios.youtubemusic_1797743188",
+    "app_name": "YouTube Music",
+    "version": "9.51.1",
+    "min_ios": "17.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "YTMACE (iOS 17+)",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "YouTube Music 9.51.1 with YTMACE 0.2.0 — Open-source YouTube Music enhancement for iOS (iOS 17+), from the maker of YTKACE.\n- For Feather and a Paid Certificate\n- More Info: https://github.com/itzzace/ytmace\n\n- How to Download Music:\n1.) Play any song\n2.) Scroll from right-to-left on the toolbar until you see Download and tap it\n3.) Tap on Download audio\n4.) Swipe down to exit song\n5.) Tap on the Downloads icon on the bottom tab bar\n6.) Press and hold on the song you want to save\n7.) Tap Share to save the song\n\n- Included:\n— YTMACE 0.2.0\n— Liquid Glass\n\n- Credits:\n— YTMACE by @itzzace0 (https://github.com/itzzace/ytmace)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.google.ios.youtubemusic_1797743188.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "com.hammerandchisel.discord_1797742794",
     "app_name": "Discord - Talk, Play, Hang Out",
     "version": "360.0_0.30.0",
