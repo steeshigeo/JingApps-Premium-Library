@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.lxqd.hotpotiver_1797732124",
+    "app_name": "My Hot Pot Story",
+    "version": "6.0.0",
+    "min_ios": "13.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Infinite Currencies → spend freely without limits\n- Free Shop → purchase all items at no cost\n\nThis app also comes with iGameGod, giving you access to Auto Touch to automate repetitive tasks, App Speed Manager for adjustable gameplay speed, Memory Engine value editing, and more powerful iOS game tools.",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.lxqd.hotpotiver_1797732124.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "nt.nc.ios_1797731614",
     "app_name": "NC v19.32.21",
     "version": "19.32.21",
