@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mbh.athkari_1797746939",
+    "app_name": "Athkari (أذكاري): Athkar \u0026 Dua",
+    "version": "4.0.9",
+    "min_ios": "15.0",
+    "category": "Reference",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mbh.athkari_1797746939.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "app.swiftgram.ios_1797746339",
     "app_name": "Swiftgram: Telegram mod client",
     "version": "13.5",
