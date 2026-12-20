@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.gregacucnik.FishingPoints_1797730929",
+    "app_name": "Fishing Points: Map \u0026 Forecast",
+    "version": "4.3.0",
+    "min_ios": "16.0",
+    "category": "Sports",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.gregacucnik.FishingPoints_1797730929.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "com.maartenrietdijk.raceday_1797730903",
     "app_name": "RaceDay - Racing Calendar",
     "version": "1.7.2",
