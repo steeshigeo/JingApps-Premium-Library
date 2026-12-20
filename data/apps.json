@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.quanto.quanto_1797731031",
+    "app_name": "Quanto: Budget Expense Tracker",
+    "version": "2.0.1",
+    "min_ios": "17.0",
+    "category": "Finance",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.quanto.quanto_1797731031.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "com.ziikr.ios.notewise_1797731018",
     "app_name": "Notewise - AI Notes, PDF, Docs",
     "version": "4.2.13",
