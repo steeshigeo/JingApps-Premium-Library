@@ -1,5 +1,19 @@
 [
   {
+    "id": "id.elektronikservis.simulator_1797735029",
+    "app_name": "Servis Jaya: Repair Simulator",
+    "version": "0.1.14",
+    "min_ios": "15.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Free purchase store (buy everything on support menu) buy-wait-cancel",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/id.elektronikservis.simulator_1797735029.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "com.lxqd.hotpotiver_1797732124",
     "app_name": "My Hot Pot Story",
     "version": "6.0.0",
