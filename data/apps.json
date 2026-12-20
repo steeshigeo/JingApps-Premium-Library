@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.samvermette.Transit_1797731175",
+    "app_name": "Transit - Subway \u0026 Bus Times",
+    "version": "6.4.1",
+    "min_ios": "16.0",
+    "category": "Navigation",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.samvermette.Transit_1797731175.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "com.borysk.dreamy_1797731145",
     "app_name": "Dreamy AI Dream Interpretation",
     "version": "2.0.1",
