@@ -1,5 +1,19 @@
 [
   {
+    "id": "nt.nc.ios_1797731614",
+    "app_name": "NC v19.32.21",
+    "version": "19.32.21",
+    "min_ios": "15.5",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Town Hall 19\n- Infinity Gems\n- Infinity Coin\n- Infinity resources\n- Private Server [Nulls]\n- Multiplayer",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/nt.nc.ios_1797731614.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "com.carxtech.sr_1797731443",
     "app_name": "CarX Street",
     "version": "1.25.0",
