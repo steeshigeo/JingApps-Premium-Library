@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.joytunes.Draw_1797771517",
+    "app_name": "Simply Draw: Learn to Draw",
+    "version": "1.31.0",
+    "min_ios": "15.2",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.joytunes.Draw_1797771517.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "com.lightricks.Facetune2_1797764637",
     "app_name": "Facetune: Photo \u0026 Video Editor",
     "version": "26.43",
