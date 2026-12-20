@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.music.bitchord_1797746143",
+    "app_name": "BitChord",
+    "version": "1.6.0",
+    "min_ios": "17.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "BitChord",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "BitChord — A modern YouTube Music client with clean aesthetics inspired by Apple Music.\n- Supports Word-Synced Lyrics (lyrics light up as they're sung)\n- Starts on the first note\n- Lossless and Dolby Atmos where available\n- Offline playback (keeps playing with no signal)\n- More Info: https://github.com/K007-K/BitChord\n\n- Included:\n— BitChord\n— Liquid Glass\n\n- Credits:\n— BitChord by Karthik (https://github.com/K007-K/BitChord)\n— Forked from maanya145 (https://github.com/maanya145/BitChord-iOS)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.music.bitchord_1797746143.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "com.seastar.turrit_1797745932",
     "app_name": "Turrit - AI Plus Messenger",
     "version": "1.6.3",
