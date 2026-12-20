@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.swiftgram.ios_1797746339",
+    "app_name": "Swiftgram: Telegram mod client",
+    "version": "13.5",
+    "min_ios": "15.0",
+    "category": "Social Networking",
+    "is_patched": true,
+    "modified": "Reza Telegram",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Telegram 13.5 (b34673) with Reza tweak for iOS.\n- Supports certificate installation \u0026 push notifications\n- Previous build: 13.5 (b34672)\n\n- Included:\n— Reza Telegram 13.5 (b34673)\n— Push notifications \u0026 certificate installation support\n— Message unrevocation\n— Accelerated upload/download speeds\n— Screenshot restriction bypass\n— Save downloaded videos \u0026 more\n\n- Credits:\n— Reza by @Reukixz (https://github.com/RegramDev/Regram-ios)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.swiftgram.ios_1797746339.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "com.music.bitchord_1797746143",
     "app_name": "BitChord",
     "version": "1.6.0",
