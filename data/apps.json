@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.google.ios.youtubemusic_1797743223",
+    "app_name": "YouTube Music",
+    "version": "9.51.1",
+    "min_ios": "17.0",
+    "category": "Music",
+    "is_patched": false,
+    "modified": "🎵 YouTube Music 9.51.1 (YTMACE 0.2.0), An open-source YouTube Music enhancement for iOS, from the maker of YTKACE., Builds:, 🎵 YT Music 9.51.1 (YTMACE 0.2.0) (iOS 17+), Instructions to Download Music:, 1.) Play any song, 2.) Scroll from right-to-left on the toolbar until you see ⬇️Download and tap it, 3.) Tap on Download audio, 4.) Swipe down to exit song, 5.) Tap on the ⬇️ Downloads icon on the bottom tab bar, 6.) Press and hold on the song you want to save, 7.) Tap share ⬆️ to save the song, ✅ Patched, ✅ Liquid Glass, More Info, Build by: @ipavault, 🎵 YTMACE by @itzzace0, 🔒 Decrypted by @FastDecryptBot, Need a certificate? 📲, Support me on Ko-Fi 😘",
+    "modified_by": "",
+    "tweaker": "",
+    "note": "",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.google.ios.youtubemusic_1797743223.jpg",
+    "updated_at": "2026-12-20"
+  },
+  {
     "id": "com.google.ios.youtubemusic_1797743188",
     "app_name": "YouTube Music",
     "version": "9.51.1",
