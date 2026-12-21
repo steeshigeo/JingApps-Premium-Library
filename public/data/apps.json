@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.icandiapps.nightsky_1797828093",
+    "app_name": "Night Sky",
+    "version": "27.4",
+    "min_ios": "16.4",
+    "category": "Reference",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.icandiapps.nightsky_1797828093.jpg",
+    "updated_at": "2026-12-21"
+  },
+  {
     "id": "com.intsig.CamScannerLite_1797824865",
     "app_name": "CamScanner - PDF Scanner App",
     "version": "7.32.0",
