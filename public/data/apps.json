@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.bikinstudio.screenx_1797812266",
+    "app_name": "Retrx",
+    "version": "0.0.60",
+    "min_ios": "15.5",
+    "category": "Finance",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.bikinstudio.screenx_1797812266.jpg",
+    "updated_at": "2026-12-21"
+  },
+  {
     "id": "com.storm-heezen.BoomIt_1797812250",
     "app_name": "Boomit Party: Most Likely To",
     "version": "2.9.1",
