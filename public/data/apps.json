@@ -1,5 +1,19 @@
 [
   {
+    "id": "sato.tokyo.pixel-me_1797896966",
+    "app_name": "AI Pixel Art Camera - PixelMe",
+    "version": "4.28.65",
+    "min_ios": "15.0",
+    "category": "Graphics \u0026 Design",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/sato.tokyo.pixel-me_1797896966.jpg",
+    "updated_at": "2026-12-22"
+  },
+  {
     "id": "com.tracked.mobile_1797896953",
     "app_name": "Tracked: Workout \u0026 Nutrition",
     "version": "8.6.3",
