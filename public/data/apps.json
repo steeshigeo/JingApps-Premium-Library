@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.storm-heezen.BoomIt_1797812250",
+    "app_name": "Boomit Party: Most Likely To",
+    "version": "2.9.1",
+    "min_ios": "15.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.storm-heezen.BoomIt_1797812250.jpg",
+    "updated_at": "2026-12-21"
+  },
+  {
     "id": "io.lonepalm.Retro_1797812228",
     "app_name": "Retro — Photos with Friends",
     "version": "133.0",
