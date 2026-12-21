@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.intsig.CamScannerLite_1797824865",
+    "app_name": "CamScanner - PDF Scanner App",
+    "version": "7.32.0",
+    "min_ios": "15.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "— Just log in and force close the app if the tweak doesn't work. Enjoy!\n— May not work on iOS 18 and 26\n— Some features are server-sided and cannot be unlocked",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.intsig.CamScannerLite_1797824865.jpg",
+    "updated_at": "2026-12-21"
+  },
+  {
     "id": "com.kingsoft.office.g.wpsoffice_1797824507",
     "app_name": "WPS Office-AI Doc, PDF, Sheet",
     "version": "26.12.1",
