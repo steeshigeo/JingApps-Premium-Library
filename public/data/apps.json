@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.gingerlabs.Notability_1797897352",
+    "app_name": "Notability: AI Notes \u0026 Study",
+    "version": "16.16.2",
+    "min_ios": "18.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.gingerlabs.Notability_1797897352.jpg",
+    "updated_at": "2026-12-22"
+  },
+  {
     "id": "com.elevateapp.elevate_1797897232",
     "app_name": "Elevate - Brain Training Games",
     "version": "5.271.0",
