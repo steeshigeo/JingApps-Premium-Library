@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.bitalyze.app_1797812154",
+    "app_name": "Bitalyze",
+    "version": "1.6.0",
+    "min_ios": "15.1",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.bitalyze.app_1797812154.jpg",
+    "updated_at": "2026-12-21"
+  },
+  {
     "id": "com.penguinbit.fastdownload_1797812124",
     "app_name": "fGet - File Manager \u0026 Browser",
     "version": "1.8.2",
