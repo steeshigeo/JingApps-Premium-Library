@@ -1,5 +1,19 @@
 [
   {
+    "id": "se.resenatverket.FlightRadar24-Free_1797836725",
+    "app_name": "Flightradar24 | Flight Tracker",
+    "version": "11.18.0",
+    "min_ios": "16.0",
+    "category": "Travel",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "— Just log in and force close the app if the tweak doesn't work. Enjoy!\n— Most Features are server-sided may cannot be accessed",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/se.resenatverket.FlightRadar24-Free_1797836725.jpg",
+    "updated_at": "2026-12-21"
+  },
+  {
     "id": "app.renovateai_1797833708",
     "app_name": "Renovate AI - Home Remodel App",
     "version": "5.9.0",
