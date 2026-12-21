@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.lappir.keto_1797846044",
+    "app_name": "Keto diet app－Low carb manager",
+    "version": "10.2",
+    "min_ios": "16.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 Btalantz",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.lappir.keto_1797846044.jpg",
+    "updated_at": "2026-12-21"
+  },
+  {
     "id": "com.iaftt.flightplusfree_1797845987",
     "app_name": "Flight Tracker +",
     "version": "8.9.0",
