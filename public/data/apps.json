@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ilovepdf.www_1797845909",
+    "app_name": "iLovePDF - PDF Editor \u0026 Scan",
+    "version": "4.5.0",
+    "min_ios": "18.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo \u0026 Btalantz",
+    "tweaker": "",
+    "note": "Log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ilovepdf.www_1797845909.jpg",
+    "updated_at": "2026-12-21"
+  },
+  {
     "id": "com.ahmetserdarkaradeniz.Phocus_1797840067",
     "app_name": "Phocus: DSLR Portrait Camera",
     "version": "3.6.4",
