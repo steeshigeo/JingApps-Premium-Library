@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.hushbook.hushbook.6U2CKDN54G_1797812194",
+    "app_name": "HushBook: Audiobook Read Along",
+    "version": "1.4.0",
+    "min_ios": "16.4",
+    "category": "Book",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.hushbook.hushbook.6U2CKDN54G_1797812194.jpg",
+    "updated_at": "2026-12-21"
+  },
+  {
     "id": "com.bitalyze.app_1797812154",
     "app_name": "Bitalyze",
     "version": "1.6.0",
