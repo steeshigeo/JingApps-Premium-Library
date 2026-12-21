@@ -1,5 +1,19 @@
 [
   {
+    "id": "pinterest_1797837493",
+    "app_name": "Pinterest",
+    "version": "14.47",
+    "min_ios": "16.0",
+    "category": "Lifestyle",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/pinterest_1797837493.jpg",
+    "updated_at": "2026-12-21"
+  },
+  {
     "id": "com.mycompany.acadai_1797837402",
     "app_name": "AcadAI: AI Tutor \u0026 Study App",
     "version": "1.2.012",
