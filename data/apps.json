@@ -1,5 +1,19 @@
 [
   {
+    "id": "tech.miidii.MDVinyl_1797971083",
+    "app_name": "MD Vinyl Music App",
+    "version": "3.11.5",
+    "min_ios": "16.4",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/tech.miidii.MDVinyl_1797971083.jpg",
+    "updated_at": "2026-12-23"
+  },
+  {
     "id": "com.ziikr.ios.notewise_1797971051",
     "app_name": "Notewise - AI Notes, PDF, Docs",
     "version": "4.2.14",
