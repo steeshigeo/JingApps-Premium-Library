@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.marchukevich.tripplanner_1797970780",
+    "app_name": "Travel App, Smart Trip Planner",
+    "version": "229",
+    "min_ios": "15.0",
+    "category": "Travel",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.marchukevich.tripplanner_1797970780.jpg",
+    "updated_at": "2026-12-23"
+  },
+  {
     "id": "com.getmimo.mimo_1797929352",
     "app_name": "Mimo: Learn Python Coding \u0026 AI",
     "version": "12.41.0",
