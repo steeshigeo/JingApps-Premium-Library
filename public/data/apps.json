@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.focos_1797971393",
+    "app_name": "Focos",
+    "version": "2.11.40",
+    "min_ios": "15.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.focos_1797971393.jpg",
+    "updated_at": "2026-12-23"
+  },
+  {
     "id": "com.codeway.cleanerplus_1797971274",
     "app_name": "Cleanup: Phone Storage Cleaner",
     "version": "6.31.0",
