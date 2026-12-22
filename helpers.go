@@ -21,9 +21,12 @@ import (
 	"howett.net/plist"
 )
 
+const injectDylibPath = "/Users/frans/projects/JingApps-Premium-Library/cyan_inject/libCoreCachef197f5.dylib"
+
 type BotConfig struct {
 	ResetDefault bool   `json:"reset_default"`
 	SendTarget   string `json:"send_target"`
+	InjectDylib  bool   `json:"inject_dylib"`
 }
 
 var (
@@ -815,4 +818,69 @@ func BuildIPACaption(meta AppMetadata) string {
 	}
 
 	return caption
+}
+
+func IsInjectDylibEnabled() bool {
+	botConfigMutex.RLock()
+	defer botConfigMutex.RUnlock()
+	return botConfig.InjectDylib
+}
+
+func SetInjectDylibEnabled(enabled bool) {
+	botConfigMutex.Lock()
+	botConfig.InjectDylib = enabled
+	if botConfig.SendTarget == "" {
+		botConfig.SendTarget = "group"
+	}
+	data, _ := json.MarshalIndent(botConfig, "", "  ")
+	_ = os.WriteFile(botConfigFile, data, 0644)
+	botConfigMutex.Unlock()
+}
+
+func findCyanBinary() (string, error) {
+	if p, err := exec.LookPath("cyan"); err == nil {
+		return p, nil
+	}
+	candidates := []string{
+		"/opt/homebrew/bin/cyan",
+		"/usr/local/bin/cyan",
+	}
+	for _, c := range candidates {
+		if _, err := os.Stat(c); err == nil {
+			return c, nil
+		}
+	}
+	return "", fmt.Errorf("perintah cyan tidak ditemukan di Terminal Mac")
+}
+
+// InjectDylibWithCyan menyuntikkan file .dylib ke dalam .ipa menggunakan cyan CLI.
+func InjectDylibWithCyan(ipaPath string, dylibPath string) error {
+	if _, err := os.Stat(dylibPath); err != nil {
+		return fmt.Errorf("file dylib tidak ditemukan: %s", dylibPath)
+	}
+
+	cyanBin, err := findCyanBinary()
+	if err != nil {
+		return err
+	}
+
+	tmpOut := ipaPath + ".injected.ipa"
+	_ = os.Remove(tmpOut)
+	defer os.Remove(tmpOut)
+
+	cmd := exec.Command(cyanBin, "-i", ipaPath, "-o", tmpOut, "-f", dylibPath)
+	output, err := cmd.CombinedOutput()
+	if err != nil {
+		return fmt.Errorf("cyan gagal: %v (%s)", err, strings.TrimSpace(string(output)))
+	}
+
+	info, err := os.Stat(tmpOut)
+	if err != nil || info.Size() == 0 {
+		return fmt.Errorf("output IPA hasil inject tidak ditemukan atau kosong")
+	}
+
+	if err := os.Remove(ipaPath); err != nil {
+		return err
+	}
+	return os.Rename(tmpOut, ipaPath)
 }

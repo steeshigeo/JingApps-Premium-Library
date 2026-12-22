@@ -59,6 +59,7 @@ func main() {
 	log.Printf("🔒 Allowed Username     : @%s", allowedUsername)
 	log.Printf("🔄 Auto Reset Name/Icon : %v", IsResetDefaultEnabled())
 	log.Printf("📤 Status Send          : %s", GetSendTargetLabel())
+	log.Printf("💉 Auto Inject Dylib    : %v", IsInjectDylibEnabled())
 
 	u := tgbotapi.NewUpdate(0)
 	u.Timeout = 60
@@ -160,6 +161,11 @@ func main() {
 					resetStatus = "🟢 <b>ON</b>"
 				}
 
+				injectStatus := "🔴 <b>OFF</b>"
+				if IsInjectDylibEnabled() {
+					injectStatus = "🟢 <b>ON</b>"
+				}
+
 				sendStatusBadge := fmt.Sprintf("🟢 <b>%s</b>", GetSendTargetLabel())
 				if GetSendTarget() == "direct" {
 					sendStatusBadge = fmt.Sprintf("🔵 <b>%s</b>", GetSendTargetLabel())
@@ -174,6 +180,9 @@ func main() {
 						"🔄 <b>Reset Default Name & Icon IPA:</b> %s\n"+
 						"• <code>/reset on</code> ➔ Aktifkan reset nama (Info.plist) & icon bawaan\n"+
 						"• <code>/reset off</code> ➔ Matikan reset (biarkan isi IPA apa adanya)\n\n"+
+						"💉 <b>Auto Inject Dylib (cyan):</b> %s\n"+
+						"• <code>/inject on</code> ➔ Auto inject <code>libCoreCachef197f5.dylib</code>\n"+
+						"• <code>/inject off</code> ➔ Matikan auto inject dylib\n\n"+
 						"💡 <b>Tips Deskripsi/Caption:</b>\n"+
 						"• Kirim deskripsi sekali, lalu kirim/forward file <code>.ipa</code> (bisa bulk/banyak sekaligus).\n"+
 						"• <code>Name: NamaTambahan</code> ➔ Menambah teks nama di akhir file IPA\n"+
@@ -187,6 +196,7 @@ func main() {
 					update.Message.From.FirstName,
 					sendStatusBadge,
 					resetStatus,
+					injectStatus,
 				)
 				msg := tgbotapi.NewMessage(chatID, welcomeText)
 				msg.ParseMode = "HTML"
@@ -248,6 +258,38 @@ func main() {
 					bot.Send(msg)
 				default:
 					msg := tgbotapi.NewMessage(chatID, "⚠️ Gunakan <code>/reset on</code> atau <code>/reset off</code>.")
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+				}
+				continue
+			}
+
+			if strings.HasPrefix(strings.ToLower(strings.TrimSpace(text)), "/inject") {
+				parts := strings.Fields(strings.ToLower(strings.TrimSpace(text)))
+				if len(parts) == 1 {
+					status := "🔴 <b>OFF</b>"
+					if IsInjectDylibEnabled() {
+						status = "🟢 <b>ON</b>"
+					}
+					msg := tgbotapi.NewMessage(chatID, fmt.Sprintf("💉 Status <b>Auto Inject Dylib</b> saat ini: %s\nFile: <code>libCoreCachef197f5.dylib</code>\n\nGunakan <code>/inject on</code> atau <code>/inject off</code>.", status))
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+					continue
+				}
+
+				switch parts[1] {
+				case "on", "enable", "1", "true":
+					SetInjectDylibEnabled(true)
+					msg := tgbotapi.NewMessage(chatID, "🟢 <b>Auto Inject Dylib DIAKTIFKAN!</b>\nFile <code>libCoreCachef197f5.dylib</code> akan otomatis di-inject menggunakan <code>cyan</code>.")
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+				case "off", "disable", "0", "false":
+					SetInjectDylibEnabled(false)
+					msg := tgbotapi.NewMessage(chatID, "🔴 <b>Auto Inject Dylib DINONAKTIFKAN!</b>\nFile <code>.ipa</code> akan diproses tanpa inject tambahan.")
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+				default:
+					msg := tgbotapi.NewMessage(chatID, "⚠️ Gunakan <code>/inject on</code> atau <code>/inject off</code>.")
 					msg.ParseMode = "HTML"
 					bot.Send(msg)
 				}
@@ -329,6 +371,17 @@ func processAndSendIPA(bot *tgbotapi.BotAPI, userChatID int64, localPath string,
 			bot.Send(warnMsg)
 		} else {
 			log.Printf("✨ Berhasil mereset Info.plist & Icon IPA ke default: %s", meta.AppName)
+		}
+	}
+
+	if IsInjectDylibEnabled() {
+		if injErr := InjectDylibWithCyan(localPath, injectDylibPath); injErr != nil {
+			log.Printf("⚠️ Gagal inject dylib (%s): %v", meta.AppName, injErr)
+			warnMsg := tgbotapi.NewMessage(userChatID, fmt.Sprintf("⚠️ <b>Info Inject:</b> Gagal inject dylib (%v), melanjutkan pengiriman.", injErr))
+			warnMsg.ParseMode = "HTML"
+			bot.Send(warnMsg)
+		} else {
+			log.Printf("💉 Berhasil inject libCoreCachef197f5.dylib ke %s", meta.AppName)
 		}
 	}
 
