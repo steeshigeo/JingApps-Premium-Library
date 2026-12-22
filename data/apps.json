@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ssinc.Rovelist_1797970861",
+    "app_name": "Habit Tracker: Rovelist",
+    "version": "3.0.1",
+    "min_ios": "18.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ssinc.Rovelist_1797970861.jpg",
+    "updated_at": "2026-12-23"
+  },
+  {
     "id": "de.firatcan.Song-Infos_1797970848",
     "app_name": "Song Infos - your music stats",
     "version": "1.46.0",
