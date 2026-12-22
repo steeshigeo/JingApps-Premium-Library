@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.miniclip.8ballpoolmult_1797972925",
+    "app_name": "8 Ball Pool™",
+    "version": "56.30.0",
+    "min_ios": "15.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo \u0026 qasm",
+    "tweaker": "",
+    "note": "Hack Features\n- Auto-play\n- Control auto-play speed\n- Control auto-play power\n- Smart, error-free lines 127\n- Hide hacks while recording\n- And much more...\n\nNotes:\n- Do not change your bundle ID to 2 billion on your device because it requires an update.\n- Login with Facebook works with no problems.\n- After authenticating your account, force close and reopen the game.\n- Warning: JingApps is not responsible for bans. Use at your own risk.",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.miniclip.8ballpoolmult_1797972925.jpg",
+    "updated_at": "2026-12-23"
+  },
+  {
     "id": "co.visualsupply.cam_1797971448",
     "app_name": "VSCO: Photo \u0026 Video Editor",
     "version": "464.0.2",
