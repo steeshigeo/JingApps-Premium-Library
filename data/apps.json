@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.agent.super.extension.safari_1797928701",
+    "app_name": "Super Agent for Safari",
+    "version": "4.7.13",
+    "min_ios": "17",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.agent.super.extension.safari_1797928701.jpg",
+    "updated_at": "2026-12-22"
+  },
+  {
     "id": "jp.naver.linecamera_1797928691",
     "app_name": "LINE Camera - Photo editor",
     "version": "18.7.5",
