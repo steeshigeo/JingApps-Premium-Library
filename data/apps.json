@@ -1,5 +1,19 @@
 [
   {
+    "id": "de.firatcan.Song-Infos_1797970848",
+    "app_name": "Song Infos - your music stats",
+    "version": "1.46.0",
+    "min_ios": "26.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/de.firatcan.Song-Infos_1797970848.jpg",
+    "updated_at": "2026-12-23"
+  },
+  {
     "id": "hltek.YaoYao_1797970833",
     "app_name": "YaoYao - Jump Rope",
     "version": "26.12.20",
