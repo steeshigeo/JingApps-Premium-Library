@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.readdle.PDFExpert5_1798020784",
+    "app_name": "PDF Expert: Editor \u0026 Reader",
+    "version": "7.26.6",
+    "min_ios": "16.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.readdle.PDFExpert5_1798020784.jpg",
+    "updated_at": "2026-12-23"
+  },
+  {
     "id": "com.leomehlig.today_1798020703",
     "app_name": "Structured: Daily Planner Todo",
     "version": "5.0.3",
