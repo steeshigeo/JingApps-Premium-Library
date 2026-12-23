@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.meitu.wink_1797999517",
+    "app_name": "Wink: Video Enhancer \u0026 Editor",
+    "version": "3.15.0",
+    "min_ios": "10.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "VIP unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.meitu.wink_1797999517.jpg",
+    "updated_at": "2026-12-23"
+  },
+  {
     "id": "com.damtechdesigns.wa.story_1797996472",
     "app_name": "PureStatus: ByeBye Blur Status",
     "version": "2026.13",
