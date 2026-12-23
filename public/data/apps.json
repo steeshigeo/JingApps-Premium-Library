@@ -1,5 +1,19 @@
 [
   {
+    "id": "co.airapps.waterreminder_1798056770",
+    "app_name": "Water Air: Water Tracker",
+    "version": "2026.12.3",
+    "min_ios": "17.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/co.airapps.waterreminder_1798056770.jpg",
+    "updated_at": "2026-12-24"
+  },
+  {
     "id": "com.nixwang.decision_1798056730",
     "app_name": "Tiny Decisions: Spin Wheel",
     "version": "26.17",
