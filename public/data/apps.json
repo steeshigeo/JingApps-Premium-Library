@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.nixwang.decision_1798056730",
+    "app_name": "Tiny Decisions: Spin Wheel",
+    "version": "26.17",
+    "min_ios": "17.0",
+    "category": "Entertainment",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.nixwang.decision_1798056730.jpg",
+    "updated_at": "2026-12-24"
+  },
+  {
     "id": "co.airapps.dictionary_1798056648",
     "app_name": "Dictionary Air - English Vocab",
     "version": "2026.12.3",
