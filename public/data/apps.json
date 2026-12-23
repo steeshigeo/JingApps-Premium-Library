@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.huami.mloc_1797995757",
+    "app_name": "MLoc",
+    "version": "1.4",
+    "min_ios": "26.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "MLoc Virtual Location",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "MLoc Virtual Location 1.4 — Virtual location tool for iOS (iOS 26.0 – 27.3).\n- Requires a paid certificate (does not support ID signing or LiveContainer)\n- Virtual location only works when activated through the floating window\n- Based on CVE-2026-114015 (MITM injection of device location)\n- Both isSimulatedBySoftware and isProducedByAccessory are false, so it will not be detected as simulated location\n- Upstream project: wloc-ios\n\n- Credits:\n— huami huamidev\n— mloc https://github.com/huami1314/mloc",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.huami.mloc_1797995757.jpg",
+    "updated_at": "2026-12-23"
+  },
+  {
     "id": "com.huami.mloc_1797994553",
     "app_name": "MLoc",
     "version": "1.4",
