@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.aiti.FitnessOnline_1798016333",
+    "app_name": "Fitness App: Gym Workout Plan",
+    "version": "1.35.0",
+    "min_ios": "15.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.aiti.FitnessOnline_1798016333.jpg",
+    "updated_at": "2026-12-23"
+  },
+  {
     "id": "com.pinguo.msgAries_1798000001",
     "app_name": "Blurrr-Music video editor",
     "version": "2.3.57",
