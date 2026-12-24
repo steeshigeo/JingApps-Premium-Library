@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.h3d2.1998cam_1798117331",
+    "app_name": "1998 Cam - Vintage Camera",
+    "version": "2.4.7",
+    "min_ios": "10.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.h3d2.1998cam_1798117331.jpg",
+    "updated_at": "2026-12-24"
+  },
+  {
     "id": "com.zijayrate.analogcam_1798117197",
     "app_name": "OldRoll - Vintage Film Camera",
     "version": "9.1.1",
