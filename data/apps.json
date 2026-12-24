@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.sensemobile.action_1798117077",
+    "app_name": "咔皮Action",
+    "version": "4.52.0",
+    "min_ios": "10.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.sensemobile.action_1798117077.jpg",
+    "updated_at": "2026-12-24"
+  },
+  {
     "id": "com.yengshine.proccd_1798117000",
     "app_name": "ProCCD - Digital Film Camera",
     "version": "7.4",
