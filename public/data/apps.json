@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.auramarker.varlens_1798116678",
+    "app_name": "Varlens - DSLR in Phone",
+    "version": "8.6.1",
+    "min_ios": "10.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.auramarker.varlens_1798116678.jpg",
+    "updated_at": "2026-12-24"
+  },
+  {
     "id": "com.agiletortoise.Drafts5_1798116499",
     "app_name": "Drafts",
     "version": "56.0.3",
