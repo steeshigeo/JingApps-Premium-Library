@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.tickettothemoon.video.persona_1798117596",
+    "app_name": "Persona: Beauty Camera",
+    "version": "10.17.6",
+    "min_ios": "10.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.tickettothemoon.video.persona_1798117596.jpg",
+    "updated_at": "2026-12-24"
+  },
+  {
     "id": "com.YunFang.PhotoGrid_1798117459",
     "app_name": "PhotoGrid: Video Collage Maker",
     "version": "9.3.66",
