@@ -1,5 +1,19 @@
 [
   {
+    "id": "app.uplens_1798242656",
+    "app_name": "Uplens: Photo \u0026 Video Editor",
+    "version": "4.5.2",
+    "min_ios": "16.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/app.uplens_1798242656.jpg",
+    "updated_at": "2026-12-26"
+  },
+  {
     "id": "com.wallpaperscraft.wallpapers_1798242529",
     "app_name": "Wallcraft – Wallpapers, live",
     "version": "3.45",
