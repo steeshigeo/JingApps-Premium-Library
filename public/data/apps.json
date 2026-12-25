@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.weather.overdrop_1798242820",
+    "app_name": "Overdrop - Weather \u0026 Widgets",
+    "version": "2.6.3",
+    "min_ios": "16.6",
+    "category": "Weather",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.weather.overdrop_1798242820.jpg",
+    "updated_at": "2026-12-26"
+  },
+  {
     "id": "app.uplens_1798242656",
     "app_name": "Uplens: Photo \u0026 Video Editor",
     "version": "4.5.2",
