@@ -1,5 +1,19 @@
 [
   {
+    "id": "es.socialpoint.dragoncity_1798246300",
+    "app_name": "Dragon City",
+    "version": "26.17.2",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- God Mode\n- OHK",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/es.socialpoint.dragoncity_1798246300.jpg",
+    "updated_at": "2026-12-26"
+  },
+  {
     "id": "com.superplaystudios.dicedreams_1798246124",
     "app_name": "Dice Dreams™",
     "version": "1.117.1",
