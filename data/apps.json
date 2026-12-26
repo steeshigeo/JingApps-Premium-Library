@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.SoltyGames.EliteAutoBrasil_1798245035",
+    "app_name": "Elite Auto Brasil",
+    "version": "1.9",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Add 10,000,000 → tap then browse shop, money should change",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.SoltyGames.EliteAutoBrasil_1798245035.jpg",
+    "updated_at": "2026-12-26"
+  },
+  {
     "id": "com.weather.overdrop_1798242820",
     "app_name": "Overdrop - Weather \u0026 Widgets",
     "version": "2.6.3",
