@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.superplaystudios.dicedreams_1798246124",
+    "app_name": "Dice Dreams™",
+    "version": "1.117.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Unlimited Coins (afford regardless of if you have enough)\n- Unlimited Rolls",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.superplaystudios.dicedreams_1798246124.jpg",
+    "updated_at": "2026-12-26"
+  },
+  {
     "id": "com.mobile-softing.coinmaster_1798245927",
     "app_name": "Coin Master",
     "version": "3.5.2830",
