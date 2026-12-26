@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.monkeyibrowstudios.worldsoccerchamps_1798245798",
+    "app_name": "World Soccer Champs",
+    "version": "2026.15",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Free iAP\n- Bux Modifier",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.monkeyibrowstudios.worldsoccerchamps_1798245798.jpg",
+    "updated_at": "2026-12-26"
+  },
+  {
     "id": "games.onebutton.golfbattle_1798245541",
     "app_name": "Golf Battle",
     "version": "2.27.0",
