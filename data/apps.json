@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.playrix.gardenscapes-sweethome_1798246972",
+    "app_name": "Homescapes",
+    "version": "9.4.100",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Infinite Moves → never run out during levels\n- Infinite Boosters → power-ups always available\n- Infinite Lives → play without waiting for energy recovery\n- Unlock Season Pass (Go click the purchase button. It’ll look like nothing happened. Leave season pass area. And go back. It’ll show unlocked. And be saved that way) → access premium seasonal content",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.playrix.gardenscapes-sweethome_1798246972.jpg",
+    "updated_at": "2026-12-26"
+  },
+  {
     "id": "es.socialpoint.dragoncity_1798246300",
     "app_name": "Dragon City",
     "version": "26.17.2",
