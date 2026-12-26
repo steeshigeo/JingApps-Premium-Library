@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.treemengames.pakoforever_1798247202",
+    "app_name": "PAKO Forever",
+    "version": "1.2.5",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Never Die → keeps your car in the chase longer\n- Unlocked Everything → access to the game’s locked content\n- No ADS → play without advertising interruptions",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.treemengames.pakoforever_1798247202.jpg",
+    "updated_at": "2026-12-26"
+  },
+  {
     "id": "com.mfoworks.resto-sprite-kit_1798247146",
     "app_name": "Doner Days",
     "version": "1.8.1",
