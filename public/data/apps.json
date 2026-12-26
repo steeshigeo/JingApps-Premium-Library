@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.meitu.mtxx_1798248190",
+    "app_name": "Meitu: Photo \u0026 Video Editor",
+    "version": "12.26.6",
+    "min_ios": "10.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "— Log in and force close the app if the tweak doesn’t work. Enjoy!\n— Mandatory when signing enable remove mobile provision or remove provisioning option to avoid crash",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.meitu.mtxx_1798248190.jpg",
+    "updated_at": "2026-12-26"
+  },
+  {
     "id": "com.imendon.rizacam_1798247957",
     "app_name": "日杂相机",
     "version": "2.0.9",
