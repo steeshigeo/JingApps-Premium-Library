@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.mfoworks.resto-sprite-kit_1798247146",
+    "app_name": "Doner Days",
+    "version": "1.8.1",
+    "min_ios": "10.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Unlimited Cash → spend freely to expand and upgrade your shop",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.mfoworks.resto-sprite-kit_1798247146.jpg",
+    "updated_at": "2026-12-26"
+  },
+  {
     "id": "com.playrix.gardenscapes-sweethome_1798246972",
     "app_name": "Homescapes",
     "version": "9.4.100",
