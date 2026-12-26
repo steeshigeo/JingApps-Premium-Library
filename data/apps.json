@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.imendon.rizacam_1798247957",
+    "app_name": "日杂相机",
+    "version": "2.0.9",
+    "min_ios": "10.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.imendon.rizacam_1798247957.jpg",
+    "updated_at": "2026-12-26"
+  },
+  {
     "id": "br.com.tapps.vloggergoviral_1798247332",
     "app_name": "Vlogger Go Viral",
     "version": "2.43.89",
