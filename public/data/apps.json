@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.oxvgames.paperblaze_1798245224",
+    "app_name": "Paper Blaze",
+    "version": "0.2.1",
+    "min_ios": "10.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Hack Features\n- Add Currency → adds in-game currency to your balance\n- Dev Menu → opens developer options\n- Finish Builds \u0026 Repairs → completes construction and repair work without waiting\n- Unlimited Storage → removes the storage limit",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.oxvgames.paperblaze_1798245224.jpg",
+    "updated_at": "2026-12-26"
+  },
+  {
     "id": "com.SoltyGames.EliteAutoBrasil_1798245035",
     "app_name": "Elite Auto Brasil",
     "version": "1.9",
