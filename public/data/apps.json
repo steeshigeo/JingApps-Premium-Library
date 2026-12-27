@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.playrix.township-ios_1798351462",
+    "app_name": "Township",
+    "version": "41.1.0",
+    "min_ios": "13.0",
+    "category": "Games",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo \u0026 iOSGods team",
+    "tweaker": "",
+    "note": "Hack Features\n- Freeze Currencies (Coins, Cash, Gems, etc will not decrease when used) → spend freely without losing your balance\n\nThis app also comes with iGameGod, giving you access to Auto Touch to automate repetitive tasks, App Speed Manager for adjustable gameplay speed, Memory Engine value editing, and more powerful iOS game tools.",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.playrix.township-ios_1798351462.jpg",
+    "updated_at": "2026-12-27"
+  },
+  {
     "id": "com.mobile.legends_1798349453",
     "app_name": "Mobile Legends: Bang Bang",
     "version": "2.2.38",
