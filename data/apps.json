@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.phoenix.video_1798340717",
+    "app_name": "红果短剧 - 好内容多品类随心看",
+    "version": "7.5.1",
+    "min_ios": "10.0",
+    "category": "Entertainment",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.phoenix.video_1798340717.jpg",
+    "updated_at": "2026-12-27"
+  },
+  {
     "id": "com.suwen.DeviceInfo_1798340427",
     "app_name": "CPU Dasher Mobile Master Tools",
     "version": "3.0.1",
