@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.ydgn.dokacamera_1798340409",
+    "app_name": "Doka Cam",
+    "version": "2.0.0",
+    "min_ios": "10.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.ydgn.dokacamera_1798340409.jpg",
+    "updated_at": "2026-12-27"
+  },
+  {
     "id": "com.wangrui.panostorypro_1798340330",
     "app_name": "Panostory Pro: Collage Maker",
     "version": "3.9.15",
