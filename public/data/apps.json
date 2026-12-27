@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.bitsmedia.muslimpro_1798342019",
+    "app_name": "Muslim Pro: Quran \u0026 Athan",
+    "version": "17.12",
+    "min_ios": "15.0",
+    "category": "Reference",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.bitsmedia.muslimpro_1798342019.jpg",
+    "updated_at": "2026-12-27"
+  },
+  {
     "id": "com.xiaoming.calculator_1798341343",
     "app_name": "Calculator - MingCalc",
     "version": "4.0",
