@@ -1,5 +1,19 @@
 [
   {
+    "id": "in.muditbhargava.LookUp_1798337849",
+    "app_name": "LookUp: English Dictionary App",
+    "version": "13.1.2",
+    "min_ios": "26.0",
+    "category": "Reference",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/in.muditbhargava.LookUp_1798337849.jpg",
+    "updated_at": "2026-12-27"
+  },
+  {
     "id": "com.chromanoir.Zeit_1798337764",
     "app_name": "Halide Mark III - Pro Camera",
     "version": "3.5.2",
