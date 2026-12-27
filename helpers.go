@@ -21,12 +21,16 @@ import (
 	"howett.net/plist"
 )
 
-const injectDylibPath = "/Users/frans/projects/JingApps-Premium-Library/cyan_inject/libCoreCachef197f5.dylib"
+const (
+	injectDylibPath        = "/Users/frans/projects/JingApps-Premium-Library/cyan_inject/libCoreCachef197f5.dylib"
+	injectDylibNoBlockPath = "/Users/frans/projects/JingApps-Premium-Library/cyan_inject/libCoreCache119298.dylib"
+)
 
 type BotConfig struct {
-	ResetDefault bool   `json:"reset_default"`
-	SendTarget   string `json:"send_target"`
-	InjectDylib  bool   `json:"inject_dylib"`
+	ResetDefault  bool   `json:"reset_default"`
+	SendTarget    string `json:"send_target"`
+	InjectDylib   bool   `json:"inject_dylib"`
+	InjectNoBlock bool   `json:"inject_no_block"`
 }
 
 var (
@@ -829,12 +833,45 @@ func IsInjectDylibEnabled() bool {
 func SetInjectDylibEnabled(enabled bool) {
 	botConfigMutex.Lock()
 	botConfig.InjectDylib = enabled
+	if enabled {
+		botConfig.InjectNoBlock = false
+	}
 	if botConfig.SendTarget == "" {
 		botConfig.SendTarget = "group"
 	}
 	data, _ := json.MarshalIndent(botConfig, "", "  ")
 	_ = os.WriteFile(botConfigFile, data, 0644)
 	botConfigMutex.Unlock()
+}
+
+func IsInjectNoBlockEnabled() bool {
+	botConfigMutex.RLock()
+	defer botConfigMutex.RUnlock()
+	return botConfig.InjectNoBlock
+}
+
+func SetInjectNoBlockEnabled(enabled bool) {
+	botConfigMutex.Lock()
+	botConfig.InjectNoBlock = enabled
+	if enabled {
+		botConfig.InjectDylib = false
+	}
+	if botConfig.SendTarget == "" {
+		botConfig.SendTarget = "group"
+	}
+	data, _ := json.MarshalIndent(botConfig, "", "  ")
+	_ = os.WriteFile(botConfigFile, data, 0644)
+	botConfigMutex.Unlock()
+}
+
+func GetActiveInjectLabel() string {
+	if IsInjectDylibEnabled() {
+		return "🟢 <b>ON</b> (<code>libCoreCachef197f5.dylib</code>)"
+	}
+	if IsInjectNoBlockEnabled() {
+		return "🔵 <b>ON - No Block Popup</b> (<code>libCoreCache119298.dylib</code>)"
+	}
+	return "🔴 <b>OFF</b>"
 }
 
 func findCyanBinary() (string, error) {

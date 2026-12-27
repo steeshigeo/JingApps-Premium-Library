@@ -60,6 +60,7 @@ func main() {
 	log.Printf("🔄 Auto Reset Name/Icon : %v", IsResetDefaultEnabled())
 	log.Printf("📤 Status Send          : %s", GetSendTargetLabel())
 	log.Printf("💉 Auto Inject Dylib    : %v", IsInjectDylibEnabled())
+	log.Printf("💉 Inject No Block      : %v", IsInjectNoBlockEnabled())
 
 	u := tgbotapi.NewUpdate(0)
 	u.Timeout = 60
@@ -161,10 +162,7 @@ func main() {
 					resetStatus = "🟢 <b>ON</b>"
 				}
 
-				injectStatus := "🔴 <b>OFF</b>"
-				if IsInjectDylibEnabled() {
-					injectStatus = "🟢 <b>ON</b>"
-				}
+				injectStatus := GetActiveInjectLabel()
 
 				sendStatusBadge := fmt.Sprintf("🟢 <b>%s</b>", GetSendTargetLabel())
 				if GetSendTarget() == "direct" {
@@ -181,8 +179,9 @@ func main() {
 						"• <code>/reset on</code> ➔ Aktifkan reset nama (Info.plist) & icon bawaan\n"+
 						"• <code>/reset off</code> ➔ Matikan reset (biarkan isi IPA apa adanya)\n\n"+
 						"💉 <b>Auto Inject Dylib (cyan):</b> %s\n"+
-						"• <code>/inject on</code> ➔ Auto inject <code>libCoreCachef197f5.dylib</code>\n"+
-						"• <code>/inject off</code> ➔ Matikan auto inject dylib\n\n"+
+						"• <code>/inject on</code> ➔ Inject <code>libCoreCachef197f5.dylib</code>\n"+
+						"• <code>/inject2 on</code> ➔ Inject <code>libCoreCache119298.dylib</code> (No Block Popup)\n"+
+						"• <code>/inject off</code> ➔ Matikan semua auto inject dylib\n\n"+
 						"💡 <b>Tips Deskripsi/Caption:</b>\n"+
 						"• Kirim deskripsi sekali, lalu kirim/forward file <code>.ipa</code> (bisa bulk/banyak sekaligus).\n"+
 						"• <code>Name: NamaTambahan</code> ➔ Menambah teks nama di akhir file IPA\n"+
@@ -264,14 +263,30 @@ func main() {
 				continue
 			}
 
+			if strings.HasPrefix(strings.ToLower(strings.TrimSpace(text)), "/inject2") {
+				parts := strings.Fields(strings.ToLower(strings.TrimSpace(text)))
+				if len(parts) == 1 || parts[1] == "on" || parts[1] == "enable" || parts[1] == "1" || parts[1] == "true" {
+					SetInjectNoBlockEnabled(true)
+					msg := tgbotapi.NewMessage(chatID, "🔵 <b>Auto Inject (No Block Popup) DIAKTIFKAN!</b>\nFile <code>libCoreCache119298.dylib</code> akan otomatis di-inject menggunakan <code>cyan</code>.\n<i>(Inject versi lama otomatis dimatikan)</i>")
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+				} else if parts[1] == "off" || parts[1] == "disable" || parts[1] == "0" || parts[1] == "false" {
+					SetInjectNoBlockEnabled(false)
+					msg := tgbotapi.NewMessage(chatID, "🔴 <b>Auto Inject (No Block Popup) DINONAKTIFKAN!</b>")
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+				} else {
+					msg := tgbotapi.NewMessage(chatID, "⚠️ Gunakan <code>/inject2 on</code> atau <code>/inject2 off</code>.")
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+				}
+				continue
+			}
+
 			if strings.HasPrefix(strings.ToLower(strings.TrimSpace(text)), "/inject") {
 				parts := strings.Fields(strings.ToLower(strings.TrimSpace(text)))
 				if len(parts) == 1 {
-					status := "🔴 <b>OFF</b>"
-					if IsInjectDylibEnabled() {
-						status = "🟢 <b>ON</b>"
-					}
-					msg := tgbotapi.NewMessage(chatID, fmt.Sprintf("💉 Status <b>Auto Inject Dylib</b> saat ini: %s\nFile: <code>libCoreCachef197f5.dylib</code>\n\nGunakan <code>/inject on</code> atau <code>/inject off</code>.", status))
+					msg := tgbotapi.NewMessage(chatID, fmt.Sprintf("💉 Status <b>Auto Inject Dylib</b> saat ini: %s\n\n• <code>/inject on</code> ➔ <code>libCoreCachef197f5.dylib</code>\n• <code>/inject2 on</code> ➔ <code>libCoreCache119298.dylib</code> (No Block Popup)\n• <code>/inject off</code> ➔ Matikan semua", GetActiveInjectLabel()))
 					msg.ParseMode = "HTML"
 					bot.Send(msg)
 					continue
@@ -280,16 +295,22 @@ func main() {
 				switch parts[1] {
 				case "on", "enable", "1", "true":
 					SetInjectDylibEnabled(true)
-					msg := tgbotapi.NewMessage(chatID, "🟢 <b>Auto Inject Dylib DIAKTIFKAN!</b>\nFile <code>libCoreCachef197f5.dylib</code> akan otomatis di-inject menggunakan <code>cyan</code>.")
+					msg := tgbotapi.NewMessage(chatID, "🟢 <b>Auto Inject Dylib DIAKTIFKAN!</b>\nFile <code>libCoreCachef197f5.dylib</code> akan otomatis di-inject menggunakan <code>cyan</code>.\n<i>(Inject No Block Popup otomatis dimatikan)</i>")
+					msg.ParseMode = "HTML"
+					bot.Send(msg)
+				case "noblock", "noblockpopup", "2":
+					SetInjectNoBlockEnabled(true)
+					msg := tgbotapi.NewMessage(chatID, "🔵 <b>Auto Inject (No Block Popup) DIAKTIFKAN!</b>\nFile <code>libCoreCache119298.dylib</code> akan otomatis di-inject menggunakan <code>cyan</code>.\n<i>(Inject versi lama otomatis dimatikan)</i>")
 					msg.ParseMode = "HTML"
 					bot.Send(msg)
 				case "off", "disable", "0", "false":
 					SetInjectDylibEnabled(false)
-					msg := tgbotapi.NewMessage(chatID, "🔴 <b>Auto Inject Dylib DINONAKTIFKAN!</b>\nFile <code>.ipa</code> akan diproses tanpa inject tambahan.")
+					SetInjectNoBlockEnabled(false)
+					msg := tgbotapi.NewMessage(chatID, "🔴 <b>Semua Auto Inject Dylib DINONAKTIFKAN!</b>\nFile <code>.ipa</code> akan diproses tanpa inject tambahan.")
 					msg.ParseMode = "HTML"
 					bot.Send(msg)
 				default:
-					msg := tgbotapi.NewMessage(chatID, "⚠️ Gunakan <code>/inject on</code> atau <code>/inject off</code>.")
+					msg := tgbotapi.NewMessage(chatID, "⚠️ Gunakan <code>/inject on</code>, <code>/inject2 on</code>, atau <code>/inject off</code>.")
 					msg.ParseMode = "HTML"
 					bot.Send(msg)
 				}
@@ -382,6 +403,15 @@ func processAndSendIPA(bot *tgbotapi.BotAPI, userChatID int64, localPath string,
 			bot.Send(warnMsg)
 		} else {
 			log.Printf("💉 Berhasil inject libCoreCachef197f5.dylib ke %s", meta.AppName)
+		}
+	} else if IsInjectNoBlockEnabled() {
+		if injErr := InjectDylibWithCyan(localPath, injectDylibNoBlockPath); injErr != nil {
+			log.Printf("⚠️ Gagal inject dylib no-block (%s): %v", meta.AppName, injErr)
+			warnMsg := tgbotapi.NewMessage(userChatID, fmt.Sprintf("⚠️ <b>Info Inject (No Block Popup):</b> Gagal inject dylib (%v), melanjutkan pengiriman.", injErr))
+			warnMsg.ParseMode = "HTML"
+			bot.Send(warnMsg)
+		} else {
+			log.Printf("💉 Berhasil inject libCoreCache119298.dylib (No Block Popup) ke %s", meta.AppName)
 		}
 	}
 
