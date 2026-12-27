@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.xiaoming.calculator_1798341343",
+    "app_name": "Calculator - MingCalc",
+    "version": "4.0",
+    "min_ios": "13.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.xiaoming.calculator_1798341343.jpg",
+    "updated_at": "2026-12-27"
+  },
+  {
     "id": "dazz.camera.vintagecamera_1798341325",
     "app_name": "Dazz Cam - Vintage Camera",
     "version": "2.18.2",
