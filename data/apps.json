@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.dragon.read_1798340980",
+    "app_name": "番茄小说 - 热门短剧全本小说电子书阅读器",
+    "version": "7.5.1",
+    "min_ios": "10.0",
+    "category": "Book",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.dragon.read_1798340980.jpg",
+    "updated_at": "2026-12-27"
+  },
+  {
     "id": "com.phoenix.video_1798340717",
     "app_name": "红果短剧 - 好内容多品类随心看",
     "version": "7.5.1",
