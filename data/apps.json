@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.jiangjia.gif_1798341256",
+    "app_name": "快手",
+    "version": "14.11.40",
+    "min_ios": "10.0",
+    "category": "Entertainment",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.jiangjia.gif_1798341256.jpg",
+    "updated_at": "2026-12-27"
+  },
+  {
     "id": "com.mac.utility.media.hub_1798341065",
     "app_name": "VidHub -Video Library \u0026 Player",
     "version": "3.1.5",
