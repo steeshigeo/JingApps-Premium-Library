@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.tranzmate.tranzmate1_1798424596",
+    "app_name": "Moovit: Bus \u0026 Transit Tracker",
+    "version": "5.208.0",
+    "min_ios": "15.0",
+    "category": "Navigation",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.tranzmate.tranzmate1_1798424596.jpg",
+    "updated_at": "2026-12-28"
+  },
+  {
     "id": "co.bazaart.app_1798424517",
     "app_name": "Bazaart AI Photo Editor Design",
     "version": "27.1.3",
