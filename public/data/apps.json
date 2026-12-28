@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.solveit.lut-studio_1798424800",
+    "app_name": "LUT Studio: Color Grading App",
+    "version": "4.1.8",
+    "min_ios": "17.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.solveit.lut-studio_1798424800.jpg",
+    "updated_at": "2026-12-28"
+  },
+  {
     "id": "com.lyftaios_1798424669",
     "app_name": "Lyfta: Gym \u0026 Workout Tracker",
     "version": "1.179",
