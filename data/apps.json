@@ -1,5 +1,19 @@
 [
   {
+    "id": "co.bazaart.app_1798424517",
+    "app_name": "Bazaart AI Photo Editor Design",
+    "version": "27.1.3",
+    "min_ios": "18.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/co.bazaart.app_1798424517.jpg",
+    "updated_at": "2026-12-28"
+  },
+  {
     "id": "com.playrix.township-ios_1798351462",
     "app_name": "Township",
     "version": "41.1.0",
