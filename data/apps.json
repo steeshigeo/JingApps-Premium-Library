@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.bravolol.bravoLang.chineseDictionary_1798429142",
+    "app_name": "Dictionary \u0026 Translator",
+    "version": "36.9",
+    "min_ios": "15.0",
+    "category": "Education",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.bravolol.bravoLang.chineseDictionary_1798429142.jpg",
+    "updated_at": "2026-12-28"
+  },
+  {
     "id": "com.solveit.lut-studio_1798424800",
     "app_name": "LUT Studio: Color Grading App",
     "version": "4.1.8",
