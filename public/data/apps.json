@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.talltze.glassking_1798538686",
+    "app_name": "玻璃大王",
+    "version": "1.2.1",
+    "min_ios": "10.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.talltze.glassking_1798538686.jpg",
+    "updated_at": "2026-12-29"
+  },
+  {
     "id": "ws.stash.app_1798538682",
     "app_name": "Stash - Rule Based Proxy",
     "version": "5.2.0",
