@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.myfitnesspal.mfp_1798538039",
+    "app_name": "MyFitnessPal: Calorie Counter",
+    "version": "26.51.0",
+    "min_ios": "18.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.myfitnesspal.mfp_1798538039.jpg",
+    "updated_at": "2026-12-29"
+  },
+  {
     "id": "com.andyworks.streaks_1798537973",
     "app_name": "(Not Boring) Habits",
     "version": "3.40",
