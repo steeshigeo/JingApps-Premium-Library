@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.qima.finance_1798552350",
+    "app_name": "QIMA | قيمة - إشارات التداول",
+    "version": "1.7.90",
+    "min_ios": "15.0",
+    "category": "Finance",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.qima.finance_1798552350.jpg",
+    "updated_at": "2026-12-29"
+  },
+  {
     "id": "com.circular.pixels_1798552305",
     "app_name": "Pixelcut: AI Photo \u0026 Video",
     "version": "0.47.5",
