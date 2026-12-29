@@ -1,5 +1,19 @@
 [
   {
+    "id": "co.airapps.dictionary_1798538168",
+    "app_name": "Dictionary Air - English Vocab",
+    "version": "2026.12.4",
+    "min_ios": "17.0",
+    "category": "Reference",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/co.airapps.dictionary_1798538168.jpg",
+    "updated_at": "2026-12-29"
+  },
+  {
     "id": "com.mangacrush.ios_1798538143",
     "app_name": "Tachimanga",
     "version": "5.7",
