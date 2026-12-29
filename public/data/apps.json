@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.bpmhealth.boostfitness_1798587284",
+    "app_name": "Boostcamp: Workout Tracker",
+    "version": "275",
+    "min_ios": "15.1",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.bpmhealth.boostfitness_1798587284.jpg",
+    "updated_at": "2026-12-30"
+  },
+  {
     "id": "com.offlinemusic_1798587248",
     "app_name": "Offline Music Player",
     "version": "4.0.4",
