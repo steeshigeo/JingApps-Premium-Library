@@ -1,5 +1,33 @@
 [
   {
+    "id": "com.dramabuzz.app_1798539952",
+    "app_name": "DramaWave - Dramas \u0026 Reels",
+    "version": "2.1.40",
+    "min_ios": "15.0",
+    "category": "Entertainment",
+    "is_patched": true,
+    "modified": "Skip ADS",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "— Skip Video Ads in Daily Streak Rewards (Day 7: get 55 coins x10 quick)\n— Skip Video Ads and get coins on \"Watch Ad for Coins\" (x10 times)",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.dramabuzz.app_1798539952.jpg",
+    "updated_at": "2026-12-29"
+  },
+  {
+    "id": "com.talltze.glassking_1798538686",
+    "app_name": "玻璃大王",
+    "version": "1.2.1",
+    "min_ios": "10.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.talltze.glassking_1798538686.jpg",
+    "updated_at": "2026-12-29"
+  },
+  {
     "id": "ws.stash.app_1798538682",
     "app_name": "Stash - Rule Based Proxy",
     "version": "5.2.0",
