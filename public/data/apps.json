@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.vacation.countdown.app_1798552811",
+    "app_name": "Countdown",
+    "version": "8.2.4",
+    "min_ios": "17.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.vacation.countdown.app_1798552811.jpg",
+    "updated_at": "2026-12-29"
+  },
+  {
     "id": "io.fadel.VidCap_1798552793",
     "app_name": "AI Captions for Videos: VidCap",
     "version": "1.0.250",
