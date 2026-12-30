@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.imendon.rizacam_1798672291",
+    "app_name": "日杂相机",
+    "version": "2.1.0",
+    "min_ios": "10.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.imendon.rizacam_1798672291.jpg",
+    "updated_at": "2026-12-31"
+  },
+  {
     "id": "com.andyworks.camera_1798672235",
     "app_name": "(Not Boring) Camera",
     "version": "1.67",
