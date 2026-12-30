@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.imxieyi.andarium_1798592172",
+    "app_name": "Andarium",
+    "version": "1.4",
+    "min_ios": "26.0",
+    "category": "Utilities",
+    "is_patched": true,
+    "modified": "Tweaked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Run real Linux kernel natively on iOS (Run Android on iOS)\n\n• Changelogs 1.4-27:\n— Minimum system requirements: iOS 26.0\n— Added support for Android biometric authentication (Face ID/Touch ID)\n— Clipboard synchronization between iOS and Android\n— MDNS discovery\n— And more interface languages\n— Additionally application startup time has been reduced by 23% when JIT is enabled.\n\n• Credits: https://github.com/imxieyi/Kernarium",
+    "thumbnail": "",
+    "updated_at": "2026-12-30"
+  },
+  {
     "id": "com.yima.MpjexM3U8_1798587770",
     "app_name": "M3U8 Mpjex",
     "version": "2.1.0",
