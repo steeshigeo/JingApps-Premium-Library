@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.astrio.Sofa_1798671792",
+    "app_name": "Sofa: Downtime Organizer",
+    "version": "5.5.1",
+    "min_ios": "18.0",
+    "category": "Productivity",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.astrio.Sofa_1798671792.jpg",
+    "updated_at": "2026-12-31"
+  },
+  {
     "id": "co.airapps.scannerapp_1798671714",
     "app_name": "Scanner Air - Scan Documents",
     "version": "2026.12.3",
