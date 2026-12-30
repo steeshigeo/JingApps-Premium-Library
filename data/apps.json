@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.valo.reader_1798672327",
+    "app_name": "读不舍手",
+    "version": "3.3.1",
+    "min_ios": "10.0",
+    "category": "Book",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.valo.reader_1798672327.jpg",
+    "updated_at": "2026-12-31"
+  },
+  {
     "id": "com.imendon.rizacam_1798672291",
     "app_name": "日杂相机",
     "version": "2.1.0",
