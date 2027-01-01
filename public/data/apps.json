@@ -1,5 +1,19 @@
 [
   {
+    "id": "ru.routes.peakvisor_1798801761",
+    "app_name": "Hiking and Skiing - PeakVisor",
+    "version": "5.136",
+    "min_ios": "16.0",
+    "category": "Navigation",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/ru.routes.peakvisor_1798801761.jpg",
+    "updated_at": "2027-01-01"
+  },
+  {
     "id": "app.chudo_1798801708",
     "app_name": "3D Modeling: Blender Shapeyard",
     "version": "5.35.11",
