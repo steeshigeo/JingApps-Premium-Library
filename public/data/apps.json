@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.frontrow.vlog_1798802289",
+    "app_name": "VN: Photo \u0026 Video Editor",
+    "version": "2.28.0",
+    "min_ios": "16.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.frontrow.vlog_1798802289.jpg",
+    "updated_at": "2027-01-01"
+  },
+  {
     "id": "tech.miidii.MDBlank_1798801878",
     "app_name": "MD Widgets: Live Wallpaper",
     "version": "4.5",
