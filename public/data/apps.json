@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.joytunes.Sing_1798801335",
+    "app_name": "Simply Sing: My Singing App",
+    "version": "3.4.0",
+    "min_ios": "16.0",
+    "category": "Music",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.joytunes.Sing_1798801335.jpg",
+    "updated_at": "2027-01-01"
+  },
+  {
     "id": "com.lyftaios_1798801279",
     "app_name": "Lyfta: Gym \u0026 Workout Tracker",
     "version": "1.180",
