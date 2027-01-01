@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.solveit.lut-studio_1798802361",
+    "app_name": "LUT Studio: Color Grading App",
+    "version": "4.2.0",
+    "min_ios": "17.0",
+    "category": "Photo \u0026 Video",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app if the tweak doesn't work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.solveit.lut-studio_1798802361.jpg",
+    "updated_at": "2027-01-01"
+  },
+  {
     "id": "com.frontrow.vlog_1798802289",
     "app_name": "VN: Photo \u0026 Video Editor",
     "version": "2.28.0",
