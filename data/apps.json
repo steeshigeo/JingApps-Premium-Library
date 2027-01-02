@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.hassantaleb.SwiftCompiler_1798870023",
+    "app_name": "Swifty Compiler: Swift IDE",
+    "version": "10.0",
+    "min_ios": "17.0",
+    "category": "Developer Tools",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app or restore purchases if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.hassantaleb.SwiftCompiler_1798870023.jpg",
+    "updated_at": "2027-01-02"
+  },
+  {
     "id": "com.jakemor.firness-ai_1798850904",
     "app_name": "Fitness AI Gym Workout Planner",
     "version": "26.3",
