@@ -1,5 +1,19 @@
 [
   {
+    "id": "com.dtd.aroundu_1798870071",
+    "app_name": "Dtd Sounds：Mood White Noise",
+    "version": "2.7.2",
+    "min_ios": "18.0",
+    "category": "Health \u0026 Fitness",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app or restore purchases if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/com.dtd.aroundu_1798870071.jpg",
+    "updated_at": "2027-01-02"
+  },
+  {
     "id": "com.hassantaleb.SwiftCompiler_1798870023",
     "app_name": "Swifty Compiler: Swift IDE",
     "version": "10.0",
