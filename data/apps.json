@@ -1,5 +1,19 @@
 [
   {
+    "id": "eu.livesport.FlashScore-com_1798872961",
+    "app_name": "Flashscore: Live Scores \u0026 News",
+    "version": "26.13.0",
+    "min_ios": "10.0",
+    "category": "Sports",
+    "is_patched": true,
+    "modified": "Subscription unlocked",
+    "modified_by": "SteeShigeo",
+    "tweaker": "",
+    "note": "Just log in and force close the app or restore purchases if the tweak doesn’t work. Enjoy!",
+    "thumbnail": "https://steeshigeo.github.io/JingApps-Premium-Library/thumbnails/eu.livesport.FlashScore-com_1798872961.jpg",
+    "updated_at": "2027-01-02"
+  },
+  {
     "id": "com.dtd.aroundu_1798870071",
     "app_name": "Dtd Sounds：Mood White Noise",
     "version": "2.7.2",
